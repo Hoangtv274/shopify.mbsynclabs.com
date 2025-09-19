@@ -1,0 +1,306 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer_main_VJgKAf": {
+      "type": "footer-main",
+      "blocks": {
+        "right_text_TWcND3": {
+          "type": "right_text",
+          "settings": {
+            "title": "Support",
+            "content": "<p><a href=\"mailto:withlove@mbsynclabs.com\">withlove@mbsynclabs.com</a></p>\n<small>24/7</small>"
+          }
+        },
+        "right_menu_KKieRd": {
+          "type": "right_menu",
+          "settings": {
+            "menu": "shop",
+            "show_menu_title": true
+          }
+        },
+        "right_menu_kL9K6A": {
+          "type": "right_menu",
+          "settings": {
+            "menu": "learn",
+            "show_menu_title": true
+          }
+        },
+        "right_menu_8tpwiM": {
+          "type": "right_menu",
+          "settings": {
+            "menu": "customer-account-main-menu",
+            "show_menu_title": true
+          }
+        },
+        "social_media_9cCtBV": {
+          "type": "social_media",
+          "settings": {
+            "title": "",
+            "show_social_icons": true,
+            "show_facebook": true,
+            "show_instagram": true,
+            "show_pinterest": false,
+            "show_twitter": true,
+            "show_youtube": false,
+            "show_tiktok": false,
+            "show_tumblr": false,
+            "show_snapchat": false,
+            "show_vimeo": false
+          }
+        }
+      },
+      "block_order": [
+        "right_text_TWcND3",
+        "right_menu_KKieRd",
+        "right_menu_kL9K6A",
+        "right_menu_8tpwiM",
+        "social_media_9cCtBV"
+      ],
+      "disabled": true,
+      "name": "Footer Main",
+      "settings": {
+        "left_title": "About Us",
+        "left_content": "<p>Add your company information and details here.</p>",
+        "left_menu": "shop",
+        "left_image": "shopify://shop_images/logo1_1.png",
+        "left_image_link": "",
+        "left_background_image": "shopify://shop_images/bg-footer.webp",
+        "show_newsletter": true,
+        "newsletter_title": "Join The Daily Sync",
+        "newsletter_text": "We’ll share science-backed insights for optimizing your day in every way (sleep, diet, exercise, routines, mindfulness, & more!) — not to mention events, discounts, and exclusive merch and partnerships.",
+        "newsletter_button_text": "Subscribe",
+        "newsletter_subtext": "You can unsubscribe at any time.",
+        "show_social_media": false,
+        "background_color": "#ffffff",
+        "text_color": "#092622",
+        "reduce_padding": false
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "group_MK6PAh": {
+          "type": "group",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-start",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 8,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_688yqy": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>© 2025 MBSync All Rights Reserved</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-primary)",
+                "font_size": "0.875rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 20,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_pTAqbB": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>*These statements have not been evaluated by the FDA. Not intended to diagnose, treat, cure, or prevent any disease. Consult your physician before use. <a href=\"https://mbsync.myshopify.com/#\" title=\"#\">Read Full Disclaimer</a></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-primary)",
+                "font_size": "0.875rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_688yqy",
+            "text_pTAqbB"
+          ]
+        },
+        "footer_utilities_iTnDrc": {
+          "type": "footer-utilities",
+          "name": "t:names.footer_utilities",
+          "settings": {
+            "divider_thickness": 1,
+            "padding-block-start": 16,
+            "padding-block-end": 0
+          },
+          "blocks": {
+            "copyright": {
+              "type": "_footer-copyright",
+              "disabled": true,
+              "static": true,
+              "settings": {
+                "show_powered_by": true,
+                "font_size": "0.75rem",
+                "case": "none"
+              },
+              "blocks": {}
+            },
+            "policy_list": {
+              "type": "_footer-policy-list",
+              "static": true,
+              "settings": {
+                "font_size": "0.875rem",
+                "case": "none"
+              },
+              "blocks": {}
+            },
+            "social_icons": {
+              "type": "_footer-social-icons",
+              "disabled": true,
+              "static": true,
+              "settings": {},
+              "blocks": {
+                "social_link_669aGB": {
+                  "type": "_social-link",
+                  "name": "Facebook",
+                  "settings": {
+                    "link": "https://www.facebook.com/"
+                  },
+                  "blocks": {}
+                },
+                "social_link_mPkL4V": {
+                  "type": "_social-link",
+                  "name": "Instagram",
+                  "settings": {
+                    "link": "https://www.instagram.com/"
+                  },
+                  "blocks": {}
+                },
+                "social_link_bRPJHh": {
+                  "type": "_social-link",
+                  "name": "TikTok",
+                  "settings": {
+                    "link": "https://www.tiktok.com/"
+                  },
+                  "blocks": {}
+                },
+                "social_link_QEXeUQ": {
+                  "type": "_social-link",
+                  "name": "X / Twitter",
+                  "settings": {
+                    "link": "https://twitter.com/"
+                  },
+                  "blocks": {}
+                },
+                "social_link_77ffzN": {
+                  "type": "_social-link",
+                  "name": "YouTube",
+                  "settings": {
+                    "link": "https://www.youtube.com/"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "social_link_669aGB",
+                "social_link_mPkL4V",
+                "social_link_bRPJHh",
+                "social_link_QEXeUQ",
+                "social_link_77ffzN"
+              ]
+            }
+          },
+          "block_order": []
+        }
+      },
+      "block_order": [
+        "group_MK6PAh",
+        "footer_utilities_iTnDrc"
+      ],
+      "name": "Footer",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "color_scheme": "scheme-5",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "padding-block-start": 24,
+        "padding-block-end": 24
+      }
+    }
+  },
+  "order": [
+    "footer_main_VJgKAf",
+    "footer"
+  ]
+}

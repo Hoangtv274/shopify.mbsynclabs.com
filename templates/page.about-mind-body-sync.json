@@ -1,0 +1,1404 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "hero_NqQeLR": {
+      "type": "hero",
+      "blocks": {
+        "group_btwLqX": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 24,
+            "width": "custom",
+            "custom_width": 60,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 48,
+            "padding-block-end": 48,
+            "padding-inline-start": 32,
+            "padding-inline-end": 32
+          },
+          "blocks": {
+            "text_bLQN8B": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>We Synchronize Your Biology with Your Ambition</h2>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h1",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground-heading)",
+                "background": true,
+                "background_color": "#82a31a3b",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_rnXXPR": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Mind-Body Sync helps modern achievers unlock peak performance without sacrificing health, relationships, or joy</p>",
+                "width": "100%",
+                "max_width": "none",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": true,
+                "background_color": "#82a31a3b",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 32,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_bLQN8B",
+            "text_rnXXPR"
+          ]
+        }
+      },
+      "block_order": [
+        "group_btwLqX"
+      ],
+      "custom_css": [
+        ".text-block h2 {color: #fff;}"
+      ],
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/modern_archiever_companion.jpg",
+        "media_type_2": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "full-screen",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-6",
+        "toggle_overlay": true,
+        "overlay_color": "#00000026",
+        "overlay_style": "gradient",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "section_TtBCtw": {
+      "type": "section",
+      "blocks": {
+        "group_Q7My87": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "#e6e7e9",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "blocks": {
+            "text_7twWKT": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h3>Energy Volatility</h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_FYtxyw": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>Irregular cortisol and adenosine cycles trigger the infamous <em>midday crash</em>, slicing your afternoon productivity in half.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_MncieM": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p><em><strong>68%</strong></em><strong> experience severe afternoon performance drops — Harvard Business Review Energy Study</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "paragraph",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": true,
+                "background_color": "#127b77",
+                "corner_radius": 16,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_7twWKT",
+            "text_FYtxyw",
+            "text_MncieM"
+          ]
+        },
+        "group_dnKrDW": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "#e6e7e9",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "blocks": {
+            "text_LMEAiJ": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h3>Cognitive Fatigue</h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_f4jUkn": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>The average professional makes 35,000 decisions per day. When your circadian system is disrupted, your brain’s prefrontal cortex loses up to 40% efficiency before noon.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_4GFWXB": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p><em><strong>73%</strong></em><strong> of high-performing professionals report daily brain fog — NIH Circadian Health Survey (2023)</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "paragraph",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": true,
+                "background_color": "#127b77",
+                "corner_radius": 16,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_LMEAiJ",
+            "text_f4jUkn",
+            "text_4GFWXB"
+          ]
+        },
+        "group_UqzckB": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "#e6e7e9",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "blocks": {
+            "text_zEN4hk": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h3>Stress Saturation</h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_ppaH4W": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>Prolonged sympathetic nervous system activation elevates baseline cortisol, erodes sleep quality, and accelerates cellular aging.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_zYRQLA": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p><em><strong>81%</strong></em><strong> show measurable circadian misalignment — Circadian Biology Institute</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "paragraph",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": true,
+                "background_color": "#127b77",
+                "corner_radius": 16,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_zEN4hk",
+            "text_ppaH4W",
+            "text_zYRQLA"
+          ]
+        }
+      },
+      "block_order": [
+        "group_Q7My87",
+        "group_dnKrDW",
+        "group_UqzckB"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".text-block strong {color: #fff;}"
+      ],
+      "name": "t:names.multicolumn",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "flex-start",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "section_4UFXUD": {
+      "type": "section",
+      "blocks": {
+        "text_nrHdJB": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>We're Just Like You</h2>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_kyL9VT": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>In today’s high-demand world, success often comes at a cost — energy crashes, restless nights, and mental fog. We believe it <strong>doesn’t have to be</strong> that way. At <strong>Mbsync</strong>, we merge <strong>science-backed</strong> nutrition, <strong>adaptogenic </strong>plant medicine, and <strong>modern performance</strong> psychology to restore your body’s natural rhythm — so you can achieve more, with less stress.</p>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_nrHdJB",
+        "text_kyL9VT"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 60,
+        "padding-block-end": 60
+      }
+    },
+    "eu_icon_with_content_iF3Kkz": {
+      "type": "eu-icon-with-content",
+      "blocks": {
+        "icon_ppDLcn": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "73% experience daily fatigue before lunch.",
+            "text": ""
+          }
+        },
+        "icon_bnX9PY": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "68% report frequent brain fog during work hours.",
+            "text": ""
+          }
+        },
+        "icon_ADCfiW": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "81% struggle with consistent, restorative sleep.",
+            "text": ""
+          }
+        },
+        "heading_NqBAie": {
+          "type": "heading",
+          "settings": {
+            "title": "The Hidden Cost of Achievement",
+            "heading_size": "h2"
+          }
+        },
+        "text_RTKiNy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In the race to get ahead, many modern achievers unknowingly run against their own biology.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "icon_ppDLcn",
+        "icon_bnX9PY",
+        "icon_ADCfiW",
+        "heading_NqBAie",
+        "text_RTKiNy"
+      ],
+      "name": "EU Icon with content",
+      "settings": {
+        "container_type": "container",
+        "background_color": "#f7f7f7",
+        "text_color": "#092622",
+        "heading": "",
+        "heading_size": "h1",
+        "header_align": "center",
+        "description": "",
+        "description_align": "center",
+        "icons_per_row": 3,
+        "icon_color": "#ffffff",
+        "icon_heading_size": "h3",
+        "content_align": "left",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "section_KkDYAP": {
+      "type": "section",
+      "blocks": {
+        "text_QXDtmG": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>This is not a lack of willpower — it’s a <strong>broken rhythm</strong>.<br/>Hustle culture, digital overload, and stress have <strong>rewired the way our hormones</strong>, energy, and mood <strong>cycles function</strong>.</p>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-primary)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "image_JHgQQb": {
+          "type": "image",
+          "name": "t:names.image",
+          "settings": {
+            "image": "shopify://shop_images/gempages_578852515487941505-53295e0a-1c31-4420-a6f6-06576303c12d.gif",
+            "link": "",
+            "image_ratio": "landscape",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_QXDtmG",
+        "image_JHgQQb"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": true,
+        "overlay_color": "#f7f7f7",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 24,
+        "padding-block-end": 60
+      }
+    },
+    "eu_call_to_action_nCwijg": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "Why We Started",
+        "heading_size": "h2",
+        "description": "<p>Mind-Body Sync was born from a simple but powerful observation:<br/><strong>Sustainable success is biological.</strong></p><p>We are a collective of <strong>researchers</strong>, <strong>wellness innovators</strong>, and <strong>performance strategists</strong> who have worked with high-achieving entrepreneurs, athletes, and <strong>executives</strong>. Again and again, we saw the same pattern — ambition was high, but the body was running <strong>on empty</strong>.</p><p>Through years of research into <strong>circadian biology, adaptogens</strong>, and nutrient <strong>timing</strong>, we developed a complete daily<strong> rhythm system</strong> — five precision formulas, each supporting a key moment in your <strong>24-hour cycle.</strong></p>",
+        "features": "",
+        "button_text": "See Our Ingredients Research",
+        "button_url": "shopify://pages/ingredient-research",
+        "media_type": "video",
+        "video": "shopify://files/videos/about us.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_image_box_grid_hRAH7f": {
+      "type": "eu-image-box-grid",
+      "blocks": {
+        "grid_image_box_cwWB83": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/rhodiola-la-gi-tac-dung-cua-rhodiola-rosea-doi-voi-suc-khoe-202110021218230219_f17498c3-66ec-45b2-ba50-0196badd1252.jpg",
+            "title": "Science-Backed Adaptogenic Ingredients",
+            "description": "<p><strong>Mental stamina, anti-fatigue:</strong><br/>Enhances endurance and cognitive function in stress-intense conditions</p>"
+          }
+        },
+        "grid_image_box_6jLbqU": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/sam_fe40fa19-28b4-4fa7-8177-551d3dbd48f0.jpg",
+            "title": "Panax Ginseng",
+            "description": "<p><strong>Energy & focus: <br/></strong>Supports mitochondrial function, boosts mental performance</p>"
+          }
+        },
+        "grid_image_box_AyziHM": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/what_is_ashwagandha_image.jpg",
+            "title": "Ashwagandha (KSM-66®)",
+            "description": "<p><strong>Cortisol regulation, resilience:</strong> <br/>Shown to reduce cortisol by up to 27% in stressed adults (Chandrasekhar et al., 2012)</p>"
+          }
+        },
+        "grid_image_box_7eYdTc": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Lion_s_Mane_grow_your_own_at_home.jpg",
+            "title": "Lion’s Mane Mushroom",
+            "description": "<p><strong>Neuroplasticity & memory:<br/></strong>Stimulates Nerve Growth Factor (NGF), supporting brain cell regeneration</p>"
+          }
+        },
+        "grid_image_box_tGWQC6": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Schisandra_Berry_Powder.jpg",
+            "title": "Schisandra Chinensis",
+            "description": "<p><strong>Liver health & stress recovery:<br/></strong>Adaptogenic lignans improve stress resistance and recovery time</p>"
+          }
+        }
+      },
+      "block_order": [
+        "grid_image_box_cwWB83",
+        "grid_image_box_6jLbqU",
+        "grid_image_box_AyziHM",
+        "grid_image_box_7eYdTc",
+        "grid_image_box_tGWQC6"
+      ],
+      "disabled": true,
+      "name": "EU Image Box Grid",
+      "settings": {
+        "heading": "",
+        "heading_size": "h2",
+        "description": "",
+        "text_alignment": "left",
+        "items_per_row": "5",
+        "image_ratio": "square",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "eu_features_3_columns_xQ8DTg": {
+      "type": "eu-features-3-columns",
+      "blocks": {
+        "feature_left_3yTYHb": {
+          "type": "feature_left",
+          "settings": {
+            "title": "NeuroFuel AM (6–8 AM)",
+            "description": "Elevates focus, reaction speed, and motivation at cortisol’s natural peak."
+          }
+        },
+        "feature_left_B3zgqn": {
+          "type": "feature_left",
+          "settings": {
+            "title": "ImmuneCore+ (10 AM)",
+            "description": "Activates immune defense during peak surveillance window."
+          }
+        },
+        "feature_left_DJrpUR": {
+          "type": "feature_left",
+          "settings": {
+            "title": "ZenMode (2–4 PM)",
+            "description": "Supports calm, sustained performance during stress-prone hours."
+          }
+        },
+        "feature_right_tNnX3E": {
+          "type": "feature_right",
+          "settings": {
+            "title": "HeartSync (6–8 PM)",
+            "description": "Enhances oxytocin and dopamine for deeper connection and empathy."
+          }
+        },
+        "feature_right_NQemJ9": {
+          "type": "feature_right",
+          "settings": {
+            "title": "DeepReset PM (9–10 PM)",
+            "description": "Boosts melatonin for faster sleep onset and deeper recovery cycles."
+          }
+        }
+      },
+      "block_order": [
+        "feature_left_3yTYHb",
+        "feature_left_B3zgqn",
+        "feature_left_DJrpUR",
+        "feature_right_tNnX3E",
+        "feature_right_NQemJ9"
+      ],
+      "disabled": true,
+      "name": "EU Features 3 Columns",
+      "settings": {
+        "main_title": "The Modern Achiever’s Companion — Science in Sync with Your Life",
+        "main_subtitle": "<p>We engineered a <strong>five-product performance system</strong> that works <em>with</em> your biology — not against it.<br>Each formula is precisely timed to match your body’s natural hormonal and neurological phases:</p>",
+        "center_image": "shopify://shop_images/5_94d105cb-eba0-4277-8e81-6a46ceffeb32.jpg",
+        "background_color": "#ffffff",
+        "main_title_color": "#092622",
+        "subtitle_color": "#092622",
+        "title_color": "#092622",
+        "text_color": "#1a1a1a",
+        "icon_background_color": "#ffffff",
+        "icon_color": "#4a5568",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "section_rYRrWm": {
+      "type": "section",
+      "blocks": {
+        "text_4ptrVi": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Our Mission</h2>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_4wz4id": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p><em>To equip every modern achiever with the science, tools, and rituals to thrive — not just survive — in a high-demand world.</em></p><p><em>We envision a future where peak productivity and vibrant health coexist — where ambition fuels, rather than drains, human potential.</em></p>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_4ptrVi",
+        "text_4wz4id"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 60,
+        "padding-block-end": 60
+      }
+    },
+    "eu_icon_with_content_ipL6X8": {
+      "type": "eu-icon-with-content",
+      "blocks": {
+        "icon_k4Ck6d": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "Science First",
+            "text": "<p>Every formula is rooted in peer-reviewed research, never trends.</p>"
+          }
+        },
+        "icon_VxGFCM": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "Sustainable Success",
+            "text": "<p>Our approach is designed for lifelong performance, not quick fixes.</p>"
+          }
+        },
+        "icon_hkLtQ4": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "Whole-Person Wellness",
+            "text": "<p>We support mind, body, and emotional connection.</p>"
+          }
+        },
+        "icon_hkYmBL": {
+          "type": "icon",
+          "settings": {
+            "icon": "check_circle",
+            "title": "Radical Transparency",
+            "text": "<p>From ingredient sourcing to dosage, nothing is hidden.</p>"
+          }
+        },
+        "heading_wtb4bj": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Core Values",
+            "heading_size": "h1"
+          }
+        },
+        "image_ddXLGD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4_archieve-Photoroom.png"
+          }
+        }
+      },
+      "block_order": [
+        "icon_k4Ck6d",
+        "icon_VxGFCM",
+        "icon_hkLtQ4",
+        "icon_hkYmBL",
+        "heading_wtb4bj",
+        "image_ddXLGD"
+      ],
+      "name": "EU Icon with content",
+      "settings": {
+        "container_type": "container",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading": "",
+        "heading_size": "h2",
+        "header_align": "center",
+        "description": "",
+        "description_align": "center",
+        "icons_per_row": 3,
+        "icon_color": "#000000",
+        "icon_heading_size": "h3",
+        "content_align": "left",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "eu_call_to_action_4339ak": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "The Bio-Rhythm Stack",
+        "heading_size": "h2",
+        "description": "<p>We created the <strong>Rhythm Stack</strong> — 5 targeted formulas to match your body’s natural bio-rhythm:</p><ol><li><strong>NeuroFuel AM</strong> – Morning focus & mental clarity.<br/></li><li><strong>ImmuneCore+</strong> – Midday immune defense.<br/></li><li><strong>ZenMode</strong> – Afternoon stress relief.<br/></li><li><strong>HeartSync</strong> – Evening emotional connection.<br/></li><li><strong>DeepReset PM</strong> – Nighttime deep recovery.</li></ol>",
+        "features": "",
+        "button_text": "Start Your Rhythm Reset",
+        "button_url": "shopify://collections/all",
+        "media_type": "image",
+        "image": "shopify://shop_images/gempages_578852515487941505-cb83bd84-c600-4353-be71-bf6e17069076.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_VYhViE": {
+      "type": "section",
+      "blocks": {
+        "text_3jwVeM": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Join Our Community</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "image_YJCrQG": {
+          "type": "image",
+          "name": "t:names.image",
+          "settings": {
+            "image": "shopify://shop_images/JOINS_OUR_COMMUNITY_WITH_THOUNSANDS_OF_ARCHIEVERS.png",
+            "link": "",
+            "image_ratio": "adapt",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_3jwVeM",
+        "image_YJCrQG"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 60,
+        "padding-block-end": 60
+      }
+    },
+    "section_HB4t6k": {
+      "type": "section",
+      "blocks": {
+        "text_98cdgz": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Subscribe to our emails</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_6H3Etb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Join our email list for exclusive offers and the latest news. </p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "paragraph",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "email_signup_NazdjH": {
+          "type": "email-signup",
+          "settings": {
+            "width": "custom",
+            "custom_width": 50,
+            "inherit_color_scheme": true,
+            "heading": "",
+            "heading_preset": "h3",
+            "color_scheme": "",
+            "border_style": "all",
+            "border_width": 1,
+            "border_radius": 100,
+            "input_type_preset": "paragraph",
+            "style_class": "button-unstyled",
+            "display_type": "arrow",
+            "label": "Sign Up",
+            "integrated_button": true,
+            "button_type_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_98cdgz",
+        "text_6H3Etb",
+        "email_signup_NazdjH"
+      ],
+      "name": "t:names.email_signup",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 63
+      }
+    },
+    "eu_blogs_post_MXiarh": {
+      "type": "eu-blogs-post",
+      "disabled": true,
+      "name": "EU Blogs Post",
+      "settings": {
+        "title": "<strong>The Daily Sync Blog</strong>",
+        "description": "",
+        "header_align": "center",
+        "description_align": "left",
+        "heading_size": "h2",
+        "blog": "news",
+        "container_type": "container",
+        "posts_per_row": "3",
+        "max_posts": 3,
+        "show_excerpt": true,
+        "show_thumbnail": true,
+        "show_meta": false,
+        "show_button": true,
+        "button_label": "View all articles",
+        "button_link": "shopify://blogs/news",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero_NqQeLR",
+    "section_TtBCtw",
+    "section_4UFXUD",
+    "eu_icon_with_content_iF3Kkz",
+    "section_KkDYAP",
+    "eu_call_to_action_nCwijg",
+    "eu_image_box_grid_hRAH7f",
+    "eu_features_3_columns_xQ8DTg",
+    "section_rYRrWm",
+    "eu_icon_with_content_ipL6X8",
+    "eu_call_to_action_4339ak",
+    "section_VYhViE",
+    "section_HB4t6k",
+    "eu_blogs_post_MXiarh"
+  ]
+}

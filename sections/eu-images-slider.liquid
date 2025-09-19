@@ -1,0 +1,271 @@
+{{ 'section-eu-images-slider.css' | asset_url | stylesheet_tag }}
+
+<div class="eu-images-slider color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width section-{{ section.id }}-padding">
+    {%- if section.settings.heading != blank -%}
+      <div class="eu-images-slider__header">
+        <h2 class="eu-images-slider__title {{ section.settings.heading_size }}">
+          {{ section.settings.heading | escape }}
+        </h2>
+        {%- if section.settings.description != blank -%}
+          <div class="eu-images-slider__description">
+            {{ section.settings.description }}
+          </div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="eu-images-slider__container">
+        <scroll-carousel 
+          class="eu-images-slider__wrapper"
+          id="eu-images-slider-{{ section.id }}"
+          data-items-per-slide="{{ section.settings.items_per_slide }}"
+        >
+          <div class="eu-images-slider__items">
+            {%- for block in section.blocks -%}
+              <div class="eu-images-slider__item" {{ block.shopify_attributes }}>
+                {%- if block.settings.image != blank -%}
+                  <div class="eu-images-slider__image-wrapper">
+                    {%- liquid
+                      assign image_height = block.settings.image.width | divided_by: block.settings.image.aspect_ratio
+                      if section.settings.image_ratio == 'adapt'
+                        assign ratio = block.settings.image.aspect_ratio
+                      else
+                        assign ratio = section.settings.image_ratio
+                      endif
+                    -%}
+                    <img
+                      srcset="{%- if block.settings.image.width >= 375 -%}{{ block.settings.image | image_url: width: 375 }} 375w,{%- endif -%}
+                              {%- if block.settings.image.width >= 750 -%}{{ block.settings.image | image_url: width: 750 }} 750w,{%- endif -%}
+                              {%- if block.settings.image.width >= 1100 -%}{{ block.settings.image | image_url: width: 1100 }} 1100w,{%- endif -%}
+                              {%- if block.settings.image.width >= 1500 -%}{{ block.settings.image | image_url: width: 1500 }} 1500w,{%- endif -%}
+                              {%- if block.settings.image.width >= 1780 -%}{{ block.settings.image | image_url: width: 1780 }} 1780w,{%- endif -%}
+                              {%- if block.settings.image.width >= 2000 -%}{{ block.settings.image | image_url: width: 2000 }} 2000w,{%- endif -%}
+                              {%- if block.settings.image.width >= 3000 -%}{{ block.settings.image | image_url: width: 3000 }} 3000w,{%- endif -%}
+                              {%- if block.settings.image.width >= 3840 -%}{{ block.settings.image | image_url: width: 3840 }} 3840w,{%- endif -%}
+                              {{ block.settings.image | image_url }} {{ block.settings.image.width }}w"
+                      src="{{ block.settings.image | image_url: width: 1500 }}"
+                      sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 }}px, (min-width: 750px) calc(100vw - 10rem), 100vw"
+                      alt="{{ block.settings.image.alt | escape }}"
+                      class="eu-images-slider__image"
+                      loading="lazy"
+                      width="{{ block.settings.image.width }}"
+                      height="{{ image_height }}"
+                    >
+                  </div>
+                {%- else -%}
+                  <div class="eu-images-slider__image-wrapper">
+                    {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                  </div>
+                {%- endif -%}
+
+                {%- if block.settings.caption != blank -%}
+                  <div class="eu-images-slider__caption">
+                    {{ block.settings.caption }}
+                  </div>
+                {%- endif -%}
+              </div>
+            {%- endfor -%}
+          </div>
+        </scroll-carousel>
+
+        {%- assign items_per_slide = section.settings.items_per_slide | plus: 0 -%}
+        {%- if section.settings.show_dots or section.settings.show_arrows -%}
+          {% render 'scrollbar', 
+            observes: 'eu-images-slider-' | append: section.id,
+            show_buttons: section.settings.show_arrows,
+            default_progress: 0
+          %}
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+<script src="{{ 'section-eu-images-slider.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "EU Images Slider",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "default": "Image Gallery",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "select",
+      "id": "items_per_slide",
+      "options": [
+        {
+          "value": "3",
+          "label": "3 items"
+        },
+        {
+          "value": "4",
+          "label": "4 items"
+        }
+      ],
+      "default": "3",
+      "label": "Items per slide"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "Adapt to image"
+        },
+        {
+          "value": "portrait",
+          "label": "Portrait"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        },
+        {
+          "value": "landscape",
+          "label": "Landscape"
+        }
+      ],
+      "default": "adapt",
+      "label": "Image ratio"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dots",
+      "default": true,
+      "label": "Show pagination dots"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_arrows",
+      "default": true,
+      "label": "Show navigation arrows"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "options": [
+        {
+          "value": "background-1",
+          "label": "Background 1"
+        },
+        {
+          "value": "background-2",
+          "label": "Background 2"
+        },
+        {
+          "value": "inverse",
+          "label": "Inverse"
+        },
+        {
+          "value": "accent-1",
+          "label": "Accent 1"
+        },
+        {
+          "value": "accent-2",
+          "label": "Accent 2"
+        }
+      ],
+      "default": "background-1",
+      "label": "Color scheme"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slider_image",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "Caption"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Images Slider",
+      "blocks": [
+        {
+          "type": "slider_image"
+        },
+        {
+          "type": "slider_image"
+        },
+        {
+          "type": "slider_image"
+        },
+        {
+          "type": "slider_image"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

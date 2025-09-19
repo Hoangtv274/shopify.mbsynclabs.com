@@ -1,0 +1,1668 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product-information",
+      "blocks": {
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
+          "settings": {
+            "media_presentation": "carousel",
+            "media_columns": "two",
+            "image_gap": 12,
+            "large_first_image": true,
+            "icons_style": "chevron_large",
+            "slideshow_controls_style": "dots",
+            "slideshow_mobile_controls_style": "dots",
+            "thumbnail_position": "bottom",
+            "thumbnail_width": 44,
+            "aspect_ratio": "1",
+            "constrain_to_viewport": true,
+            "media_fit": "cover",
+            "media_radius": 12,
+            "extend_media": false,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": false,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
+          "settings": {
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 24,
+            "sticky_details_desktop": true,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 32,
+            "padding-block-end": 16,
+            "padding-inline-start": 12,
+            "padding-inline-end": 12
+          },
+          "blocks": {
+            "product_title_GnyQiN": {
+              "type": "product-title",
+              "name": "t:names.title",
+              "settings": {
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "reviews": {
+              "type": "review",
+              "settings": {
+                "custom_rating_enabled": true,
+                "custom_rating": 4.7,
+                "custom_rating_count": 643,
+                "stars_style": "shaded",
+                "show_number": true,
+                "rating_color": "foreground",
+                "type_preset": "paragraph",
+                "alignment": "left"
+              },
+              "blocks": {}
+            },
+            "price_a7krng": {
+              "type": "price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": true,
+                "show_tax_info": true,
+                "type_preset": "h3",
+                "width": "100%",
+                "alignment": "left",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "color": "var(--color-foreground)",
+                "padding-block-start": 0,
+                "padding-block-end": 17,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "variant_picker_R3rGDr": {
+              "type": "variant-picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": true,
+                "alignment": "left",
+                "padding-block-start": 12,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "recurpay_subscriptions_app_recurpay_app_block_widget_HCac6C": {
+              "type": "shopify://apps/recurpay-subscriptions-app/blocks/recurpay-app-block-widget/c600a513-dad8-4030-8697-de47c18881f2",
+              "settings": {
+                "multiply_price_with_quantity": false,
+                "show_price_in_frequency_dropdown": true
+              }
+            },
+            "buy_buttons_eYQEYi": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": false,
+                "show_pickup_availability": false,
+                "gift_card_form": true,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            },
+            "accordion_g8EVVp": {
+              "type": "accordion",
+              "name": "Accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "type_preset": "h4",
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 16,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_VyFryh": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Core Ingredients & Their Benefits",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_McjMWz": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>🌿Lion's Mane Extract (500mg)</strong></p><ul><li><strong>What it does:</strong> Stimulates nerve growth<br/>     factor (NGF) production</li><li><strong>Research:</strong> Studies show 23%<br/>     improvement in cognitive performance within 2 weeks</li></ul><p><strong>Your benefit:</strong> Enhanced focus, memory, and neuroplasticity</p><p><strong>⚡ Rhodiola Rosea (300mg)</strong></p><ul><li><strong>What it does:</strong> Adaptogen that modulates<br/>     cortisol and supports mitochondrial function</li><li><strong>Research:</strong> Clinical trials demonstrate<br/>     27% reduction in mental fatigue</li></ul><p><strong>Your benefit:</strong> Sustained energy without jitters or crashes</p><p><strong>⚡L-Theanine + Methylcobalamin<br/>B12</strong></p><ul><li><strong>What it does:</strong> Supports myelin sheath<br/>     integrity and neurotransmitter production</li><li><strong>Research:</strong> Deficiency linked to 45%<br/>     reduction in cognitive performance</li><li><strong>Your benefit:</strong> Optimized neural<br/>     communication and energy metabolism</li></ul>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_McjMWz"
+                  ]
+                },
+                "accordion_row_aaFerA": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How Your Body Responds",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_DNPAct": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Minutes 15-30:</strong>Gentle alertness as alpha-GPC<br/>crosses blood-brain barrier<br/><br/><strong>Hour 1-2:</strong>Peak focus window with balanced neurotransmitter activity<br/><br/><strong>Hours 2-6:</strong>Sustained concentration without energy volatility<br/><br/><strong>No crash:</strong>Natural metabolic pathway support prevents afternoon fatigue</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_DNPAct"
+                  ]
+                },
+                "accordion_row_yXfxMd": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Money-Back Guarantee",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_jwXtaH": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Try our product RISK-FREE with 60 days money back guarantee.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_jwXtaH"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_VyFryh",
+                "accordion_row_aaFerA",
+                "accordion_row_yXfxMd"
+              ]
+            }
+          },
+          "block_order": [
+            "product_title_GnyQiN",
+            "reviews",
+            "price_a7krng",
+            "variant_picker_R3rGDr",
+            "recurpay_subscriptions_app_recurpay_app_block_widget_HCac6C",
+            "buy_buttons_eYQEYi",
+            "accordion_g8EVVp"
+          ]
+        }
+      },
+      "settings": {
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": true,
+        "limit_details_width": false,
+        "gap": 32,
+        "color_scheme": "scheme-2",
+        "padding-block-start": 32,
+        "padding-block-end": 32
+      }
+    },
+    "divider_tfmUq6": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "eu_faqs_pqprEH": {
+      "type": "eu-faqs",
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "The Science of Your Morning Edge",
+        "heading_size": "h2",
+        "description": "<p>Your brain produces 43% of its daily neurotransmitters in the first 90 minutes after waking. <strong>NeuroFuel AM</strong> provides the precise nutrients your neurons need during<br/>this critical window, supporting<strong> natural dopamine</strong> production and <strong>ATP synthesis</strong><br/>for sustained mental clarity.</p>",
+        "image": "shopify://shop_images/change_the_stimulants.png",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_image_box_grid_nqdVfN": {
+      "type": "eu-image-box-grid",
+      "blocks": {
+        "grid_image_box_eDkGrt": {
+          "type": "grid_image_box",
+          "settings": {
+            "title": "Vitamin D",
+            "description": ""
+          }
+        },
+        "grid_image_box_LCy4zc": {
+          "type": "grid_image_box",
+          "settings": {
+            "title": "Rhodiola Rosea",
+            "description": ""
+          }
+        },
+        "grid_image_box_VLqDCm": {
+          "type": "grid_image_box",
+          "settings": {
+            "title": "Lion Mane Mushroom",
+            "description": ""
+          }
+        },
+        "grid_image_box_7CTUJz": {
+          "type": "grid_image_box",
+          "settings": {
+            "title": "L-Theanine",
+            "description": ""
+          }
+        },
+        "grid_image_box_Q4Xfzc": {
+          "type": "grid_image_box",
+          "settings": {
+            "title": "Vitamin B12",
+            "description": ""
+          }
+        },
+        "grid_image_box_TJjLpe": {
+          "type": "grid_image_box",
+          "settings": {
+            "title": "Cordyceps",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "grid_image_box_eDkGrt",
+        "grid_image_box_LCy4zc",
+        "grid_image_box_VLqDCm",
+        "grid_image_box_7CTUJz",
+        "grid_image_box_Q4Xfzc",
+        "grid_image_box_TJjLpe"
+      ],
+      "disabled": true,
+      "name": "EU Image Box Grid",
+      "settings": {
+        "heading": "Our Premium Ingredients",
+        "heading_size": "h1",
+        "description": "",
+        "text_alignment": "left",
+        "items_per_row": "5",
+        "image_ratio": "square",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "eu_features_3_columns_LxHJrT": {
+      "type": "eu-features-3-columns",
+      "blocks": {
+        "feature_left_3Gt4Hh": {
+          "type": "feature_left",
+          "settings": {
+            "title": "Calms Brainwaves",
+            "description": "Helps quiet the chaotic brain activity that keeps you awake."
+          }
+        },
+        "feature_left_pM44Xh": {
+          "type": "feature_left",
+          "settings": {
+            "title": "Daily Resilience & Defense",
+            "description": "A resilient immune system from ImmuneCore+ makes you better equipped to handle stress, enhancing the effects of ZenMode."
+          }
+        },
+        "feature_right_QLUd4Y": {
+          "type": "feature_right",
+          "settings": {
+            "title": "Soothes the Nervous System",
+            "description": "Eases tension throughout the body, signaling that it's safe to power down."
+          }
+        },
+        "feature_right_haFVVL": {
+          "type": "feature_right",
+          "settings": {
+            "title": "Emotional Steadiness & Cardio Support",
+            "description": "Stabilizes your heart—together, they boost energy 58%, reduce illness risk 42%, and improve emotional balance 35%"
+          }
+        }
+      },
+      "block_order": [
+        "feature_left_3Gt4Hh",
+        "feature_left_pM44Xh",
+        "feature_right_QLUd4Y",
+        "feature_right_haFVVL"
+      ],
+      "disabled": true,
+      "name": "EU Features 3 Columns",
+      "settings": {
+        "main_title": "The Science of Triple Triumph",
+        "main_subtitle": "The Achiever’s Trifecta halts this fall: Morning clarity, immunestrength, emotional steadiness—delivering a triple win to rise unstoppable.",
+        "center_image": "shopify://shop_images/info_2_288aebde-e10d-4509-8579-dde4ec743776.png",
+        "background_color": "#f5f3f0",
+        "main_title_color": "#2d3748",
+        "subtitle_color": "#4a5568",
+        "title_color": "#2d3748",
+        "text_color": "#4a5568",
+        "icon_background_color": "#ffffff",
+        "icon_color": "#4a5568",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "eu_features_RiDHUN": {
+      "type": "eu-features",
+      "blocks": {
+        "feature_7xtryj": {
+          "type": "feature",
+          "settings": {
+            "title": "Sharper Mind",
+            "description": "<p>Cut through brain fog with advanced focus, better recall, and quicker thinking. Supporting energy without the jitters or eventual crash</p>"
+          }
+        },
+        "feature_hWPhU4": {
+          "type": "feature",
+          "settings": {
+            "title": "Immediate & Sustained Clarity",
+            "description": "<p>Cut through the morning fog and lock into your tasks with profound focus. </p>"
+          }
+        },
+        "feature_VqxiBg": {
+          "type": "feature",
+          "settings": {
+            "title": "Stress Resilience",
+            "description": "<p>Balanced Energy & A Stress-Resilient Mindset. Work with your body's natural rhythm instead of fighting it.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature_7xtryj",
+        "feature_hWPhU4",
+        "feature_VqxiBg"
+      ],
+      "name": "EU Features",
+      "settings": {
+        "heading": "It Makes Your Brain Work Better",
+        "heading_size": "h2",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 20,
+        "background_image": "shopify://shop_images/info-top_1.png",
+        "grid_background_image": "shopify://shop_images/ingo-bg_1.jpg",
+        "background_color": "#f5f5f5",
+        "heading_color": "#092622",
+        "item_title_color": "#092622",
+        "text_color": "#677279"
+      }
+    },
+    "eu_faqs_PdW9kX": {
+      "type": "eu-faqs",
+      "blocks": {
+        "faq_wb7QEQ": {
+          "type": "faq",
+          "settings": {
+            "question": "Works in minutes, not hours",
+            "answer": "<p>Our nano-encapsulation technology ensures faster absorption and quicker results compared to traditional supplements.</p>"
+          }
+        },
+        "faq_CRaPnL": {
+          "type": "faq",
+          "settings": {
+            "question": "More of what you pay for",
+            "answer": "<p>Advanced delivery system maximizes bioavailability, ensuring you get the full benefit of every ingredient.</p>"
+          }
+        },
+        "faq_f9PGCL": {
+          "type": "faq",
+          "settings": {
+            "question": "Smooth, all-day performance",
+            "answer": "<p>Sustained release formula provides consistent energy and focus without crashes or jitters.</p>"
+          }
+        },
+        "faq_YbUd6M": {
+          "type": "faq",
+          "settings": {
+            "question": "Tastes better, feels better",
+            "answer": "<p>Natural flavoring and premium ingredients create a pleasant experience while delivering powerful results.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_wb7QEQ",
+        "faq_CRaPnL",
+        "faq_f9PGCL",
+        "faq_YbUd6M"
+      ],
+      "custom_css": [
+        ".eu-faqs {padding: 50px 0;}"
+      ],
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "A Smarter Path to a Better Brain",
+        "heading_size": "h2",
+        "description": "<p>Using pharmaceutical-grade nano-encapsulation technology, Magic Mind delivers more of what you pay for.</p>",
+        "image": "shopify://shop_images/NEUROFUEL_AM.png",
+        "background_color": "rgba(0,0,0,0)",
+        "text_color": "#1a1a1a",
+        "container_type": "container",
+        "padding_top": 52,
+        "padding_bottom": 52
+      }
+    },
+    "eu_images_slider_bXxdPR": {
+      "type": "eu-images-slider",
+      "blocks": {
+        "slider_image_y7W9wr": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/4_ebdc61d6-2292-45b2-8918-3cb2173236ad.jpg",
+            "caption": ""
+          }
+        },
+        "slider_image_WfxXxU": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/Flux_Dev_A_glass_dropper_lifting_from_the_amber_bottle_contain_0.jpg",
+            "caption": ""
+          }
+        },
+        "slider_image_txTNti": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/NEUROFUEL_AM_2dc1bbc7-1a28-4b49-a7ce-023f3407ece7.png",
+            "caption": ""
+          }
+        },
+        "slider_image_NqazLt": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/1_2_dd43f6f7-edeb-4d20-a990-6fac24a7e339.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "slider_image_y7W9wr",
+        "slider_image_WfxXxU",
+        "slider_image_txTNti",
+        "slider_image_NqazLt"
+      ],
+      "name": "EU Images Slider",
+      "settings": {
+        "heading": "Formulated In-House. Delivered Direct to You.",
+        "heading_size": "h2",
+        "description": "",
+        "items_per_slide": "3",
+        "image_ratio": "adapt",
+        "show_dots": true,
+        "show_arrows": true,
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "eu_testimonial_features_xD9V9L": {
+      "type": "eu-testimonial-features",
+      "blocks": {
+        "testimonial_EDpcfa": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "It was crazy, but it was fun—dedicating my life to helping those in need taught me how much good people can do when they stay connected to their purpose, even through exhaustion.",
+            "author": "Nathan Jean",
+            "title": "Mbsync Founder",
+            "avatar": "shopify://shop_images/gempages_578852515487941505-485c1158-5d99-41cf-af0f-606806c0f16d.png"
+          }
+        },
+        "testimonial_pK49B8": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Afternoon slumps are gone—my work feels smoother now.",
+            "author": "Alex Chen",
+            "title": "Founder & Tech Innovator at NextWave Labs/ known for revolutionizing AI-driven startups",
+            "avatar": "shopify://shop_images/Alex-Chen-2010-Chinese-UK-Alumnus-scaled.jpg"
+          }
+        },
+        "testimonial_aaNdXz": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Sleep in 20 minutes, and I’m calmer under pressure.",
+            "author": "Jennifer Walsh",
+            "title": "VP of Strategy at Global Insights, a leading voice in corporate leadership and stress management.",
+            "avatar": "shopify://shop_images/gempages_578852515487941505-0853d353-5773-4fe8-9988-268fe24d5d5d.jpg"
+          }
+        },
+        "testimonial_gU3f7x": {
+          "type": "testimonial",
+          "settings": {
+            "quote": "Energy’s consistent, no more crashes.",
+            "author": "Sam Lee",
+            "title": "Senior Consultant at Pinnacle Advisors, recognized for advising Fortune 500 companies on performance optimization.",
+            "avatar": "shopify://shop_images/gempages_578852515487941505-00c3d570-90d7-4348-9165-35d5dd3fcdc4.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_EDpcfa",
+        "testimonial_pK49B8",
+        "testimonial_aaNdXz",
+        "testimonial_gU3f7x"
+      ],
+      "name": "EU Testimonial Features",
+      "settings": {
+        "title": "Trusted brand by some of the top entrepreneurs, athletes, artists, and creators in the world.",
+        "auto_play": true,
+        "auto_play_speed": 5000,
+        "background_color": "#f8f9fa",
+        "text_color": "#1f2937",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "divider_q9M8Wy": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "eu_call_to_action_bfDnUz": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "60-Day Risk Free Guarantee",
+        "heading_size": "h1",
+        "description": "<p>Try Our Stack for 60 days. If your mental performance doesn't noticeably improve, we'll refund your purchase completely—no return necessary.</p>",
+        "features": "Fast shipping|Money back guarantee|No return required|Nothing to lose (other than brain fog and burnout)",
+        "button_text": "Try it 100% Risk Free Now",
+        "button_url": "shopify://products/neurofuel-am",
+        "media_type": "image",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "text-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    },
+    "eu_faqs_9zB6RG": {
+      "type": "eu-faqs",
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "Usage Guide",
+        "heading_size": "h2",
+        "description": "<p><strong>Timing:</strong> Within 30 minutes of waking, before 10 AM<br/><strong>Dosage:</strong> 2 full dropper (2ml) for best result - and (1ml) for longterm use - from 5 months.<br/><strong>Mix with:</strong> Coffee, tea, water, or smoothie<br/><strong>Consistency:</strong> Daily use for optimal circadian entrainment<br/><strong>Cycle:</strong> 5 days on, 2 days off to prevent adaptation</p><p><strong>Pro Tip from Beta Users:</strong> \"I add it to my bulletproof coffee routine. The combination is incredible—sustained energy for 6+ hours without any jitters.\" <strong>- Bianca J.,<br/>Tech Executive</strong></p>",
+        "image": "shopify://shop_images/1_0b5a1304-e9ec-4d55-8d6c-e5dd966e868c.png",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_testimonial_slider_NERBbX": {
+      "type": "eu-testimonial-slider",
+      "blocks": {
+        "testimonial_item_zApEfL": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "Finally sleeping 8 hours and waking up energized. My team noticed the difference in my decision-making within a week.",
+            "author_name": "Sarah Schraul",
+            "author_title": "Writer, Actor & Comedian",
+            "avatar": "shopify://shop_images/bianca.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_MBMfMk": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "No more 3 PM crashes. I'm creating my best work during what used to be my worst hours.",
+            "author_name": "Marcus Rodriguez",
+            "author_title": "Creative Director ",
+            "avatar": "shopify://shop_images/gempages_578852515487941505-3cb6b30a-85ad-4289-8344-b0e648f85618.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_fcaTTN": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "I thought I was broken. Turns out I just needed to work WITH my biology instead of against it.",
+            "author_name": "Jennifer Kim",
+            "author_title": "Entrepreneur",
+            "avatar": "shopify://shop_images/testimonial_a25ea1e9-caeb-49a9-a1c0-f107659cd7cd.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_FMVtxw": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "I used to get run down every few weeks. Since taking ImmuneCore+ daily, I haven’t had a single dip in energy or immune crash. The Reishi and Cordyceps combo just works. It’s now part of my morning ritual, no question.",
+            "author_name": "Daniel K., 42",
+            "author_title": "Corporate Attorney",
+            "avatar": "shopify://shop_images/testimonial_2_77367ae1-a922-4c1a-832d-957739a5102f.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_item_zApEfL",
+        "testimonial_item_MBMfMk",
+        "testimonial_item_fcaTTN",
+        "testimonial_item_FMVtxw"
+      ],
+      "name": "EU Testimonial Slider",
+      "settings": {
+        "title": "More Than 2000+ Users Are Resetting Their Rhythm",
+        "subtitle": "",
+        "show_navigation": true,
+        "auto_scroll": false,
+        "auto_scroll_speed": 5000,
+        "background_color": "#f8f9fa",
+        "title_color": "#1f2937",
+        "subtitle_color": "#6b7280",
+        "card_background": "#ffffff",
+        "card_border_color": "#e5e7eb",
+        "content_color": "#374151",
+        "star_color": "#fbbf24",
+        "author_name_color": "#1f2937",
+        "author_title_color": "#6b7280",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "divider_qagLU7": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "eu_faqs_RFWLEq": {
+      "type": "eu-faqs",
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "<em>\"More than a product. A philosophy. Start every morning in perfect sync with yourpotential.\"</em>",
+        "heading_size": "h2",
+        "description": "<p><strong>NeuroFuel AM</strong> isn't another caffeine pill or synthetic nootropic. It's a carefully<br/>orchestrated blend of compounds that work with your brain's natural chemistry<br/>to optimize morning performance.</p><p><strong>30-day supply: $49 one-time | $41.65/month subscription</strong></p><p><strong>Risk-Free Promise:</strong> If you<br/>don't experience noticeably improved focus within 60 days, we'll refund every<br/>penny—no questions asked.</p>",
+        "image": "shopify://shop_images/guarantee.png",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "product_list_zR9Cym": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "static": true,
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_list_text_zDAmEe": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<p>Choose Your Rhythm Stack</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h2",
+                "font": "var(--font-primary--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_list_text_zDAmEe"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 0,
+            "inherit_color_scheme": false,
+            "color_scheme": "scheme-e1e09ff5-6396-47cd-ad7a-c05470cf2a2e",
+            "border": "none",
+            "border_width": 0,
+            "border_opacity": 100,
+            "border_radius": 10,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_card_gallery_Hf6KQF": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "square",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group_VPQXaP": {
+              "type": "_product-card-group",
+              "name": "t:names.group",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "space-between",
+                "vertical_alignment": "flex-end",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 4,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "product_title_hHha9n": {
+                  "type": "product-title",
+                  "name": "t:names.product_title",
+                  "settings": {
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price_gL8gJK": {
+                  "type": "price",
+                  "name": "t:names.product_price",
+                  "settings": {
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "paragraph",
+                    "width": "fit-content",
+                    "alignment": "right",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "color": "var(--color-foreground)",
+                    "padding-block-start": 8,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "swatches_Fhf4Yz": {
+                  "type": "swatches",
+                  "name": "t:names.swatches",
+                  "settings": {
+                    "product_swatches_alignment": "flex-start",
+                    "product_swatches_alignment_mobile": "flex-start",
+                    "hide_padding": false,
+                    "product_swatches_padding_top": 4,
+                    "product_swatches_padding_bottom": 0,
+                    "product_swatches_padding_left": 0,
+                    "product_swatches_padding_right": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "product_title_hHha9n",
+                "price_gL8gJK",
+                "swatches_Fhf4Yz"
+              ]
+            }
+          },
+          "block_order": [
+            "product_card_gallery_Hf6KQF",
+            "group_VPQXaP"
+          ]
+        }
+      },
+      "name": "Featured collection",
+      "settings": {
+        "collection": "all",
+        "layout_type": "grid",
+        "carousel_on_mobile": false,
+        "max_products": 4,
+        "columns": 4,
+        "mobile_columns": "2",
+        "mobile_card_size": "60cqw",
+        "columns_gap": 12,
+        "rows_gap": 12,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "horizontal_alignment": "flex-start",
+        "gap": 28,
+        "color_scheme": "scheme-1",
+        "padding-block-start": 60,
+        "padding-block-end": 72
+      }
+    },
+    "section_TrAdR7": {
+      "type": "section",
+      "blocks": {
+        "text_JVyH99": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h3>Everything you need to know</h3>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_X9AVR8": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "accordion_row_Gzwr3r": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "How quickly will I see the results?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_QW78zM": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Most users notice improved focus and energy within the first week. Sleep quality typically improves within 3-5 days of consistent use. For optimal results, we recommend following the complete protocol for 30 days to allow your bio-rhythms to fully synchronize.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_QW78zM"
+              ]
+            },
+            "accordion_row_8RfU8F": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Are there any side effects?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_iWDVLk": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Our formulas use clinically-studied ingredients at safe, effective dosages. Side effects are rare, but some users may experience mild digestive sensitivity when first starting. We recommend taking with food if you have a sensitive stomach. Always consult your healthcare provider before starting any new supplement regimen.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_iWDVLk"
+              ]
+            },
+            "accordion_row_JNMKBc": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "Can I take these with other supplements?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_tGWEHw": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>The Bio-Rhythm Stack is designed to be a complete system, reducing the need for additional supplements. However, it's generally safe to combine with basic vitamins like Vitamin C or D. Avoid taking with other sleep aids or stimulants. Consult your healthcare provider if you're taking prescription medications.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_tGWEHw"
+              ]
+            },
+            "accordion_row_NDdFjL": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "How does the subscription work?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_jCCT4M": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Subscribe and save upto 50% on your monthly delivery. You can pause, skip, or cancel anytime through your account dashboard. We'll send you a reminder email before each shipment, and you have full control over your delivery schedule. No hidden fees or cancellation charges.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_jCCT4M"
+              ]
+            },
+            "accordion_row_dwWmcq": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "What's your return policy?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_UaH3pt": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>We offer a 60-day money-back guarantee. If you're not completely satisfied with your results, contact our support team for a full refund. We stand behind the quality and effectiveness of our Bio-Rhythm Stack and want you to feel confident in your investment.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_UaH3pt"
+              ]
+            },
+            "accordion_row_gMbwre": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "Do I need to take all five products?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_WgVg7W": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>While each product works independently, the Bio-Rhythm Stack is designed to work synergistically for optimal results. You can start with individual products or smaller bundles, but the complete system provides the most comprehensive benefits for mastering your daily performance.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_WgVg7W"
+              ]
+            },
+            "accordion_row_fEjQNm": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "What makes liquid drops better than pills?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_RyTUQ8": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Liquid drops offer superior bioavailability and faster absorption compared to pills. They bypass the digestive breakdown process, allowing nutrients to enter your bloodstream more quickly and efficiently. Plus, they're easier to customize dosing and integrate seamlessly into your daily routine.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_RyTUQ8"
+              ]
+            },
+            "accordion_row_Le8nrQ": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_row",
+              "settings": {
+                "heading": "How should I time each product?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_qehcVV": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Follow our Bio-Rhythm Protocol: NeuroFuel AM upon waking (6-8 AM), ImmuneCore+ mid-morning (10 AM), ZenMode as needed for stress (2-4 PM ideal), HeartSync early evening (6-8 PM), and DeepReset PM 30 minutes before bed (9-10 PM). Each bottle includes detailed timing instructions.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_qehcVV"
+              ]
+            }
+          },
+          "block_order": [
+            "accordion_row_Gzwr3r",
+            "accordion_row_8RfU8F",
+            "accordion_row_JNMKBc",
+            "accordion_row_NDdFjL",
+            "accordion_row_dwWmcq",
+            "accordion_row_gMbwre",
+            "accordion_row_fEjQNm",
+            "accordion_row_Le8nrQ"
+          ]
+        }
+      },
+      "block_order": [
+        "text_JVyH99",
+        "accordion_X9AVR8"
+      ],
+      "name": "t:names.faq_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "section_kgKY6q": {
+      "type": "section",
+      "blocks": {
+        "text_FR8V4t": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2><strong>Join The Daily Sync</strong></h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_yBjExL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get free education on hormone health, bio-rhythms, and neuroscience. Plus exclusive access to new formulations and member-only discounts.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "paragraph",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "email_signup_gC9VWk": {
+          "type": "email-signup",
+          "settings": {
+            "width": "custom",
+            "custom_width": 50,
+            "inherit_color_scheme": true,
+            "heading": "",
+            "heading_preset": "h3",
+            "color_scheme": "",
+            "border_style": "all",
+            "border_width": 1,
+            "border_radius": 12,
+            "input_type_preset": "paragraph",
+            "style_class": "button",
+            "display_type": "text",
+            "label": "Sign Up",
+            "integrated_button": true,
+            "button_type_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_FR8V4t",
+        "text_yBjExL",
+        "email_signup_gC9VWk"
+      ],
+      "name": "t:names.email_signup",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "divider_cJVK8K": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "divider_tfmUq6",
+    "eu_faqs_pqprEH",
+    "eu_image_box_grid_nqdVfN",
+    "eu_features_3_columns_LxHJrT",
+    "eu_features_RiDHUN",
+    "eu_faqs_PdW9kX",
+    "eu_images_slider_bXxdPR",
+    "eu_testimonial_features_xD9V9L",
+    "divider_q9M8Wy",
+    "eu_call_to_action_bfDnUz",
+    "eu_faqs_9zB6RG",
+    "eu_testimonial_slider_NERBbX",
+    "divider_qagLU7",
+    "eu_faqs_RFWLEq",
+    "product_list_zR9Cym",
+    "section_TrAdR7",
+    "section_kgKY6q",
+    "divider_cJVK8K"
+  ]
+}

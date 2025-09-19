@@ -1,0 +1,148 @@
+.eu-how-to-choose {
+  padding: 0;
+  margin-bottom: 80px;
+}
+
+.eu-how-to-choose.color-scheme-1 {
+  background: rgb(var(--color-scheme-1-background, 255 255 255));
+  color: rgb(var(--color-scheme-1-text, 26 26 26));
+}
+
+.eu-how-to-choose.color-scheme-2 {
+  color: rgb(var(--color-scheme-2-text, 26 26 26));
+}
+
+.eu-how-to-choose.color-scheme-3 {
+  background: rgb(var(--color-scheme-3-background, 26 26 26));
+  color: rgb(var(--color-scheme-3-text, 255 255 255));
+}
+
+.eu-how-to-choose__inner {
+  margin: 0 auto;
+}
+
+.eu-how-to-choose__header {
+  text-align: center;
+  line-height: 160%;
+  margin: 40px 0 70px;
+}
+
+.eu-how-to-choose__title {
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--color-heading);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.eu-how-to-choose__flowchart {
+  border: 3px solid #092622;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.eu-how-to-choose__steps {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.eu-how-to-choose__step {
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  border-top: 3px solid #000000FF;
+  display: flex;
+  width:33.3333%; /* 3 items per row on desktop */
+}
+
+.eu-how-to-choose__step-box {
+  margin-top: -24px;
+}
+
+.eu-how-to-choose__step-box {
+  background: #ffffff;
+  color: var(--color-heading);
+  margin-top: -26px;
+  padding: 6px 24px;
+  border: 3px solid #092622;
+}
+
+.eu-how-to-choose__step-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.eu-how-to-choose__step-description {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--color-heading);
+  max-width: 25rem;
+  padding: 20px 50px 50px;
+}
+
+.eu-how-to-choose__step-description p {
+  margin: 0;
+}
+
+.eu-how-to-choose__step-image {
+  text-align: center;
+}
+
+.eu-how-to-choose__step-image img {
+  height: 75px;
+  width: auto;
+  max-width: 400px;
+}
+
+/* Color scheme variations */
+.eu-how-to-choose.color-scheme-3 .eu-how-to-choose__title { color: #ffffff; }
+.eu-how-to-choose.color-scheme-3 .eu-how-to-choose__flowchart { border-color: #ffffff; background: rgba(42, 42, 42, 0.8); }
+.eu-how-to-choose.color-scheme-3 .eu-how-to-choose__step-box { border-color: #ffffff; }
+.eu-how-to-choose.color-scheme-3 .eu-how-to-choose__step-description { color: #cccccc; }
+.eu-how-to-choose.color-scheme-3 .eu-how-to-choose__connector { color: #cccccc; }
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .eu-how-to-choose__flowchart { padding: 4rem 3rem; }
+  .eu-how-to-choose__step-box { min-width: 16rem; padding: 0 12px; }
+  .eu-how-to-choose__step-title { font-size: 20px; }
+  .eu-how-to-choose__title.h0 { font-size: calc(var(--font-heading-scale) * 4rem); }
+  .eu-how-to-choose__title.h1 { font-size: calc(var(--font-heading-scale) * 3.2rem); }
+}
+
+@media screen and (max-width: 990px) {
+  .eu-how-to-choose__steps { flex-direction: column; gap: 4rem; }
+  .eu-how-to-choose__step { width: 100%; }
+  .eu-how-to-choose__connector { position: static; transform: rotate(90deg); margin: 2rem 0; }
+  .eu-how-to-choose__step-description { max-width: 35rem; }
+  .eu-how-to-choose__title.h0 { font-size: calc(var(--font-heading-scale) * 3.6rem); }
+  .eu-how-to-choose__title.h1 { font-size: calc(var(--font-heading-scale) * 2.8rem); }
+  .eu-how-to-choose__title.h2 { font-size: calc(var(--font-heading-scale) * 2.4rem); }
+}
+
+@media screen and (max-width: 749px) {
+  .eu-how-to-choose__inner { padding: 0; }
+  .eu-how-to-choose__flowchart { padding: 0; }
+  .eu-how-to-choose__steps { gap: 3rem; }
+  .eu-how-to-choose__step-box { min-width: 14rem; padding: 1.5rem 2rem; }
+  .eu-how-to-choose__step-title { font-size: 2rem; }
+  .eu-how-to-choose__step-description { font-size: 1.4rem; max-width: 30rem; }
+  .eu-how-to-choose__title.h1 { font-size: 32px; }
+}
+
+@media screen and (max-width: 480px) {
+  .eu-how-to-choose__steps { gap: 2rem; }
+  .eu-how-to-choose__step-box { min-width: 12rem; padding: 5px 10px; border: 3px solid #092622; }
+  .eu-how-to-choose__step-title { font-size: 20px; text-align: center; }
+  .eu-how-to-choose__step-description { font-size: 15px; padding: 20px; }
+  .eu-how-to-choose__connector { margin: 1rem 0; }
+}

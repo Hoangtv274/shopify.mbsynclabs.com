@@ -1,0 +1,381 @@
+{{ 'section-eu-product-compare.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign container_class = 'container'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+  assign bg_color = section.settings.background_color | default: '#ffffff'
+  assign text_color = section.settings.text_color | default: '#111111'
+  assign heading_color = section.settings.heading_color | default: text_color
+-%}
+
+{%- style -%}
+  .section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  #shopify-section-{{ section.id }} {
+    background-color: {{ bg_color }};
+    color: {{ text_color }};
+  }
+  #shopify-section-{{ section.id }} .eu-product-compare__title {
+    color: {{ heading_color }};
+  }
+{%- endstyle -%}
+
+<div class="section-template--padding">
+  <div class="{{ container_class }}">
+    <div class="eu-product-compare__inner">
+    {% if section.settings.title != blank %}
+      <div class="eu-product-compare__header">
+        <h2 class="eu-product-compare__title {{ section.settings.heading_size }}">
+          {{ section.settings.title }}
+        </h2>
+      </div>
+    {% endif %}
+    
+    {% if section.settings.description != blank %}
+      <div class="eu-product-compare__description">
+        {{ section.settings.description }}
+      </div>
+    {% endif %}
+
+    {% if section.blocks.size > 0 %}
+      <div class="eu-product-compare__layout">
+        <div class="eu-product-compare__sidebar">
+          <h3 class="eu-product-compare__sidebar-title">{{ section.settings.sidebar_title | default: 'Pick Your Path to Peak Mental Performance' }}</h3>
+          
+          {% assign feature_blocks = section.blocks | where: 'type', 'comparison_feature' %}
+          {% if feature_blocks.size > 0 %}
+            <div class="eu-product-compare__features">
+              {% for block in feature_blocks %}
+                <div class="eu-product-compare__feature" {{ block.shopify_attributes }}>
+                  {{ block.settings.feature_name }}
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+        
+        <div class="eu-product-compare__products">
+          {% assign product_blocks = section.blocks | where: 'type', 'product' %}
+          {% for block in product_blocks %}
+            <div class="eu-product-compare__product" {{ block.shopify_attributes }}>
+              <div class="eu-product-compare__product-name">
+                {%- assign product_link = block.settings.product_url -%}
+                {%- if block.settings.product != blank and product_link == blank -%}
+                  {%- assign product_link = block.settings.product.url -%}
+                {%- endif -%}
+                {%- if product_link != blank -%}
+                  <a href="{{ product_link }}" class="eu-product-compare__product-link">
+                    <h3>{{ block.settings.product_name }}</h3>
+                  </a>
+                {%- else -%}
+                  <h3>{{ block.settings.product_name }}</h3>
+                {%- endif -%}
+              </div>
+              
+              <div class="eu-product-compare__product-features">
+                {% for feature_block in feature_blocks %}
+                  <div class="eu-product-compare__product-feature">
+                    {% assign feature_key = 'feature_' | append: forloop.index %}
+                    {% assign feature_value = block.settings[feature_key] %}
+                    
+                    {% if feature_value == 'yes' %}
+                      <span class="eu-product-compare__yes">yes</span>
+                    {% elsif feature_value == 'no' %}
+                      <span class="eu-product-compare__no">no</span>
+                    {% else %}
+                      <span class="eu-product-compare__value">{{ feature_value }}</span>
+                    {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const compareLayout = document.querySelector('.eu-product-compare__layout');
+  
+  if (compareLayout && window.innerWidth <= 749) {
+    // Set initial scroll position to the right (end) on mobile
+    compareLayout.scrollLeft = compareLayout.scrollWidth - compareLayout.clientWidth;
+    
+    // Also set it after a small delay to ensure content is fully loaded
+    setTimeout(function() {
+      compareLayout.scrollLeft = compareLayout.scrollWidth - compareLayout.clientWidth;
+    }, 100);
+  }
+  
+  // Handle window resize
+  window.addEventListener('resize', function() {
+    if (compareLayout && window.innerWidth <= 749) {
+      compareLayout.scrollLeft = compareLayout.scrollWidth - compareLayout.clientWidth;
+    }
+  });
+});
+</script>
+
+{% schema %}
+{
+  "name": "EU Product Compare",
+  "tag": "section",
+  "class": "section eu-product-compare",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "The Same, But Different.",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "default": "<p>All three Magic Mind formulations share our 12-ingredient stack of nootropics, adaptogens, vitamins, and antioxidants—delivering a sharper mind, calm energy, and resilience to stress. The difference between the three is dosage.</p>",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "sidebar_title",
+      "default": "Pick Your Path to Peak Mental Performance",
+      "label": "Sidebar title"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#111111"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#111111"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "container_type",
+      "options": [
+        {
+          "value": "container",
+          "label": "Container"
+        },
+        {
+          "value": "full_width",
+          "label": "Full width"
+        }
+      ],
+      "default": "container",
+      "label": "Container type"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 60
+    }
+  ],
+  "blocks": [
+    {
+      "type": "comparison_feature",
+      "name": "Feature Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature_name",
+          "label": "Feature name",
+          "default": "Caffeine"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "name": "Product",
+      "settings": [
+        {
+          "type": "text",
+          "id": "product_name",
+          "label": "Product name",
+          "default": "Magic Mind"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Product"
+        },
+        {
+          "type": "url",
+          "id": "product_url",
+          "label": "Product URL",
+          "info": "Leave blank to use selected product URL"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Product image"
+        },
+        {
+          "type": "text",
+          "id": "feature_1",
+          "label": "Feature 1 value",
+          "default": "0 mg"
+        },
+        {
+          "type": "text",
+          "id": "feature_2",
+          "label": "Feature 2 value",
+          "default": "0 g"
+        },
+        {
+          "type": "text",
+          "id": "feature_3",
+          "label": "Feature 3 value",
+          "default": "yes"
+        },
+        {
+          "type": "text",
+          "id": "feature_4",
+          "label": "Feature 4 value",
+          "default": "yes"
+        },
+        {
+          "type": "text",
+          "id": "feature_5",
+          "label": "Feature 5 value",
+          "default": "yes"
+        },
+        {
+          "type": "text",
+          "id": "feature_6",
+          "label": "Feature 6 value",
+          "default": "yes"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Product Compare",
+      "blocks": [
+        {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Caffeine"
+          }
+        },
+        {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Sugar"
+          }
+        },
+        {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Sharper Mind"
+          }
+        },
+        {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Calm Energy™"
+          }
+        },
+        {
+          "type": "product",
+          "settings": {
+            "product_name": "Magic Mind Original",
+            "feature_1": "0 mg",
+            "feature_2": "0 g",
+            "feature_3": "yes",
+            "feature_4": "yes"
+          }
+        },
+        {
+          "type": "product",
+          "settings": {
+            "product_name": "Magic Mind Plus",
+            "feature_1": "55 mg",
+            "feature_2": "3 g",
+            "feature_3": "yes",
+            "feature_4": "yes"
+          }
+        },
+        {
+          "type": "product",
+          "settings": {
+            "product_name": "Magic Mind Max",
+            "feature_1": "165 mg",
+            "feature_2": "4 g",
+            "feature_3": "yes",
+            "feature_4": "yes"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

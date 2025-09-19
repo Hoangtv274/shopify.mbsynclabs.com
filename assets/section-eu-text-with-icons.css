@@ -1,0 +1,134 @@
+.eu-text-with-icons {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.section-template--padding {
+  padding-top: var(--padding-top, 0);
+  padding-bottom: var(--padding-bottom, 0);
+  padding-left: var(--padding-inline-start, 0);
+  padding-right: var(--padding-inline-end, 0);
+}
+
+.eu-text-with-icons__inner {
+  margin: 0 auto;
+  padding: 0 6rem;
+}
+
+.eu-text-with-icons__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.eu-text-with-icons__title {
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--color-heading);
+  margin: 0 0 2rem 0;
+  line-height: 1.2;
+}
+
+.eu-text-with-icons__description {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--color-heading);
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.eu-text-with-icons__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.eu-text-with-icons__layout--grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.eu-text-with-icons__layout--list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .eu-text-with-icons__inner {
+    padding: 0 4rem;
+  }
+  
+  .eu-text-with-icons__layout--grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 990px) {
+  .eu-text-with-icons__inner {
+    padding: 0 2rem;
+  }
+  
+  .eu-text-with-icons__title.h1 {
+    font-size: 32px;
+  }
+  
+  .eu-text-with-icons__layout--grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .eu-text-with-icons__inner {
+    padding: 0;
+  }
+  
+  .eu-text-with-icons__header {
+    margin-bottom: 3rem;
+  }
+  
+  .eu-text-with-icons__title.h1 {
+    font-size: 28px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .eu-text-with-icons__description {
+    font-size: 14px;
+  }
+  
+  .eu-text-with-icons__content {
+    gap: 1.5rem;
+  }
+  
+  .eu-text-with-icons__layout--grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .eu-text-with-icons__header {
+    margin-bottom: 2rem;
+  }
+  
+  .eu-text-with-icons__title {
+    font-size: 24px;
+    margin-bottom: 1rem;
+  }
+  
+  .eu-text-with-icons__description {
+    font-size: 13px;
+  }
+  
+  .eu-text-with-icons__content {
+    gap: 1rem;
+  }
+  
+  .eu-text-with-icons__layout--grid {
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,800 @@
+{%- comment -%}
+  Footer Main Section
+  Two column layout: footer__left (60%) and footer__right (40%)
+{%- endcomment -%}
+
+<style>
+  #shopify-section-{{ section.id }} {
+    --footer-main-padding-block: {% if section.settings.reduce_padding %}var(--spacing-6){% else %}var(--spacing-12){% endif %};
+  --footer-main-background: {{ section.settings.background_color | default: '#ffffff' }};
+  --footer-main-text-color: {{ section.settings.text_color | default: '#092622' }};
+}
+</style>
+
+<footer class="footer-main" style="background-color: var(--footer-main-background); color: var(--footer-main-text-color);">
+  <div class="container">
+    <div class="footer-main__wrapper">
+      {%- comment -%}Left Column - 60% width{%- endcomment -%}
+      <div class="footer__left">
+        {%- if section.settings.left_title != blank -%}
+          <h3 class="footer__left-title">{{ section.settings.left_title }}</h3>
+        {%- endif -%}
+
+        {%- if section.settings.left_content != blank -%}
+          <div class="footer__left-content">
+            {{ section.settings.left_content }}
+          </div>
+        {%- endif -%}
+
+        {%- comment -%}Left Image with Link{%- endcomment -%}
+        {%- if section.settings.left_image != blank -%}
+          <div class="footer__left-image">
+            {%- if section.settings.left_image_link != blank -%}
+              <a href="{{ section.settings.left_image_link }}" class="footer__image-link">
+                {{
+                  section.settings.left_image | image_url: width: 300 | image_tag: loading: 'lazy', class: 'footer__image'
+                }}
+              </a>
+            {%- else -%}
+              {{
+                section.settings.left_image | image_url: width: 300 | image_tag: loading: 'lazy', class: 'footer__image'
+              }}
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+
+        {%- comment -%}Left Background Image as Content{%- endcomment -%}
+        {%- if section.settings.left_background_image != blank -%}
+          {{
+            section.settings.left_background_image | image_url: width: 800 | image_tag: loading: 'lazy', class: 'footer__left__bg'
+          }}
+        {%- endif -%}
+
+        {%- comment -%}Newsletter Form{%- endcomment -%}
+        {%- if section.settings.show_newsletter -%}
+          <div class="footer__newsletter">
+            {%- if section.settings.newsletter_title != blank -%}
+              <h3 class="footer__newsletter-title">{{ section.settings.newsletter_title }}</h3>
+            {%- endif -%}
+
+            {%- if section.settings.newsletter_text != blank -%}
+              <p class="footer__newsletter-text">{{ section.settings.newsletter_text }}</p>
+            {%- endif -%}
+
+            {%- assign newsletter_form_id = 'footer-newsletter-form-' | append: section.id -%}
+
+            {%- form 'customer'
+              , id: newsletter_form_id
+              , class: 'footer__newsletter-form' -%}
+              {%- if form.posted_successfully? -%}
+                <div class="footer__newsletter-success">Thank you for subscribing!</div>
+              {%- else -%}
+                {%- if form.errors -%}
+                  {%- capture error_message -%}{{ form.errors.translated_fields['email'] }} {{ form.errors.messages['email'] }}{%- endcapture -%}
+                  <div class="footer__newsletter-error">{{ error_message }}</div>
+                {%- endif -%}
+
+                <input
+                  type="hidden"
+                  name="contact[tags]"
+                  value="newsletter">
+
+                <div class="footer__newsletter-input-group">
+                  <input
+                    type="email"
+                    name="contact[email]"
+                    class="footer__newsletter-input"
+                    placeholder="Enter your email"
+                    required
+                    autocomplete="email">
+                  <button type="submit" class="footer__newsletter-button">
+                    {{ section.settings.newsletter_button_text | default: 'Subscribe' }}
+                  </button>
+                </div>
+              {%- endif -%}
+
+              {%- if section.settings.newsletter_subtext != blank -%}
+                <p class="footer__newsletter-subtext">{{ section.settings.newsletter_subtext }}</p>
+              {%- endif -%}
+            {%- endform -%}
+          </div>
+        {%- endif -%}
+
+        <div class="footer__aside-bottom">
+          {%- if section.settings.show_payment_icons and shop.enabled_payment_types.size > 0 -%}
+            <div class="footer__payment-icons h-stack wrap gap-2">
+              {%- for type in shop.enabled_payment_types -%}
+                {{- type | payment_type_svg_tag -}}
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </div>
+
+        {%- comment -%}Menu links for left column{%- endcomment -%}
+        {%- if section.settings.left_menu != blank -%}
+          <nav class="footer__left-nav">
+            <ul class="footer__menu-list">
+              {%- for link in section.settings.left_menu.links -%}
+                <li class="footer__menu-item">
+                  <a href="{{ link.url }}" class="footer__menu-link">{{ link.title }}</a>
+                </li>
+              {%- endfor -%}
+            </ul>
+          </nav>
+        {%- endif -%}
+      </div>
+
+      {%- comment -%}Right Column - 40% width{%- endcomment -%}
+      <div class="footer__right">
+        {%- comment -%}Right Column Blocks{%- endcomment -%}
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'right_text' -%}
+              <div class="footer__right-block" {{ block.shopify_attributes }}>
+                {%- if block.settings.title != blank -%}
+                  <h3 class="footer__right-title">{{ block.settings.title }}</h3>
+                {%- endif -%}
+
+                {%- if block.settings.content != blank -%}
+                  <div class="footer__right-content">
+                    {{- block.settings.content -}}
+                  </div>
+                {%- endif -%}
+              </div>
+
+            {%- when 'right_menu' -%}
+              {%- if block.settings.menu != blank -%}
+                <div class="footer__right-block" {{ block.shopify_attributes }}>
+                  {%- if block.settings.show_menu_title -%}
+                    <h3 class="footer__right-title">{{ block.settings.menu.title }}</h3>
+                  {%- endif -%}
+
+                  <nav class="footer__right-nav">
+                    <ul class="footer__menu-list">
+                      {%- for link in block.settings.menu.links -%}
+                        <li class="footer__menu-item">
+                          <a href="{{ link.url }}" class="footer__menu-link">{{ link.title }}</a>
+                        </li>
+                      {%- endfor -%}
+                    </ul>
+                  </nav>
+                </div>
+              {%- endif -%}
+
+            {%- when 'social_media' -%}
+              <div class="footer__right-block footer__social-block" {{ block.shopify_attributes }}>
+                {%- if block.settings.title != blank -%}
+                  <h3 class="footer__right-title">{{ block.settings.title }}</h3>
+                {%- endif -%}
+                {%- if block.settings.show_social_icons -%}
+                  <ul class="list-social" role="list">
+                    {%- if block.settings.show_facebook -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_facebook_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-facebook' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.facebook' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_instagram -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_instagram_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-instagram' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.instagram' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_pinterest -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_pinterest_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-pinterest' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.pinterest' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_twitter -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_twitter_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-twitter' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.twitter' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_youtube -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_youtube_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-youtube' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.youtube' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_tiktok -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_tiktok_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-tiktok' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.tiktok' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_tumblr -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_tumblr_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-tumblr' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.tumblr' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_snapchat -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_snapchat_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-snapchat' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.snapchat' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                    {%- if block.settings.show_vimeo -%}
+                      <li class="list-social__item">
+                        <a href="{{ settings.social_vimeo_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+                          {%- render 'icon-vimeo' -%}
+                          <span class="visually-hidden">{{ 'general.social.links.vimeo' | t }}</span>
+                        </a>
+                      </li>
+                    {%- endif -%}
+                  </ul>
+                {%- endif -%}
+              </div>
+          {%- endcase -%}
+        {%- endfor -%}
+
+        {%- comment -%}Social media icons{%- endcomment -%}
+        {%- if section.settings.show_social_media -%}
+          <div class="footer__social">
+            {%- render 'social-media' -%}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+  .footer-main {
+    border-top: 2px solid #092622;
+  }
+  .footer-main .footer__left {
+    position: relative;
+    padding: 60px 8vw 60px 0px;
+    border-right: 2px solid #092622;
+    min-height: 765px;
+  }
+
+  .footer-main .footer__left h3 {
+    font-family: var(--font-primary);
+    color: #fff;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 40px;
+    margin-bottom: 16px;
+  }
+  .footer-main .footer__right {
+    padding-top: 45px;
+    padding-bottom: 40px;
+    padding-left: 8vw;
+  }
+
+  .footer__right-block:last-child {
+    margin-bottom: 0;
+  }
+  .footer-main__wrapper {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 0;
+    align-items: start;
+  }
+
+  .footer__left,
+  .footer__right {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+  }
+
+  .footer__left-title,
+  .footer__right-title {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    color: inherit;
+  }
+
+  .footer__right-title {
+    margin-bottom: 6px;
+  }
+  .footer__right-block {
+    margin-bottom: 24px;
+  }
+  .footer__right-block p {
+    margin: 0;
+  }
+
+  .footer__social-block {
+    margin-top: 16px;
+  }
+
+  .footer__social-block .list-social {
+    margin-top: 12px;
+  }
+
+  .footer__left-content,
+  .footer__right-content {
+    font-family: var(--font-primary);
+    font-size: var(--text-base);
+    line-height: 1.6;
+  }
+  .footer__right-content a {
+    text-decoration: underline;
+  }
+  .footer__right-content p {
+    font-family: var(--font-primary);
+    font-weight: 500;
+  }
+  .footer__right-content small {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .footer__left__bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: calc(100vw - 250px);
+    height: 100%;
+    object-fit: cover;
+    max-width: 100vw;
+  }
+  .footer__menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2);
+  }
+  .footer__menu-list li {
+    margin-bottom: 4px;
+  }
+  .footer__menu-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .footer__menu-link:hover {
+    opacity: 0.7;
+  }
+
+  .footer__social {
+    margin-top: var(--spacing-2);
+  }
+
+  .footer__social .social-media {
+    gap: var(--spacing-3);
+  }
+
+  .footer__social .social-media li a {
+    color: inherit;
+    transition: opacity 0.2s ease;
+  }
+
+  .footer__social .social-media li a:hover {
+    opacity: 0.7;
+  }
+
+  .footer__social .social-media svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Footer Image Styles */
+  .footer__left-image {
+    margin-bottom: 46px;
+  }
+
+  .footer__image-link {
+    display: inline-block;
+    transition: opacity 0.2s ease;
+  }
+
+  .footer__image-link:hover {
+    opacity: 0.8;
+  }
+
+  .footer__image {
+    width: 100%;
+    max-width: 60px;
+    height: auto;
+  }
+  .footer__left-image {
+    z-index: 99;
+  }
+  .footer__newsletter {
+    z-index: 99;
+  }
+
+  /* Newsletter Form Styles */
+  .footer__newsletter-title {
+    font-family: var(--font-primary);
+    font-size: var(--text-base);
+    font-weight: 600;
+    margin: 0 0 var(--spacing-2);
+    color: inherit;
+  }
+
+  .footer__newsletter-text {
+    font-family: var(--font-primary);
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+    margin: 0 0 80px;
+    line-height: 1.6;
+    opacity: 0.8;
+  }
+
+  .footer__newsletter-input-group {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    max-width: 550px;
+    margin-top: 56px;
+    padding-bottom: 8px;
+  }
+
+  .footer__newsletter-input {
+    flex: 1;
+    padding: 12px 0;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid #fff;
+    border-radius: 0;
+    background: transparent;
+    color: #fff;
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 500;
+    transition: border-color 0.2s ease;
+  }
+  .footer__newsletter-input:hover {
+    background-color: transparent !important;
+  }
+  .footer__newsletter-input::placeholder {
+    color: #fff;
+    opacity: 1;
+  }
+
+  .footer__newsletter-input:focus {
+    outline: none;
+  }
+
+  .footer__newsletter-button {
+    padding: 12px 32px;
+    background: transparent;
+    color: #fff;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid #fff;
+    border-radius: 0;
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .footer__newsletter-subtext {
+    font-size: var(--text-xs);
+    margin: 0;
+    opacity: 0.7;
+    line-height: 1.4;
+    display: none;
+  }
+
+  .footer__newsletter-success {
+    padding: var(--spacing-2) var(--spacing-3);
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 4px;
+    color: var(--color-green);
+    font-size: var(--text-sm);
+    margin-bottom: var(--spacing-2);
+  }
+
+  .footer__newsletter-error {
+    padding: var(--spacing-2) var(--spacing-3);
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 4px;
+    color: #ef4444;
+    font-size: var(--text-sm);
+    margin-bottom: var(--spacing-2);
+  }
+
+  /* Mobile responsive */
+  @media screen and (max-width: 768px) {
+    .footer-main__wrapper {
+      display: block !important;
+    }
+    .footer-main .container {
+      margin: 0;
+    }
+    .footer-main__container {
+      grid-template-columns: 1fr;
+      gap: var(--spacing-6);
+    }
+    .footer-main .footer__left .footer__left-title,
+  .footer-main .footer__left .footer__left-content {
+    display: none;
+  }
+  .footer-main .footer__left h3 {
+    font-size: 24px;
+  }
+  .footer__left-nav {
+    display: none !important;
+  }
+    .footer__left,
+    .footer__right {
+      width: 100%;
+    }
+    .footer-main .footer__left {
+      padding: 40px 20px;
+      min-height: unset;
+    }
+    .footer__left__bg {
+      width: 100%;
+    }
+
+    .footer__newsletter-input-group {
+      flex-direction: row;
+    }
+    .footer__newsletter-input {
+      font-size: 16px;
+    }
+    .footer__newsletter-button {
+      font-size: 16px;
+      width: 100%;
+      justify-content: center;
+      text-align: right;
+      padding: 12px 0
+    }
+    .footer-main .footer__right {
+      padding: 20px;
+    }
+  }
+</style>
+
+{% schema %}
+  {
+    "name": "Footer Main",
+    "tag": "section",
+    "class": "shopify-section--footer-main",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Left Column (60%)"
+      },
+      {
+        "type": "text",
+        "id": "left_title",
+        "label": "Left column title",
+        "default": "About Us"
+      },
+      {
+        "type": "richtext",
+        "id": "left_content",
+        "label": "Left column content",
+        "default": "<p>Add your company information and details here.</p>"
+      },
+      {
+        "type": "link_list",
+        "id": "left_menu",
+        "label": "Left column menu"
+      }, {
+        "type": "header",
+        "content": "Left Column Image"
+      }, {
+        "type": "image_picker",
+        "id": "left_image",
+        "label": "Upload image",
+        "info": "Recommended size: 300x200px"
+      }, {
+        "type": "url",
+        "id": "left_image_link",
+        "label": "Image link URL"
+      }, {
+        "type": "image_picker",
+        "id": "left_background_image",
+        "label": "Left background image",
+        "info": "Recommended size: 800x600px"
+      }, {
+        "type": "header",
+        "content": "Newsletter"
+      }, {
+        "type": "checkbox",
+        "id": "show_newsletter",
+        "label": "Show newsletter form",
+        "default": false
+      }, {
+        "type": "text",
+        "id": "newsletter_title",
+        "label": "Newsletter title",
+        "default": "Subscribe to our newsletter"
+      }, {
+        "type": "text",
+        "id": "newsletter_text",
+        "label": "Newsletter description",
+        "default": "Get the latest updates and offers."
+      }, {
+        "type": "text",
+        "id": "newsletter_button_text",
+        "label": "Button text",
+        "default": "Subscribe"
+      }, {
+        "type": "text",
+        "id": "newsletter_subtext",
+        "label": "Newsletter subtext",
+        "default": "You can unsubscribe at any time."
+      }, {
+        "type": "header",
+        "content": "Social Media"
+      }, {
+        "type": "checkbox",
+        "id": "show_social_media",
+        "label": "Show social media icons",
+        "default": true
+      }, {
+        "type": "header",
+        "content": "Appearance"
+      }, {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background color",
+        "default": "#ffffff"
+      }, {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text color",
+        "default": "#092622"
+      }, {
+        "type": "checkbox",
+        "id": "reduce_padding",
+        "label": "Reduce padding",
+        "default": false
+      }
+    ],
+    "blocks": [
+      {
+        "type": "right_text",
+        "name": "Right Text Block",
+        "settings": [
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Right column title",
+            "default": "Quick Links"
+          }, {
+            "type": "textarea",
+            "id": "content",
+            "label": "Right column content (HTML supported)",
+            "default": "<p>Add your content here.</p>"
+          }
+        ]
+      }, {
+        "type": "right_menu",
+        "name": "Right Menu Block",
+        "settings": [
+          {
+            "type": "link_list",
+            "id": "menu",
+            "label": "Menu",
+            "default": "footer"
+          }, {
+            "type": "checkbox",
+            "id": "show_menu_title",
+            "label": "Show menu title",
+            "default": true
+          }
+        ]
+      }, {
+        "type": "social_media",
+        "name": "Social Media Block",
+        "settings": [
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Social media title",
+            "default": "Follow Us"
+          }, {
+            "type": "checkbox",
+            "id": "show_social_icons",
+            "label": "Show social media icons",
+            "default": true
+          }, {
+            "type": "header",
+            "content": "Select Social Media Icons"
+          }, {
+            "type": "checkbox",
+            "id": "show_facebook",
+            "label": "Show Facebook",
+            "default": true
+          }, {
+            "type": "checkbox",
+            "id": "show_instagram",
+            "label": "Show Instagram",
+            "default": true
+          }, {
+            "type": "checkbox",
+            "id": "show_pinterest",
+            "label": "Show Pinterest",
+            "default": false
+          }, {
+            "type": "checkbox",
+            "id": "show_twitter",
+            "label": "Show Twitter",
+            "default": false
+          }, {
+            "type": "checkbox",
+            "id": "show_youtube",
+            "label": "Show YouTube",
+            "default": true
+          }, {
+            "type": "checkbox",
+            "id": "show_tiktok",
+            "label": "Show TikTok",
+            "default": false
+          }, {
+            "type": "checkbox",
+            "id": "show_tumblr",
+            "label": "Show Tumblr",
+            "default": false
+          }, {
+            "type": "checkbox",
+            "id": "show_snapchat",
+            "label": "Show Snapchat",
+            "default": false
+          }, {
+            "type": "checkbox",
+            "id": "show_vimeo",
+            "label": "Show Vimeo",
+            "default": false
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Footer Main",
+        "blocks": [
+          {
+            "type": "right_text"
+          },
+          {
+            "type": "social_media"
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

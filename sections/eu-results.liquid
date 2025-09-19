@@ -1,0 +1,410 @@
+{{ 'section-eu-results.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .eu-results-{{ section.id }} {
+    background-color: {{ section.settings.background_color | default: '#ffffff' }};
+    color: {{ section.settings.text_color | default: '#1a1a1a' }};
+  }
+
+  .eu-results-{{ section.id }} .eu-results__title {
+    color: {{ section.settings.title_color | default: '#1a1a1a' }};
+  }
+
+  .eu-results-{{ section.id }} .eu-results__results-title {
+    color: {{ section.settings.results_title_color | default: '#1a1a1a' }};
+  }
+
+  .eu-results-{{ section.id }} {
+    --percentage-color: {{ section.settings.percentage_color | default: '#6D388B' }};
+  }
+
+  .eu-results-{{ section.id }} .eu-results__inner {
+    align-items: {{ section.settings.alignment | default: 'center' }};
+  }
+{%- endstyle -%}
+
+<div class="eu-results eu-results-{{ section.id }} section-{{ section.id }}-padding">
+  <div class="page-width">
+    <div class="eu-results__inner">
+      
+      {% comment %} Content Section {% endcomment %}
+      {% assign content_index = 0 %}
+      <div class="eu-results__content-container{% if section.settings.layout == 'results_first' %} eu-results__content-container--results-first{% endif %}">
+        {%- unless section.settings.title == blank -%}
+          {% assign content_index = 1 %}
+          <h2 class="eu-results__title {{ section.settings.heading_size }}">
+            {{ section.settings.title }}
+          </h2>
+        {%- endunless -%}
+        
+        {%- unless section.settings.text == blank -%}
+          {% assign content_index = 1 %}
+          <div class="eu-results__description">
+            {{ section.settings.text }}
+          </div>
+        {%- endunless -%}
+        
+        {%- if section.settings.image != blank -%}
+          {%- capture sizes -%}
+            (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 50 | divided_by: 2 }}px,
+            (min-width: 900px) calc((100vw - 130px) / 2), (min-width: 700px) 600px, calc(100vw - 50px)
+          {%- endcapture -%}
+          <div class="eu-results__image">
+            {{
+              section.settings.image
+              | image_url: width: 1500
+              | image_tag: loading: 'lazy', sizes: sizes, widths: '165, 360, 535, 750, 1070, 1500'
+            }}
+          </div>
+        {%- endif -%}
+      </div>
+
+      {% comment %} Results Section {% endcomment %}
+      <div class="eu-results__results-container">
+        <div class="eu-results__results{% if section.settings.layout == 'results_first' %} eu-results__results--first{% endif %}">
+          {%- unless section.settings.results_title == blank -%}
+            <h3 class="eu-results__results-title {{ section.settings.results_title_size }} eu-results__results-title--{{ section.settings.results_title_alignment }}">
+              {{ section.settings.results_title }}
+            </h3>
+          {%- endunless -%}
+          
+          {%- unless section.settings.results_description == blank -%}
+            <div class="eu-results__results-description eu-results__results-description--{{ section.settings.results_title_alignment }}">
+              {{ section.settings.results_description }}
+            </div>
+          {%- endunless -%}
+          
+          <div class="eu-results__rows">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'result_row' -%}
+                <div class="eu-results__row" {{ block.shopify_attributes }}>
+                  <div class="eu-results__row-content">
+                    <div class="eu-results__percentage" style="--percentage: {{ block.settings.percentage }}%">
+                      <svg viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="40" class="eu-results__percentage-circle-bg"></circle>
+                        <circle cx="50" cy="50" r="40" class="eu-results__percentage-circle-progress"></circle>
+                      </svg>
+                      <span class="eu-results__percentage-number">{{ block.settings.percentage }}%</span>
+                    </div>
+                    <div class="eu-results__row-text">
+                      {{ block.settings.result_text }}
+                    </div>
+                  </div>
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+          
+          {%- unless section.settings.caption == blank -%}
+            <div class="eu-results__caption">
+              {{ section.settings.caption }}
+            </div>
+          {%- endunless -%}
+          
+          {%- if section.settings.button_label != blank -%}
+            <div class="eu-results__button-wrapper">
+              <a
+                {% if section.settings.button_link %}
+                  href="{{ section.settings.button_link }}"
+                {% else %}
+                  role="link" aria-disabled="true"
+                {% endif %}
+                class="eu-results__button button button--primary"
+              >
+                {{ section.settings.button_label | escape }}
+              </a>
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "EU Results",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "options": [
+        {
+          "value": "content_first",
+          "label": "Content first"
+        },
+        {
+          "value": "results_first",
+          "label": "Results first"
+        }
+      ],
+      "default": "content_first",
+      "label": "Desktop layout"
+    },
+    {
+      "type": "select",
+      "id": "alignment",
+      "options": [
+        {
+          "value": "flex-start",
+          "label": "Top"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "flex-end",
+          "label": "Bottom"
+        }
+      ],
+      "default": "center",
+      "label": "Vertical alignment"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "default": "Our Results",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h3",
+          "label": "Small"
+        },
+        {
+          "value": "h2",
+          "label": "Medium"
+        },
+        {
+          "value": "h1",
+          "label": "Large"
+        }
+      ],
+      "default": "h2",
+      "label": "Heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "default": "<p>See the amazing results our customers have achieved with our products.</p>",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "header",
+      "content": "Results"
+    },
+    {
+      "type": "text",
+      "id": "results_title",
+      "default": "Customer Results",
+      "label": "Results heading"
+    },
+    {
+      "type": "select",
+      "id": "results_title_size",
+      "options": [
+        {
+          "value": "h4",
+          "label": "Small"
+        },
+        {
+          "value": "h3",
+          "label": "Medium"
+        },
+        {
+          "value": "h2",
+          "label": "Large"
+        }
+      ],
+      "default": "h3",
+      "label": "Results heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "results_description",
+      "label": "Results description"
+    },
+    {
+      "type": "select",
+      "id": "results_title_alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left",
+      "label": "Results alignment"
+    },
+    {
+      "type": "richtext",
+      "id": "caption",
+      "default": "<p>Results based on customer surveys and feedback.</p>",
+      "label": "Caption"
+    },
+    {
+      "type": "header",
+      "content": "Button"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "results_title_color",
+      "label": "Results title color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "percentage_color",
+      "label": "Percentage color",
+      "default": "#6D388B"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "result_row",
+      "name": "Result row",
+      "settings": [
+        {
+          "type": "range",
+          "id": "percentage",
+          "min": 0,
+          "max": 100,
+          "default": 90,
+          "step": 1,
+          "label": "Percentage"
+        },
+        {
+          "type": "richtext",
+          "id": "result_text",
+          "default": "<p>Customers noticed significant improvement</p>",
+          "label": "Result text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Results",
+      "blocks": [
+        {
+          "type": "result_row",
+          "settings": {
+            "percentage": 95,
+            "result_text": "<p>Customers saw improvement in their condition</p>"
+          }
+        },
+        {
+          "type": "result_row",
+          "settings": {
+            "percentage": 87,
+            "result_text": "<p>Would recommend to friends and family</p>"
+          }
+        },
+        {
+          "type": "result_row",
+          "settings": {
+            "percentage": 92,
+            "result_text": "<p>Felt results within the first week</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,131 @@
+.text-with-icon {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.text-with-icon__content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-direction: row;
+}
+
+.text-with-icon__icon {
+
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-with-icon__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.text-with-icon__svg-icon {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.text-with-icon__text {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.5;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.text-with-icon__text.rte {
+  font-size: 16px;
+}
+
+.text-with-icon__text.paragraph,
+.text-with-icon__text.paragraph p {
+  font-size: 16px;
+}
+
+.text-with-icon__text.h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-with-icon__text.h2 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.text-with-icon__text.h3 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.text-with-icon__text.h4 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* Layout variations */
+.text-with-icon.layout-vertical .text-with-icon__content {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.text-with-icon.layout-horizontal .text-with-icon__content {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 749px) {
+  .text-with-icon__content {
+    gap: 8px;
+  }
+  
+  .text-with-icon__text.h1 {
+    font-size: 28px;
+  }
+  
+  .text-with-icon__text.h2 {
+    font-size: 24px;
+  }
+  
+  .text-with-icon__text.h3 {
+    font-size: 20px;
+  }
+  
+  .text-with-icon__text.h4 {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .text-with-icon__content {
+    gap: 6px;
+  }
+  
+  .text-with-icon__text.h1 {
+    font-size: 24px;
+  }
+  
+  .text-with-icon__text.h2 {
+    font-size: 20px;
+  }
+  
+  .text-with-icon__text.h3 {
+    font-size: 18px;
+  }
+  
+  .text-with-icon__text.h4 {
+    font-size: 16px;
+  }
+}

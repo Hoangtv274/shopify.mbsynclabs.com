@@ -1,0 +1,99 @@
+{{ 'section-eu-step-card.css' | asset_url | stylesheet_tag }}
+
+<style>
+  .eu-step-card {
+    background-color: {{ section.settings.background_color }};
+  }
+
+  .eu-step-card__title {
+    color: {{ section.settings.title_color }};
+  }
+  .eu-step-card__button {
+    background-color: {{ section.settings.button_background_color }};
+    color: {{ section.settings.button_text_color }};
+  }
+
+  .eu-step-card__button:hover {
+    background-color: {{ section.settings.button_background_color | color_darken: 10 }};
+  }
+</style>
+
+<div class="eu-step-card">
+  <div class="container">
+    <div class="eu-step-card__header">
+      <h2 class="eu-step-card__title">{{ section.settings.title }}</h2>
+    </div>
+
+    <div class="eu-step-card__slider-wrapper">
+      {% assign scroll_area_id = 'eu-step-card-carousel-' | append: section.id %}
+      <scroll-carousel selector=".eu-step-card__item" id="{{ scroll_area_id }}" class="eu-step-card__items scroll-area bleed">
+        {% for block in section.blocks %}
+          {% if block.type == 'step_item' %}
+            <div class="eu-step-card__item" {{ block.shopify_attributes }}>
+              <div class="eu-step-card__number">{{ forloop.index }}</div>
+              <span class="eu-step-card__time">{{ block.settings.time }}</span>
+              <h3 class="eu-step-card__item-title">{{ block.settings.title }}</h3>
+              <div class="eu-step-card__description">{{ block.settings.description }}</div>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </scroll-carousel>
+      {% if section.blocks.size > 1 %}
+        {% render 'scrollbar', observes: scroll_area_id, show_buttons: true %}
+      {% endif %}
+    </div>
+
+    {% if section.settings.button_text != blank and section.settings.button_link != blank %}
+      <div class="eu-step-card__button-wrapper">
+        <a href="{{ section.settings.button_link }}" class="eu-step-card__button">
+          {{ section.settings.button_text }}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "EU Step Card",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "Bio-Rhythm Protocol" },
+    { "type": "text", "id": "button_text", "label": "Button text", "default": "See Full Protocol" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "header", "content": "Colors" },
+    { "type": "color", "id": "background_color", "label": "Background color", "default": "#f5f0e5" },
+    { "type": "color", "id": "title_color", "label": "Title color", "default": "#1a2b2b" },
+    { "type": "color", "id": "card_background_color", "label": "Card background color", "default": "#ffffff" },
+    { "type": "color", "id": "number_background_color", "label": "Number background color", "default": "#1a6b5b" },
+    { "type": "color", "id": "number_color", "label": "Number color", "default": "#ffffff" },
+    { "type": "color", "id": "item_title_color", "label": "Item title color", "default": "#1a2b2b" },
+    { "type": "color", "id": "description_color", "label": "Description color", "default": "#4a4a4a" },
+    { "type": "color", "id": "button_background_color", "label": "Button background color", "default": "#1a6b5b" },
+    { "type": "color", "id": "button_text_color", "label": "Button text color", "default": "#ffffff" }
+  ],
+  "blocks": [
+    {
+      "type": "step_item",
+      "name": "Step Item",
+      "limit": 6,
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Morning Activation" },
+        { "type": "textarea", "id": "description", "label": "Description", "default": "Prime focus and energy systems with cortisol-supporting adaptogens and cognitive enhancers" },
+        { "type": "text", "id": "time", "label": "Time", "default": "6:00 - 10:00 AM" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Step Card",
+      "blocks": [
+        { "type": "step_item", "settings": { "title": "Morning Activation", "description": "Prime focus and energy systems with cortisol-supporting adaptogens and cognitive enhancers", "time": "6:00 - 10:00 AM" } },
+        { "type": "step_item", "settings": { "title": "Afternoon Sustain", "description": "Maintain performance and clarity through the afternoon dip with sustained-release compounds", "time": "12:00 - 4:00 PM" } },
+        { "type": "step_item", "settings": { "title": "Night Recovery", "description": "Optimize recovery and restoration with sleep-promoting and muscle recovery nutrients", "time": "8:00 - 10:00 PM" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

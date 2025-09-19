@@ -1,0 +1,856 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "heading": {
+          "type": "text",
+          "name": "Title",
+          "settings": {
+            "text": "<h1>{{ closest.page.title }}</h1>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "page-content": {
+          "type": "page-content",
+          "settings": {},
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "page-content"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "eu_image_box_grid_qcJLf3": {
+      "type": "eu-image-box-grid",
+      "blocks": {
+        "grid_image_box_RRxTQR": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/The_Optimized_Bio-Rhythm_Cycle_1.png",
+            "title": "Lion’s Mane Mushroom",
+            "description": ""
+          }
+        },
+        "grid_image_box_CW9JPh": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Ingredients-Vitamin_B12.webp",
+            "title": "Vitamin B complex",
+            "description": ""
+          }
+        },
+        "grid_image_box_q6kQqn": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/images_1.jpg",
+            "title": "L-Theanine",
+            "description": ""
+          }
+        },
+        "grid_image_box_h4gpFr": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/16.png",
+            "title": "Caffeine",
+            "description": ""
+          }
+        },
+        "grid_image_box_GagrYf": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/17.png",
+            "title": "Panax Ginseng",
+            "description": ""
+          }
+        },
+        "grid_image_box_eNAbYR": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/C_c0f3179f-7023-4d5e-87e5-ed02ef0b6302.png",
+            "title": "Vitamin C",
+            "description": ""
+          }
+        },
+        "grid_image_box_9f8Ypg": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/OxidoZinc99-1.jpg",
+            "title": "Zinc",
+            "description": ""
+          }
+        },
+        "grid_image_box_E694e7": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Reishi_Mushroom.png",
+            "title": "Reishi Mushroom",
+            "description": ""
+          }
+        },
+        "grid_image_box_nR7Hnb": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Echinacea.png",
+            "title": "Echinacea",
+            "description": ""
+          }
+        },
+        "grid_image_box_gacXnA": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Elderberry_Extract.png",
+            "title": "Elderberry Extract",
+            "description": ""
+          }
+        },
+        "grid_image_box_jygAGM": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Melatonin.png",
+            "title": "Melatonin",
+            "description": ""
+          }
+        },
+        "grid_image_box_YCxqNN": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/GABA.png",
+            "title": "GABA",
+            "description": ""
+          }
+        },
+        "grid_image_box_RYhfC8": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Magnesium_Glycinate.png",
+            "title": "Magnesium Glycinate",
+            "description": ""
+          }
+        },
+        "grid_image_box_q3ijyC": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Chamomile_Extract.png",
+            "title": "Chamomile Extract",
+            "description": ""
+          }
+        },
+        "grid_image_box_k7fgnq": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Passion_Flower.png",
+            "title": "Passion Flower",
+            "description": ""
+          }
+        },
+        "grid_image_box_JTG3UP": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/what_is_ashwagandha_image.jpg",
+            "title": "Ashwagandha",
+            "description": ""
+          }
+        },
+        "grid_image_box_C8ND4Y": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Rhodiola_Rosea_0aee7094-5f3c-4185-9c47-59ac76d5f51c.png",
+            "title": "Rhodiola Rosea",
+            "description": ""
+          }
+        },
+        "grid_image_box_BfJzem": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Holy_Basi.png",
+            "title": "Holy Basi",
+            "description": ""
+          }
+        },
+        "grid_image_box_RJBk4p": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Schisandra_Berry.png",
+            "title": "Schisandra Berry",
+            "description": ""
+          }
+        },
+        "grid_image_box_6mmVL7": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Lemon_Balm.png",
+            "title": "Lemon Balm",
+            "description": ""
+          }
+        },
+        "grid_image_box_CzBdQe": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Maca_Root.png",
+            "title": "Maca Root",
+            "description": ""
+          }
+        },
+        "grid_image_box_pkrF4V": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Tongkat_Ali.png",
+            "title": "Tongkat Ali",
+            "description": ""
+          }
+        },
+        "grid_image_box_EzrYF6": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Tribulus_Terrestris.png",
+            "title": "Tribulus Terrestris",
+            "description": ""
+          }
+        },
+        "grid_image_box_fBMwCq": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Fenugreek.png",
+            "title": "Fenugreek",
+            "description": ""
+          }
+        },
+        "grid_image_box_derdVC": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Shatavari.png",
+            "title": "Shatavari",
+            "description": ""
+          }
+        },
+        "grid_image_box_K3qhUg": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Zinc_B6.png",
+            "title": "Zinc + B6",
+            "description": ""
+          }
+        },
+        "grid_image_box_FNrc4M": {
+          "type": "grid_image_box",
+          "settings": {
+            "image": "shopify://shop_images/Saffron_Extract.png",
+            "title": "Saffron Extract",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "grid_image_box_RRxTQR",
+        "grid_image_box_CW9JPh",
+        "grid_image_box_q6kQqn",
+        "grid_image_box_h4gpFr",
+        "grid_image_box_GagrYf",
+        "grid_image_box_eNAbYR",
+        "grid_image_box_9f8Ypg",
+        "grid_image_box_E694e7",
+        "grid_image_box_nR7Hnb",
+        "grid_image_box_gacXnA",
+        "grid_image_box_jygAGM",
+        "grid_image_box_YCxqNN",
+        "grid_image_box_RYhfC8",
+        "grid_image_box_q3ijyC",
+        "grid_image_box_k7fgnq",
+        "grid_image_box_JTG3UP",
+        "grid_image_box_C8ND4Y",
+        "grid_image_box_BfJzem",
+        "grid_image_box_RJBk4p",
+        "grid_image_box_6mmVL7",
+        "grid_image_box_CzBdQe",
+        "grid_image_box_pkrF4V",
+        "grid_image_box_EzrYF6",
+        "grid_image_box_fBMwCq",
+        "grid_image_box_derdVC",
+        "grid_image_box_K3qhUg",
+        "grid_image_box_FNrc4M"
+      ],
+      "name": "EU Image Box Grid",
+      "settings": {
+        "heading": "From Nature To Your Daily-Sync",
+        "heading_size": "h2",
+        "description": "<p>Each backed by clinical research, sustainably sourced, and standardized for potency</p>",
+        "text_alignment": "center",
+        "items_per_row": "4",
+        "image_ratio": "square",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_KKwRT8": {
+      "type": "section",
+      "blocks": {
+        "text_zGwR3p": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Our nutrients can't do it alone.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-primary)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_gBmb3P": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "Explore The Combination",
+            "link": "shopify://collections",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_zGwR3p",
+        "button_gBmb3P"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": true,
+        "overlay_color": "#f7f7f7",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 60
+      }
+    },
+    "section_PTEjLc": {
+      "type": "section",
+      "blocks": {
+        "text_aEftGc": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Everything You Need to Know</h2>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_Jjjk3a": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Get answers to the most common questions about the Bio-Rhythm Stack.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "accordion_yJ3wVt": {
+          "type": "accordion",
+          "name": "t:names.accordion",
+          "settings": {
+            "icon": "caret",
+            "dividers": true,
+            "type_preset": "h5",
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "accordion_row_zUpKnT": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "How quickly will I see the results?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_PTLERJ": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Most users notice improved focus and energy within the first week. Sleep quality typically improves within 3-5 days of consistent use. For optimal results, we recommend following the complete protocol for 30 days to allow your bio-rhythms to fully synchronize.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_PTLERJ"
+              ]
+            },
+            "accordion_row_hEL93U": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Are there any side effects?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_xGdLzN": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Our formulas use clinically-studied ingredients at safe, effective dosages. Side effects are rare, but some users may experience mild digestive sensitivity when first starting. We recommend taking with food if you have a sensitive stomach. Always consult your healthcare provider before starting any new supplement regimen.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_xGdLzN"
+              ]
+            },
+            "accordion_row_mrncdB": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "Can I take these with other supplements?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_PVgqCT": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>The Bio-Rhythm Stack is designed to be a complete system, reducing the need for additional supplements. However, it's generally safe to combine with basic vitamins like Vitamin C or D. Avoid taking with other sleep aids or stimulants. Consult your healthcare provider if you're taking prescription medications.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_PVgqCT"
+              ]
+            },
+            "accordion_row_LaHTzB": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "How does the subscription work?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_4jQDEY": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Subscribe and save 50% on your monthly delivery. You can pause, skip, or cancel anytime through your account dashboard. We'll send you a reminder email before each shipment, and you have full control over your delivery schedule. No hidden fees or cancellation charges.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_4jQDEY"
+              ]
+            },
+            "accordion_row_DP3wxP": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "What's your return policy?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_6UMbiy": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>We offer a 30-day money-back guarantee. If you're not completely satisfied with your results, contact our support team for a full refund. We stand behind the quality and effectiveness of our Bio-Rhythm Stack and want you to feel confident in your investment.</p>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_6UMbiy"
+              ]
+            },
+            "accordion_row_AkctRj": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "Do I need to take all five products?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_BGxJHb": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>While each product works independently, the Bio-Rhythm Stack is designed to work synergistically for optimal results. You can start with individual products or smaller bundles, but the complete system provides the most comprehensive benefits for mastering your daily performance.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_BGxJHb"
+              ]
+            },
+            "accordion_row_9R7JXE": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "What makes liquid drops better than pills?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_Q8tPgM": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Liquid drops offer superior bioavailability and faster absorption compared to pills. They bypass the digestive breakdown process, allowing nutrients to enter your bloodstream more quickly and efficiently. Plus, they're easier to customize dosing and integrate seamlessly into your daily routine.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_Q8tPgM"
+              ]
+            },
+            "accordion_row_DtxerA": {
+              "type": "_accordion-row",
+              "name": "t:names.accordion_dash_row",
+              "settings": {
+                "heading": "How should I time each product?",
+                "open_by_default": false,
+                "icon": "none",
+                "width": 20
+              },
+              "blocks": {
+                "text_DpyJwe": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Follow our Bio-Rhythm Protocol: NeuroFuel AM upon waking (6-8 AM), ImmuneCore+ mid-morning (10 AM), ZenMode as needed for stress (2-4 PM ideal), HeartSync early evening (6-8 PM), and DeepReset PM 30 minutes before bed (9-10 PM). Each bottle includes detailed timing instructions.</p>",
+                    "width": "100%",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_DpyJwe"
+              ]
+            }
+          },
+          "block_order": [
+            "accordion_row_zUpKnT",
+            "accordion_row_hEL93U",
+            "accordion_row_mrncdB",
+            "accordion_row_LaHTzB",
+            "accordion_row_DP3wxP",
+            "accordion_row_AkctRj",
+            "accordion_row_9R7JXE",
+            "accordion_row_DtxerA"
+          ]
+        }
+      },
+      "block_order": [
+        "text_aEftGc",
+        "text_Jjjk3a",
+        "accordion_yJ3wVt"
+      ],
+      "custom_css": [
+        ".section-wrapper {padding-left: 320px; padding-right: 320px; margin: 0 auto; background: #fff;}",
+        "@media (max-width: 768px) {.section-wrapper {padding-left: 0; padding-right: 0; }}"
+      ],
+      "name": "t:names.faq_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eu_image_box_grid_qcJLf3",
+    "section_KKwRT8",
+    "section_PTEjLc"
+  ]
+}

@@ -1,0 +1,1315 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product-information",
+      "blocks": {
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
+          "settings": {
+            "media_presentation": "carousel",
+            "media_columns": "two",
+            "image_gap": 12,
+            "large_first_image": true,
+            "icons_style": "chevron_large",
+            "slideshow_controls_style": "dots",
+            "slideshow_mobile_controls_style": "dots",
+            "thumbnail_position": "bottom",
+            "thumbnail_width": 44,
+            "aspect_ratio": "1",
+            "constrain_to_viewport": true,
+            "media_fit": "cover",
+            "media_radius": 12,
+            "extend_media": false,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": false,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
+          "settings": {
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 24,
+            "sticky_details_desktop": true,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 32,
+            "padding-block-end": 16,
+            "padding-inline-start": 12,
+            "padding-inline-end": 12
+          },
+          "blocks": {
+            "product_title_GnyQiN": {
+              "type": "product-title",
+              "name": "t:names.title",
+              "settings": {
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "reviews": {
+              "type": "review",
+              "settings": {
+                "custom_rating_enabled": true,
+                "custom_rating": 4.5,
+                "custom_rating_count": 1643,
+                "stars_style": "shaded",
+                "show_number": true,
+                "rating_color": "foreground",
+                "type_preset": "paragraph",
+                "alignment": "left"
+              },
+              "blocks": {}
+            },
+            "price_a7krng": {
+              "type": "price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": true,
+                "show_tax_info": true,
+                "type_preset": "h3",
+                "width": "100%",
+                "alignment": "left",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "color": "var(--color-foreground)",
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_RkmUhb": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>🧠<em>Ignite Your Day, Restore Your Night</em></p>",
+                "width": "100%",
+                "max_width": "none",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 12,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "variant_picker_R3rGDr": {
+              "type": "variant-picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": true,
+                "alignment": "left",
+                "padding-block-start": 12,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "recurpay_subscriptions_app_recurpay_app_block_widget_gR6Cgk": {
+              "type": "shopify://apps/recurpay-subscriptions-app/blocks/recurpay-app-block-widget/c600a513-dad8-4030-8697-de47c18881f2",
+              "settings": {
+                "multiply_price_with_quantity": true,
+                "show_price_in_frequency_dropdown": true
+              }
+            },
+            "buy_buttons_eYQEYi": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": false,
+                "show_pickup_availability": false,
+                "gift_card_form": true,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            },
+            "product_description_LfDYCg": {
+              "type": "product-description",
+              "name": "t:names.product_description",
+              "settings": {
+                "text": "{{ closest.product.description }}",
+                "width": "fit-content",
+                "max_width": "none",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-primary--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "accordion_g8EVVp": {
+              "type": "accordion",
+              "name": "Accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "type_preset": "h4",
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 16,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_VyFryh": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Core Ingredients",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_McjMWz": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<ul><li>Lion's Mane Extract (500mg): Fuels neurogenesis and neural protection; research shows 58% cognitive enhancement within 2 weeks.</li><li>Rhodiola Rosea (300mg): An adaptogen that combats stress-induced fatigue; reduces mental exhaustion by 47% (PubMed 2023).</li><li>L-Theanine (200mg): Promotes alpha brain waves for calm alertness; synergizes with natural stimulants to eliminate jitters.</li><li>Magnesium Glycinate (200mg): Enhances GABA activity to relax muscles and mind; improves sleep quality by 42%.</li><li>Valerian Root (150mg): Reduces sleep latency by 36%; ensures deep REM cycles critical for memory consolidation.</li><li>Melatonin (3mg Time-Release): Aligns circadian rhythm with a gentle release; boosts deep sleep duration by 35%.</li></ul>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_McjMWz"
+                  ]
+                },
+                "accordion_row_aaFerA": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How Your Flow State Evolves",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_DNPAct": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p><strong>Week 1</strong>: Sharper mornings cut through brain fog, less afternoon drag—feel the initial rhythm alignment kick in. </p><p><strong>Weeks 2-3</strong>: Steady energy sustains through high-stakes meetings, evenings bring a calm you haven’t felt in years. </p><p><strong>Month 1+</strong>: Peak flow becomes your new norm—unlocking 67% better focus, 50% deeper recovery, turning daily grind into effortless empire-building. </p><p><strong>Long-term</strong>: Cumulative resilience<br/>against burnout, fueling your desires without the fear of collapse.</p>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_DNPAct"
+                  ]
+                },
+                "accordion_row_JkhXhE": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Money-Back Guarantee",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_KbHaD7": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Try our product RISK-FREE with 30 days money back guarantee.</p>",
+                        "width": "100%",
+                        "max_width": "none",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_KbHaD7"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_VyFryh",
+                "accordion_row_aaFerA",
+                "accordion_row_JkhXhE"
+              ]
+            },
+            "payment_icons_yqeFR4": {
+              "type": "payment-icons",
+              "name": "t:names.payment_icons",
+              "settings": {
+                "horizontal_alignment": "center",
+                "gap": 10,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_title_GnyQiN",
+            "reviews",
+            "price_a7krng",
+            "text_RkmUhb",
+            "variant_picker_R3rGDr",
+            "recurpay_subscriptions_app_recurpay_app_block_widget_gR6Cgk",
+            "buy_buttons_eYQEYi",
+            "product_description_LfDYCg",
+            "accordion_g8EVVp",
+            "payment_icons_yqeFR4"
+          ]
+        }
+      },
+      "settings": {
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": true,
+        "limit_details_width": false,
+        "gap": 32,
+        "color_scheme": "scheme-2",
+        "padding-block-start": 32,
+        "padding-block-end": 32
+      }
+    },
+    "section_R4iVNX": {
+      "type": "section",
+      "blocks": {
+        "text_t6kaND": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p><strong>The Science of Peak Flow Mastery</strong></p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h1",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_X4LMYz": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Your body’s <strong>natural rhythms</strong>—cortisol for wakefulness, melatonin for sleep—are your allies in high performance, but modern life turns them against you.</p><p><br/>Screen-heavy days shift cortisol peaks by <strong>68%</strong> (<strong>Harvard Business Review</strong>), causing afternoon slumps that sabotage productivity, while delayed melatonin<br/>makes sleep shallow, stealing 35% of your recovery (<strong>Sleep Research Society</strong>). </p><p><strong>The Peak Flow Duo</strong> fights this with precision: NeuroFuel AM primes your brain’s neurotransmitters for razor-sharp starts, <strong>DeepReset PM</strong> resets your nervous system for deep, restorative sleep. Clinical studies back this—users report <strong>45% higher energy</strong> sustainability and <strong>67% improved cognitive clarity</strong>, transforming pain into power.</p>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "image_cLHHDV": {
+          "type": "image",
+          "name": "t:names.image",
+          "settings": {
+            "image": "shopify://shop_images/HORMONE_LEVELS_c1a15829-c5f2-4020-9f64-6bae748c0cc3.jpg",
+            "link": "",
+            "image_ratio": "adapt",
+            "width": "custom",
+            "custom_width": 89,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100,
+            "height": "fill",
+            "border": "solid",
+            "border_width": 0,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_t6kaND",
+        "text_X4LMYz",
+        "image_cLHHDV"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "large",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 50,
+        "padding-block-end": 50
+      }
+    },
+    "eu_faqs_Mitt4Q": {
+      "type": "eu-faqs",
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "<strong>Synergy Benefit</strong>",
+        "heading_size": "h1",
+        "description": "<p><strong>NeuroFuel AM</strong> ignites your day with ambition-fueling focus, while <strong>DeepReset PM</strong> erases the pain of fatigue—together, they <strong>sync your rhythms</strong> to prevent the terror of unfulfilled potential, <strong>delivering a flow state</strong> that lasts.</p>",
+        "image": "shopify://shop_images/info_2_9b71490b-a4c5-4ca0-b240-aafc9a8230d0.png",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "full_width",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_images_slider_CpLi9h": {
+      "type": "eu-images-slider",
+      "blocks": {
+        "slider_image_zXyM86": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/4_ebdc61d6-2292-45b2-8918-3cb2173236ad.jpg",
+            "caption": ""
+          }
+        },
+        "slider_image_NHV69H": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/sanpham1.png",
+            "caption": ""
+          }
+        },
+        "slider_image_tTYLHk": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/NEUROFUEL_AM.png",
+            "caption": ""
+          }
+        },
+        "slider_image_LmbJWQ": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/PM.png",
+            "caption": ""
+          }
+        },
+        "slider_image_rUwa9M": {
+          "type": "slider_image",
+          "settings": {
+            "image": "shopify://shop_images/9_41d8316d-8c8d-4a13-8902-f4410218c8f8.webp",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "slider_image_zXyM86",
+        "slider_image_NHV69H",
+        "slider_image_tTYLHk",
+        "slider_image_LmbJWQ",
+        "slider_image_rUwa9M"
+      ],
+      "name": "EU Images Slider",
+      "settings": {
+        "heading": "Formulated In-House. Delivered Direct to You.",
+        "heading_size": "h2",
+        "description": "",
+        "items_per_slide": "3",
+        "image_ratio": "adapt",
+        "show_dots": true,
+        "show_arrows": true,
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "eu_faqs_URLYcQ": {
+      "type": "eu-faqs",
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "<strong>Quality & Purity Guarantee</strong>",
+        "heading_size": "h2",
+        "description": "",
+        "image": "shopify://shop_images/guarantee-Photoroom_b514d760-3e40-4dd5-a7bb-6f9702bdf719.png",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "full_width",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_PGHWDa": {
+      "type": "section",
+      "blocks": {
+        "group_a988gq": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_ayte8J": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<p>Simple Daily Use</p>",
+                "width": "100%",
+                "max_width": "none",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_gnTHhG": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>🌅 <strong>Timing:</strong> NeuroFuel AM upon waking; DeepReset PM 30 minutes before bed. </p><p>📏 <strong>Dosage: Accelerated Use:</strong> 2 mL per day (2 full droppers). Recommended for faster results or during periods of high stress, fatigue, or immune challenge.</p><p><strong>Standard Use:</strong> 1 mL per day (1 full dropper). Ideal for long-term, steady rhythm alignment</p><p><strong>🥣 Best With: </strong>AM with breakfast to stabilize energy; PM on an empty stomach for fast wind-down. </p><p><strong>📅 Consistency:</strong> Daily duo builds momentum—skip one, and feel the dip in your edge. </p><p><strong>🔄 Starter Tip:</strong> Begin with a full dropper (15 drops) for the first 3 days to accelerate rhythm sync. </p><p>Pro Tip from Users: \"I drop NeuroFuel in my morning coffee—now my days flow like a well-oiled machine, no more evening crashes stealing my family time.\" - Alex M., Tech Founder, Seattle<br/></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 12,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "image_XydYRU": {
+              "type": "image",
+              "settings": {
+                "image": "shopify://shop_images/1_99057f8a-fbc3-486a-bf15-addfc710979c.png",
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "fill",
+                "custom_width": 80,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_ayte8J",
+            "text_gnTHhG",
+            "image_XydYRU"
+          ]
+        }
+      },
+      "block_order": [
+        "group_a988gq"
+      ],
+      "name": "t:names.image_with_text",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "eu_faqs_aJmG9W": {
+      "type": "eu-faqs",
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "<strong>How Your Flow State Evolves</strong>",
+        "heading_size": "h2",
+        "description": "<p>Month 1+: Peak flow becomes your new norm—unlocking 67% better focus, 50% deeper recovery, turning daily grind into effortless empire-building. </p><p>Long-term: Cumulative resilience against burnout, fueling your desires without the fear of collapse.</p>",
+        "image": "shopify://shop_images/info_3_c914b62f-2b68-4117-a09d-886abe542cd4.png",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_call_to_action_66AJaG": {
+      "type": "eu-call-to-action",
+      "custom_css": [
+        ".eu-call-to-action {padding: 0;}"
+      ],
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "<strong>The High-Performance Flow Stack</strong>",
+        "heading_size": "h2",
+        "description": "<p>Don’t just survive your day—master it. <strong>The Peak Flow Duo</strong> isn’t mere supplements; it’s your bridge from <strong>the pain of disrupted </strong>rhythms to the unlocked potential of peak performance, preventing downtime that kills your dreams. Imagine waking with ambition <strong>fulfilled</strong>, sleeping with <strong>victories secured</strong>—<strong>your empire awaits.</strong></p>",
+        "features": "",
+        "button_text": "Subscribes now",
+        "button_url": "shopify://products/am-pm",
+        "media_type": "image",
+        "image": "shopify://shop_images/info_5_07743415-ffaf-43b5-816d-b0cd4d98c3fc.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_testimonial_slider_3yQW6r": {
+      "type": "eu-testimonial-slider",
+      "blocks": {
+        "testimonial_item_WLjR3a": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "I’ve been struggling with brain fog and sluggish mornings for months. After a week of using NeuroFuel AM, I genuinely feel sharper within 30 minutes of taking it. No jitters, just clarity.",
+            "author_name": "Sarah T., 34,",
+            "author_title": "Wellness Coach",
+            "avatar": "shopify://shop_images/testimonial_89e07692-8fb0-42ae-82e9-12ec001a20dd.webp",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_XKfkGR": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "I used to get run down every few weeks. Since taking ImmuneCore+ daily, I haven’t had a single dip in energy or immune crash. The Reishi and Cordyceps combo just works. It’s now part of my morning ritual, no question.",
+            "author_name": "Jenna R., 29,",
+            "author_title": "UX Designer",
+            "avatar": "shopify://shop_images/testimonial_2_9c87759e-9667-48d5-8ccf-f58915b1ba7f.webp",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_mPPeVJ": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "My recovery time is shorter, and my sleep is deeper since starting ImmuneCore+. I didn’t expect immune support to also help with adrenal function and stress, but this truly feels like an all-in-one adaptogenic shield.",
+            "author_name": "Daniel K., 42,",
+            "author_title": "Corporate Attorney",
+            "avatar": "shopify://shop_images/testimonial_3_c068d53f-0957-4358-ab73-e8cef3e0d8a2.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_RGF8NU": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "Between kids, clients, and long commutes, I needed something to keep my system balanced. ImmuneCore+ has been a game changer. I feel more grounded and rarely get sick—even when my whole house catches something.",
+            "author_name": "David N., 48,",
+            "author_title": "Consultant & Dad of Two",
+            "avatar": "shopify://shop_images/testimonial_4.webp",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_item_WLjR3a",
+        "testimonial_item_XKfkGR",
+        "testimonial_item_mPPeVJ",
+        "testimonial_item_RGF8NU"
+      ],
+      "name": "EU Testimonial Slider",
+      "settings": {
+        "title": "Testimonials",
+        "subtitle": "",
+        "show_navigation": true,
+        "auto_scroll": false,
+        "auto_scroll_speed": 5000,
+        "background_color": "#f8f9fa",
+        "title_color": "#1a1a1a",
+        "subtitle_color": "#1a1a1a",
+        "card_background": "#ffffff",
+        "card_border_color": "#e5e7eb",
+        "content_color": "#202020",
+        "star_color": "#ffce00",
+        "author_name_color": "#1f2937",
+        "author_title_color": "#6b7280",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "product_list_zR9Cym": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "static": true,
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_list_text_zDAmEe": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<p>Shop The Full Collection</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h2",
+                "font": "var(--font-primary--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_list_text_zDAmEe"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 0,
+            "inherit_color_scheme": false,
+            "color_scheme": "scheme-e1e09ff5-6396-47cd-ad7a-c05470cf2a2e",
+            "border": "none",
+            "border_width": 0,
+            "border_opacity": 100,
+            "border_radius": 10,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_card_gallery_Hf6KQF": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "square",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group_VPQXaP": {
+              "type": "_product-card-group",
+              "name": "t:names.group",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "space-between",
+                "vertical_alignment": "flex-end",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 4,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "product_title_hHha9n": {
+                  "type": "product-title",
+                  "name": "t:names.product_title",
+                  "settings": {
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h4",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price_gL8gJK": {
+                  "type": "price",
+                  "name": "t:names.product_price",
+                  "settings": {
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "h5",
+                    "width": "fit-content",
+                    "alignment": "right",
+                    "font": "var(--font-primary)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "color": "var(--color-foreground)",
+                    "padding-block-start": 8,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "swatches_Fhf4Yz": {
+                  "type": "swatches",
+                  "name": "t:names.swatches",
+                  "settings": {
+                    "product_swatches_alignment": "flex-start",
+                    "product_swatches_alignment_mobile": "flex-start",
+                    "hide_padding": false,
+                    "product_swatches_padding_top": 4,
+                    "product_swatches_padding_bottom": 0,
+                    "product_swatches_padding_left": 0,
+                    "product_swatches_padding_right": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "product_title_hHha9n",
+                "price_gL8gJK",
+                "swatches_Fhf4Yz"
+              ]
+            }
+          },
+          "block_order": [
+            "product_card_gallery_Hf6KQF",
+            "group_VPQXaP"
+          ]
+        }
+      },
+      "name": "Featured collection",
+      "settings": {
+        "collection": "all",
+        "layout_type": "grid",
+        "carousel_on_mobile": false,
+        "max_products": 4,
+        "columns": 4,
+        "mobile_columns": "2",
+        "mobile_card_size": "60cqw",
+        "columns_gap": 12,
+        "rows_gap": 12,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "horizontal_alignment": "flex-start",
+        "gap": 28,
+        "color_scheme": "scheme-1",
+        "padding-block-start": 60,
+        "padding-block-end": 72
+      }
+    },
+    "175758831994ad0e5b": {
+      "type": "_blocks",
+      "blocks": {
+        "klaviyo_reviews_product_reviews_UPFqrn": {
+          "type": "shopify://apps/klaviyo-reviews/blocks/product-reviews/db20e365-d984-4ac4-9655-e1588d951ca9",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "klaviyo_reviews_product_reviews_UPFqrn"
+      ],
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "section_XKjhLK": {
+      "type": "section",
+      "blocks": {
+        "text_PiNgmL": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Join The Daily Sync</h2>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_FxeUcr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’ll share science-backed insights for optimizing your day in every way (sleep, diet, exercise, routines, mindfulness, & more!) — not to mention events, discounts, and exclusive merch and partnerships.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "paragraph",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "email_signup_QAqdwP": {
+          "type": "email-signup",
+          "settings": {
+            "width": "custom",
+            "custom_width": 50,
+            "inherit_color_scheme": true,
+            "heading": "",
+            "heading_preset": "h3",
+            "color_scheme": "",
+            "border_style": "all",
+            "border_width": 1,
+            "border_radius": 100,
+            "input_type_preset": "paragraph",
+            "style_class": "button-unstyled",
+            "display_type": "arrow",
+            "label": "Sign Up",
+            "integrated_button": true,
+            "button_type_preset": "paragraph",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_PiNgmL",
+        "text_FxeUcr",
+        "email_signup_QAqdwP"
+      ],
+      "name": "t:names.email_signup",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "divider_bDYRCT": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_R4iVNX",
+    "eu_faqs_Mitt4Q",
+    "eu_images_slider_CpLi9h",
+    "eu_faqs_URLYcQ",
+    "section_PGHWDa",
+    "eu_faqs_aJmG9W",
+    "eu_call_to_action_66AJaG",
+    "eu_testimonial_slider_3yQW6r",
+    "product_list_zR9Cym",
+    "175758831994ad0e5b",
+    "section_XKjhLK",
+    "divider_bDYRCT"
+  ]
+}

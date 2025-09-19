@@ -1,0 +1,253 @@
+{%- liquid
+  assign timer_enabled = settings.cart_reserved_timer_enabled | default: true
+  assign timer_minutes = settings.cart_reserved_time_minutes | default: 15
+  assign timer_message = settings.cart_reserved_timer_message | default: "Complete your order within {time} to secure your items"
+  
+  if timer_enabled == false
+    assign show_timer = false
+  else
+    assign show_timer = true
+  endif
+  
+  # Split message and replace placeholder
+  assign message_parts = timer_message | split: "{time}"
+  assign message_before = message_parts[0]
+  assign message_after = message_parts[1]
+-%}
+
+{% if show_timer %}
+<div class="cart-reserved-timer" id="cart-reserved-timer">
+  <div class="cart-reserved-timer__content">
+    <div class="cart-reserved-timer__icon">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 1C4.134 1 1 4.134 1 8s3.134 7 7 7 7-3.134 7-7-3.134-7-7-7zm0 12.6c-3.09 0-5.6-2.51-5.6-5.6S4.91 2.4 8 2.4s5.6 2.51 5.6 5.6-2.51 5.6-5.6 5.6z" fill="currentColor"/>
+        <path d="M8.5 4.5h-1v3.5l2.8 1.6.4-.8-2.2-1.2V4.5z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="cart-reserved-timer__text">
+      <span class="cart-reserved-timer__message">{{ message_before }}<span class="cart-reserved-timer__countdown"></span>{{ message_after }}</span>
+    </div>
+  </div>
+  <div class="cart-reserved-timer__progress">
+    <div class="cart-reserved-timer__progress-bar"></div>
+  </div>
+</div>
+
+<script>
+  class CartReservedTimer {
+    constructor() {
+      this.timer = document.getElementById('cart-reserved-timer');
+      if (!this.timer) return;
+      
+      this.countdownElement = this.timer.querySelector('.cart-reserved-timer__countdown');
+      this.progressBar = this.timer.querySelector('.cart-reserved-timer__progress-bar');
+      this.totalMinutes = {{ timer_minutes }};
+      this.totalSeconds = this.totalMinutes * 60;
+      
+      this.init();
+    }
+    
+    init() {
+      // Get or create timer start time
+      const timerKey = 'cart_reserved_timer_start';
+      let startTime = localStorage.getItem(timerKey);
+      
+      if (!startTime) {
+        startTime = Date.now();
+        localStorage.setItem(timerKey, startTime);
+      }
+      
+      this.startTime = parseInt(startTime);
+      this.updateTimer();
+      
+      // Update every second
+      this.interval = setInterval(() => {
+        this.updateTimer();
+      }, 1000);
+      
+      // Clear timer on page unload or cart clear
+      window.addEventListener('beforeunload', () => {
+        this.clearTimer();
+      });
+    }
+    
+    updateTimer() {
+      const now = Date.now();
+      const elapsed = Math.floor((now - this.startTime) / 1000);
+      const remaining = Math.max(0, this.totalSeconds - elapsed);
+      
+      if (remaining <= 0) {
+        this.handleTimerExpired();
+        return;
+      }
+      
+      const minutes = Math.floor(remaining / 60);
+      const seconds = remaining % 60;
+      
+      // Update countdown display
+      if (this.countdownElement) {
+        this.countdownElement.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+      }
+      
+      // Update progress bar
+      if (this.progressBar) {
+        const progress = ((this.totalSeconds - remaining) / this.totalSeconds) * 100;
+        this.progressBar.style.width = `${progress}%`;
+        
+        // Change color based on remaining time
+        if (remaining <= 60) {
+          this.progressBar.classList.add('cart-reserved-timer__progress-bar--urgent');
+        } else if (remaining <= 300) {
+          this.progressBar.classList.add('cart-reserved-timer__progress-bar--warning');
+        } else {
+          this.progressBar.classList.remove('cart-reserved-timer__progress-bar--urgent', 'cart-reserved-timer__progress-bar--warning');
+        }
+      }
+    }
+    
+    handleTimerExpired() {
+      if (this.interval) {
+        clearInterval(this.interval);
+      }
+      
+      // Show expired message
+      if (this.countdownElement) {
+        this.countdownElement.textContent = '0:00';
+      }
+      
+      // Add expired class
+      this.timer.classList.add('cart-reserved-timer--expired');
+      
+      // Optionally clear cart or show warning
+      console.log('Cart reservation expired');
+    }
+    
+    clearTimer() {
+      if (this.interval) {
+        clearInterval(this.interval);
+      }
+      localStorage.removeItem('cart_reserved_timer_start');
+    }
+    
+    resetTimer() {
+      this.clearTimer();
+      this.startTime = Date.now();
+      localStorage.setItem('cart_reserved_timer_start', this.startTime);
+      this.updateTimer();
+      
+      if (!this.interval) {
+        this.interval = setInterval(() => {
+          this.updateTimer();
+        }, 1000);
+      }
+    }
+  }
+  
+  // Initialize when DOM is ready
+  document.addEventListener('DOMContentLoaded', () => {
+    new CartReservedTimer();
+  });
+  
+  // Reset timer when items are added to cart
+  document.addEventListener('cart:updated', () => {
+    const timer = new CartReservedTimer();
+    timer.resetTimer();
+  });
+</script>
+
+<style>
+  .cart-reserved-timer {
+    background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+    color: white;
+    padding: 6px 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cart-reserved-timer__content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .cart-reserved-timer__icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .cart-reserved-timer__text {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .cart-reserved-timer__message {
+    line-height: 1.4;
+  }
+  
+  .cart-reserved-timer__countdown {
+    font-weight: 700;
+    font-family: monospace;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin: 0 2px;
+  }
+  
+  .cart-reserved-timer__progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+  }
+  
+  .cart-reserved-timer__progress-bar {
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    width: 0%;
+    transition: width 1s ease, background-color 0.3s ease;
+  }
+  
+  .cart-reserved-timer__progress-bar--warning {
+    background: #ffa500;
+  }
+  
+  .cart-reserved-timer__progress-bar--urgent {
+    background: #ff4444;
+    animation: pulse 1s infinite;
+  }
+  
+  .cart-reserved-timer--expired {
+    background: linear-gradient(135deg, #666, #888);
+  }
+  
+  .cart-reserved-timer--expired .cart-reserved-timer__countdown {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+  
+  @media (max-width: 749px) {
+    .cart-reserved-timer {
+      padding: 10px 12px;
+      margin-bottom: 8px;
+    }
+    
+    .cart-reserved-timer__text {
+      font-size: 13px;
+    }
+  }
+</style>
+{% endif %}

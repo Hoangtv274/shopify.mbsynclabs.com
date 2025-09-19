@@ -1,0 +1,113 @@
+{% comment %}
+  Section: Ingredient Stack +
+  Renders a button inside product pages. Clicking the button opens a modal showing supplement facts and rich text fields.
+{% endcomment %}
+
+{{ 'section-ingredient-stack.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'section-ingredient-stack.js' | asset_url }}" defer></script>
+
+<div class="ingredient-stack" data-section-id="{{ section.id }}">
+  <button type="button" class="ingredient-stack__trigger button button-secondary" data-ingredient-open>
+    {{ section.settings.button_label | default: 'Ingredient Stack +' }}
+  </button>
+
+  <div class="ingredient-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="IngredientModalTitle-{{ section.id }}" data-ingredient-modal>
+    <div class="ingredient-modal__backdrop" data-ingredient-close tabindex="-1"></div>
+    <div class="ingredient-modal__dialog" role="document">
+      <button type="button" class="ingredient-modal__close" aria-label="Close" data-ingredient-close>✕</button>
+
+      <div class="ingredient-modal__grid">
+        <div class="ingredient-modal__col ingredient-modal__col--left">
+          {% if section.settings.left_logo != blank %}
+            {{ section.settings.left_logo | image_url: width: 300 | image_tag: loading: 'lazy', class: 'ingredient-modal__logo' }}
+          {% endif %}
+          {% if section.settings.left_title != blank %}
+            <h3 class="ingredient-modal__left-title" id="IngredientModalTitle-{{ section.id }}">{{ section.settings.left_title }}</h3>
+          {% endif %}
+          {% if section.settings.left_intro != blank %}
+            <div class="ingredient-modal__intro rte">{{ section.settings.left_intro }}</div>
+          {% endif %}
+
+          {% if section.blocks.size > 0 %}
+            <ul class="ingredient-benefits" role="list">
+              {% for block in section.blocks %}
+                {% case block.type %}
+                  {% when 'ingredient_benefit' %}
+                    <li class="ingredient-benefits__item" {{ block.shopify_attributes }}>
+                      {% if block.settings.title != blank %}
+                        <h4 class="ingredient-benefits__title">{{ block.settings.title }}</h4>
+                      {% endif %}
+                      {% if block.settings.subtitle != blank %}
+                        <p class="ingredient-benefits__subtitle">{{ block.settings.subtitle }}</p>
+                      {% endif %}
+                      {% if block.settings.description != blank %}
+                        <div class="ingredient-benefits__desc rte">{{ block.settings.description }}</div>
+                      {% endif %}
+                    </li>
+                {% endcase %}
+              {% endfor %}
+            </ul>
+          {% endif %}
+
+          {% if section.settings.how_to_use_title != blank %}
+            <h4 class="ingredient-howto__title">{{ section.settings.how_to_use_title }}</h4>
+          {% endif %}
+          {% if section.settings.how_to_use != blank %}
+            <div class="ingredient-howto rte">{{ section.settings.how_to_use }}</div>
+          {% endif %}
+        </div>
+
+        <div class="ingredient-modal__col ingredient-modal__col--right">
+          {% if section.settings.facts_title != blank %}
+            <h3 class="ingredient-modal__facts-title">{{ section.settings.facts_title }}</h3>
+          {% endif %}
+          {% if section.settings.facts_table != blank %}
+            <div class="ingredient-facts rte">{{ section.settings.facts_table }}</div>
+          {% endif %}
+          {% if section.settings.facts_note != blank %}
+            <div class="ingredient-facts__note rte">{{ section.settings.facts_note }}</div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Ingredient Stack +",
+  "tag": "section",
+  "class": "shopify-section--ingredient-stack",
+  "settings": [
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Ingredient Stack +" },
+
+    { "type": "header", "content": "Left column" },
+    { "type": "image_picker", "id": "left_logo", "label": "Left logo" },
+    { "type": "text", "id": "left_title", "label": "Left title", "default": "Our Magic Formula" },
+    { "type": "richtext", "id": "left_intro", "label": "Left intro" },
+
+    { "type": "header", "content": "How to use" },
+    { "type": "text", "id": "how_to_use_title", "label": "How to use title", "default": "How to use:" },
+    { "type": "richtext", "id": "how_to_use", "label": "How to use content" },
+
+    { "type": "header", "content": "Right column (Supplement Facts)" },
+    { "type": "text", "id": "facts_title", "label": "Facts title", "default": "Supplement Facts" },
+    { "type": "richtext", "id": "facts_table", "label": "Facts table (HTML)" },
+    { "type": "richtext", "id": "facts_note", "label": "Facts note" }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient_benefit",
+      "name": "Benefit item",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Lion's Mane, Bacopa, Cognizin®" },
+        { "type": "text", "id": "subtitle", "label": "Subtitle (italic)", "default": "for a sharper mind" },
+        { "type": "richtext", "id": "description", "label": "Description" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "Ingredient Stack +", "category": "Product" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,296 @@
+{{ 'section-eu-faqs.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign container_class = 'container'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+-%}
+
+{%- style -%}
+  .eu-faqs-{{ section.id }}.section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+    background-color: {{ section.settings.background_color | default: '#ffffff' }};
+    color: {{ section.settings.text_color | default: '#1a1a1a' }};
+  }
+{%- endstyle -%}
+
+<div class="eu-faqs eu-faqs-{{ section.id }} section-template--padding">
+  <div class="{{ container_class }}">
+    <div class="eu-faqs__inner">
+      <div class="eu-faqs__layout">
+        {% if section.settings.image != blank %}
+          <div class="eu-faqs__image">
+            <img
+              src="{{ section.settings.image | image_url: width: 600 }}"
+              alt="{{ section.settings.image.alt | escape }}"
+              width="600"
+              height="600"
+              loading="lazy"
+            >
+          </div>
+        {% endif %}
+        
+        <div class="eu-faqs__content">
+          {% if section.settings.title != blank %}
+            <h2 class="eu-faqs__title {{ section.settings.heading_size }}">
+              {{ section.settings.title }}
+            </h2>
+          {% endif %}
+          
+          {% if section.settings.description != blank %}
+            <div class="eu-faqs__description">
+              {{ section.settings.description }}
+            </div>
+          {% endif %}
+          
+          {% if section.blocks.size > 0 %}
+            <div class="eu-faqs__accordion">
+              {% for block in section.blocks %}
+                <div class="eu-faqs__item" {{ block.shopify_attributes }}>
+                  <button 
+                    class="eu-faqs__question" 
+                    type="button"
+                    aria-expanded="false"
+                    data-faq-toggle
+                  >
+                    <svg class="eu-faqs__icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <line x1="2" y1="8" x2="14" y2="8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                      <line class="vertical-line" x1="8" y1="2" x2="8" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span class="eu-faqs__question-text">{{ block.settings.question }}</span>
+                  </button>
+                  <div class="eu-faqs__answer" data-faq-content>
+                    <div class="eu-faqs__answer-inner">
+                      {{ block.settings.answer }}
+                    </div>
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>  
+</div>
+
+<script>
+function initFAQ() {
+  const faqItems = document.querySelectorAll('.eu-faqs__item');
+  
+  faqItems.forEach((item, index) => {
+    const question = item.querySelector('.eu-faqs__question');
+    const answer = item.querySelector('.eu-faqs__answer');
+    
+    if (!question || !answer) return;
+    
+    // Remove any existing click listeners
+    const newQuestion = question.cloneNode(true);
+    question.parentNode.replaceChild(newQuestion, question);
+    
+    // Add fresh click listener
+    newQuestion.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      
+      const isOpen = answer.style.display === 'block';
+      
+      // Close all other FAQ answers
+      document.querySelectorAll('.eu-faqs__answer').forEach(otherAnswer => {
+        otherAnswer.style.display = 'none';
+      });
+      
+      // Reset all question states
+      document.querySelectorAll('.eu-faqs__question').forEach(otherQuestion => {
+        otherQuestion.setAttribute('aria-expanded', 'false');
+      });
+      
+      // Toggle current answer
+      if (isOpen) {
+        answer.style.display = 'none';
+        newQuestion.setAttribute('aria-expanded', 'false');
+      } else {
+        answer.style.display = 'block';
+        newQuestion.setAttribute('aria-expanded', 'true');
+      }
+    });
+    
+    // Initialize as closed
+    answer.style.display = 'none';
+    newQuestion.setAttribute('aria-expanded', 'false');
+  });
+}
+
+// Initialize when DOM is ready
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initFAQ);
+} else {
+  initFAQ();
+}
+
+// Also initialize after a delay to ensure everything is loaded
+setTimeout(initFAQ, 1000);
+</script>
+
+{% schema %}
+{
+  "name": "EU FAQ's",
+  "tag": "section",
+  "class": "section eu-faqs",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "A Smarter Path to a Better Brain",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "default": "<p>Using pharmaceutical-grade nano-encapsulation technology, Magic Mind delivers more of what you pay for.</p>",
+      "label": "Description"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "container_type",
+      "options": [
+        {
+          "value": "container",
+          "label": "Container"
+        },
+        {
+          "value": "full_width",
+          "label": "Full width"
+        }
+      ],
+      "default": "container",
+      "label": "Container type"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 60
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "Works in minutes, not hours"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer",
+          "default": "<p>Our nano-encapsulation technology ensures faster absorption and quicker results compared to traditional supplements.</p>"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU FAQ's",
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Works in minutes, not hours",
+            "answer": "<p>Our nano-encapsulation technology ensures faster absorption and quicker results compared to traditional supplements.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "More of what you pay for",
+            "answer": "<p>Advanced delivery system maximizes bioavailability, ensuring you get the full benefit of every ingredient.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Smooth, all-day performance",
+            "answer": "<p>Sustained release formula provides consistent energy and focus without crashes or jitters.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Tastes better, feels better",
+            "answer": "<p>Natural flavoring and premium ingredients create a pleasant experience while delivering powerful results.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

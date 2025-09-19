@@ -1,0 +1,45 @@
+{% liquid
+  assign block_settings = block.settings
+  assign icon_size = block_settings.icon_size | default: 24
+  assign text_content = block_settings.text | default: 'Add your text here'
+%}
+
+<div class="text-with-icon text-with-icon-{{ block.id }}" {{ block.shopify_attributes }}>
+  <div class="text-with-icon__content">
+    {% comment %} Icon Section {% endcomment %}
+    {% if block_settings.custom_icon != blank %}
+      <div class="text-with-icon__icon">
+        <img 
+          src="{{ block_settings.custom_icon | image_url: width: icon_size }}"
+          alt="{{ block_settings.custom_icon.alt | escape }}"
+          width="{{ icon_size }}"
+          height="{{ icon_size }}"
+          loading="lazy"
+        >
+      </div>
+    {% elsif block_settings.icon != 'none' and block_settings.icon != blank %}
+      <div class="text-with-icon__icon">
+        {% render 'icon-or-image',
+          icon: block_settings.icon,
+          width: icon_size,
+          class_name: 'text-with-icon__svg-icon'
+        %}
+      </div>
+    {% endif %}
+    
+    {% comment %} Text Section {% endcomment %}
+    <div class="text-with-icon__text">
+      {% if block_settings.text != blank %}
+        {% render 'text', 
+          text: block_settings.text,
+          type_preset: block_settings.type_preset,
+          font: block_settings.font,
+          font_size: block_settings.font_size,
+          color: block_settings.color,
+          class: 'text-with-icon__content-text'
+        %}
+      {% endif %}
+    </div>
+  </div>
+</div>
+

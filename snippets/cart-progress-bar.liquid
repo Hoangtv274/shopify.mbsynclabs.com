@@ -1,0 +1,362 @@
+{%- liquid
+  assign progress_enabled = settings.cart_progress_bar_enabled | default: true
+  assign free_shipping_threshold = settings.free_shipping_threshold | default: 100
+  assign free_shipping_message = settings.free_shipping_message | default: "Add {amount} more for FREE shipping!"
+  
+  if progress_enabled == false
+    assign show_progress = false
+  else
+    assign show_progress = true
+  endif
+  
+  # Calculate current cart subtotal (convert from cents to actual amount)
+  assign cart_total_formatted = cart.items_subtotal_price | divided_by: 100.0
+  
+  # Calculate remaining amount (never below 0)
+  assign free_shipping_remaining = free_shipping_threshold | minus: cart_total_formatted
+  if free_shipping_remaining < 0
+    assign free_shipping_remaining = 0
+  endif
+  
+  # Determine what to show
+  if cart_total_formatted >= free_shipping_threshold
+    assign show_message = 'free_shipping_unlocked'
+  else
+    assign show_message = 'free_shipping_remaining'
+  endif
+  
+  # Split message and replace placeholders
+  assign free_shipping_parts = free_shipping_message | split: "{amount}"
+  assign free_shipping_before = free_shipping_parts[0]
+  assign free_shipping_after = free_shipping_parts[1]
+-%}
+
+{% comment %}Progress bar for Free Shipping only{% endcomment %}
+{% if show_progress %}
+<div class="cart-progress-bar" id="cart-progress-bar">
+  <div class="cart-progress-bar__item">
+    {% if show_message == 'free_shipping_unlocked' %}
+      <div class="cart-progress-bar__text cart-progress-bar__text--completed">🎉 You’ve unlocked FREE shipping!</div>
+    {% else %}
+      <div class="cart-progress-bar__text">{{ free_shipping_before }}{{ free_shipping_remaining | round: 2 | prepend: '$' }}{{ free_shipping_after }}</div>
+    {% endif %}
+    
+    <div class="cart-progress-bar__track">
+      {%- liquid
+        assign progress_percentage = cart_total_formatted | times: 100 | divided_by: free_shipping_threshold
+        if progress_percentage > 100
+          assign progress_percentage = 100
+        endif
+      -%}
+      <div class="cart-progress-bar__fill" style="width: {{ progress_percentage }}%"></div>
+      
+      {% comment %} Free Shipping Milestone Icon at 100% {% endcomment %}
+      <div class="cart-progress-bar__milestone-wrapper" style="left: 100%;">
+        <div class="cart-progress-bar__milestone-label{% if cart_total_formatted >= free_shipping_threshold %} achieved{% endif %}">Free Shipping</div>
+        <div class="cart-progress-bar__milestone-icon cart-progress-bar__milestone-icon--milestone{% if cart_total_formatted >= free_shipping_threshold %} achieved{% endif %}">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 3h10v8H1V3z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M11 6h2l2 3v3h-1" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <circle cx="3.5" cy="12.5" r="1.5" fill="currentColor"/>
+            <circle cx="11.5" cy="12.5" r="1.5" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+      
+      {% comment %} Current Progress Icon {% endcomment %}
+      <div class="cart-progress-bar__milestone-icon cart-progress-bar__milestone-icon--current" style="left: {{ progress_percentage }}%;">
+        {% if cart_total_formatted >= free_shipping_threshold %}
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13.5 4.5L6 12l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          </svg>
+        {% else %}
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 3h10v8H1V3z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M11 6h2l2 3v3h-1" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <circle cx="3.5" cy="12.5" r="1.5" fill="currentColor"/>
+            <circle cx="11.5" cy="12.5" r="1.5" fill="currentColor"/>
+          </svg>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+
+<script>
+  class CartProgressBar {
+    constructor() {
+      this.progressBar = document.getElementById('cart-progress-bar');
+      if (!this.progressBar) return;
+      
+      this.freeShippingThreshold = {{ free_shipping_threshold }};
+      this.currentTotal = {{ cart_total_formatted }};
+      this.freeShippingMessage = "{{ free_shipping_message }}";
+      
+      this.init();
+    }
+    
+    init() {
+      this.updateProgress();
+      this.updateMessage();
+      
+      // Listen for cart updates
+      document.addEventListener('cart:updated', () => {
+        this.updateFromCart();
+      });
+      
+      document.addEventListener('cart:refresh', () => {
+        this.updateFromCart();
+      });
+    }
+    
+    async updateFromCart() {
+      try {
+        const cartResponse = await fetch('/cart.js');
+        const cart = await cartResponse.json();
+        // Use subtotal (before taxes/shipping) for threshold comparison
+        this.currentTotal = cart.items_subtotal_price / 100;
+        
+        // Removed dynamic threshold refresh from shipping rates to avoid currency mismatches
+        // await this.updateFreeShippingThreshold();
+        
+        this.updateProgress();
+        this.updateMessage();
+      } catch (error) {
+        console.error('Error updating cart data:', error);
+      }
+    }
+    
+    /* Keeping the method for future use, but not called currently
+    async updateFreeShippingThreshold() {
+      try {
+        const response = await fetch('/cart/shipping_rates.json');
+        if (response.ok) {
+          const data = await response.json();
+          const freeShippingRate = data.shipping_rates?.find(rate => 
+            rate.price === 0 || rate.title.toLowerCase().includes('free')
+          );
+          if (freeShippingRate && freeShippingRate.condition) {
+            const conditionMatch = freeShippingRate.condition.match(/\$(\d+)/);
+            if (conditionMatch) {
+              this.freeShippingThreshold = parseInt(conditionMatch[1]);
+            }
+          }
+        }
+      } catch (error) {
+        // Fallback to configured threshold
+      }
+    }
+    */
+    
+    updateProgress() {
+      const progressFill = this.progressBar.querySelector('.cart-progress-bar__fill');
+      if (progressFill) {
+        const progressPercentage = Math.min(100, (this.currentTotal / this.freeShippingThreshold) * 100);
+        progressFill.style.width = `${progressPercentage}%`;
+      }
+      
+      const currentIcon = this.progressBar.querySelector('.cart-progress-bar__milestone-icon--current');
+      if (currentIcon) {
+        const progressPercentage = Math.min(100, (this.currentTotal / this.freeShippingThreshold) * 100);
+        currentIcon.style.left = `${progressPercentage}%`;
+      }
+    }
+    
+    updateMessage() {
+      const messageElement = this.progressBar.querySelector('.cart-progress-bar__text');
+      if (!messageElement) return;
+      
+      let message = '';
+      // Treat tiny rounding differences as unlocked
+      const remaining = this.freeShippingThreshold - this.currentTotal;
+      if (remaining <= 0.001) {
+        message = "🎉 You’ve unlocked FREE shipping!";
+      } else if (this.currentTotal >= this.freeShippingThreshold) {
+        message = "🎉 You’ve unlocked FREE shipping!";
+      } else {
+        message = this.freeShippingMessage.replace('{amount}', this.formatCurrency(Math.max(0, remaining)));
+      }
+      
+      messageElement.textContent = message;
+    }
+    
+    formatCurrency(amount) {
+      return new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: 'USD',
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      }).format(amount);
+    }
+  }
+  
+  document.addEventListener('DOMContentLoaded', () => {
+    window.cartProgressBar = new CartProgressBar();
+  });
+  
+  document.addEventListener('cart-drawer:updated', () => {
+    if (window.cartProgressBar) {
+      window.cartProgressBar.updateFromCart();
+    }
+  });
+</script>
+
+<style>
+  .cart-progress-bar {
+    background: white;
+    padding: 12px 0;
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  
+  .cart-progress-bar__item {
+    margin-bottom: 12px;
+  }
+  
+  .cart-progress-bar__item:last-child {
+    margin-bottom: 0;
+  }
+  
+  .cart-progress-bar__text {
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 400;
+  }
+  
+  .cart-progress-bar__track {
+    width: 100%;
+    height: 8px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    overflow: visible;
+    position: relative;
+  }
+  
+  .cart-progress-bar__fill {
+    height: 100%;
+    background: #333;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+    position: relative;
+  }
+  
+  .cart-progress-bar__item--completed .cart-progress-bar__fill {
+    background: linear-gradient(90deg, #127B77, #127B77);
+  }
+  
+  .cart-progress-bar__text--completed {
+    color: #127B77;
+    font-weight: 500;
+  }
+  
+  .cart-progress-bar__milestone-wrapper {
+    position: absolute;
+    top: -25px;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+  }
+  
+  .cart-progress-bar__milestone-label {
+    font-size: 10px;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 4px;
+    text-align: center;
+    white-space: nowrap;
+    line-height: 1.2;
+  }
+  
+  .cart-progress-bar__milestone-wrapper .cart-progress-bar__milestone-icon {
+    position: relative;
+    top: auto;
+    transform: none;
+    margin-top: 0;
+  }
+  
+  .cart-progress-bar__milestone-icon {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 24px;
+    height: 24px;
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    z-index: 2;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cart-progress-bar__milestone-icon--milestone {
+    border-color: #ddd;
+    color: #999;
+    background: white;
+  }
+  
+  .cart-progress-bar__milestone-icon--current {
+    border-color: #127B77;
+    color: #127B77;
+    background: white;
+    width: 24px;
+    height: 24px;
+    transform: translate(-50%, -50%);
+  }
+  
+  .cart-progress-bar__milestone-icon--milestone.achieved {
+    border-color: #127B77;
+    color: #127B77;
+    background: #f8fff8;
+  }
+  
+  .cart-progress-bar__milestone-icon--current.achieved {
+    border-color: #127B77;
+    color: #127B77;
+    background: #f8fff8;
+  }
+  
+  .cart-progress-bar__milestone-label.achieved {
+    color: #127B77;
+    font-weight: 600;
+  }
+  
+  .cart-progress-bar__fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: shimmer 2s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  
+  @media (max-width: 749px) {
+    .cart-progress-bar {
+      padding: 12px 0;
+    }
+    
+    .cart-progress-bar__text {
+      font-size: 13px;
+      margin-bottom: 30px;
+    }
+    
+    .cart-progress-bar__track {
+      height: 6px;
+    }
+  }
+</style>
