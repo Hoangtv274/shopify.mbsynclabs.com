@@ -1,0 +1,40 @@
+{% comment %}
+  Renders social media icons
+  Usage: {% render 'social-media' %}
+{% endcomment %}
+
+{%- comment -%}Always show social media icons for testing{%- endcomment -%}
+{%- if true -%}
+  <ul class="list-social" role="list">
+    <li class="list-social__item">
+      <a href="{{ settings.social_facebook_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+        {%- render 'icon-facebook' -%}
+        <span class="visually-hidden">{{ 'general.social.links.facebook' | t }}</span>
+      </a>
+    </li>
+    <li class="list-social__item">
+      <a href="{{ settings.social_instagram_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+        {%- render 'icon-instagram' -%}
+        <span class="visually-hidden">{{ 'general.social.links.instagram' | t }}</span>
+      </a>
+    </li>
+    <li class="list-social__item">
+      <a href="{{ settings.social_pinterest_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+        {%- render 'icon-pinterest' -%}
+        <span class="visually-hidden">{{ 'general.social.links.pinterest' | t }}</span>
+      </a>
+    </li>
+    <li class="list-social__item">
+      <a href="{{ settings.social_twitter_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+        {%- render 'icon-twitter' -%}
+        <span class="visually-hidden">{{ 'general.social.links.twitter' | t }}</span>
+      </a>
+    </li>
+    <li class="list-social__item">
+      <a href="{{ settings.social_youtube_link | default: '#' }}" class="link list-social__link" aria-describedby="a11y-external-message">
+        {%- render 'icon-youtube' -%}
+        <span class="visually-hidden">{{ 'general.social.links.youtube' | t }}</span>
+      </a>
+    </li>
+  </ul>
+{%- endif -%}

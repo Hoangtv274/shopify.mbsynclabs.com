@@ -1,0 +1,918 @@
+{{ 'section-eu-featured-product-slider.css' | asset_url | stylesheet_tag }}
+
+
+{%- liquid
+  assign container_class = 'container'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+-%}
+
+{%- style -%}
+  .section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+
+  .eu-featured-product-slider-{{ section.id }} {
+    background-color: {{ section.settings.background_color }};
+    color: {{ section.settings.text_color }};
+    {% if section.settings.background_image != blank %}
+      background-image: url('{{ section.settings.background_image | image_url: width: 1920 }}');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    {% endif %}
+  }
+
+  .eu-featured-product-slider-{{ section.id }}
+  .eu-featured-product-slider__heading {
+    color: {{ section.settings.heading_color }};
+  }
+
+  .eu-featured-product-slider-{{ section.id }}
+  .eu-featured-product-slider__description {
+    color: {{ section.settings.text_color }};
+  }
+{%- endstyle -%}
+
+<div class="eu-featured-product-slider eu-featured-product-slider-{{ section.id }} section-template--padding">
+  <div class="{{ container_class }}">
+    <div class="eu-featured-product-slider__inner" style="padding: {{ section.settings.padding_horizontal }}px 0;">
+      <div class="eu-featured-product-slider__layout">
+        <!-- Content Section (1/3) -->
+        <div class="eu-featured-product-slider__content">
+          {%- if section.settings.heading != blank -%}
+            <h2 class="eu-featured-product-slider__heading {{ section.settings.heading_size }}">
+              {{ section.settings.heading }}
+            </h2>
+          {%- endif -%}
+
+          {%- if section.settings.description != blank -%}
+            <div class="eu-featured-product-slider__description rte">
+              {{ section.settings.description }}
+            </div>
+          {%- endif -%}
+
+          {%- if section.settings.button_label != blank -%}
+            <div class="eu-featured-product-slider__button">
+              <a
+                {% if section.settings.button_link == blank %}
+                  role="link"
+                  aria-disabled="true"
+                {% else %}
+                  href="{{ section.settings.button_link }}"
+                {% endif %}
+                class="button{% if section.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
+              >
+                {{ section.settings.button_label | escape }}
+              </a>
+            </div>
+          {%- endif -%}
+        </div>
+
+        <!-- Slider Section (2/3) -->
+        <div class="eu-featured-product-slider__slider-wrapper">
+          {%- if section.blocks.size > 0 -%}
+            <div class="eu-featured-product-slider__slider" data-slider-id="{{ section.id }}">
+              <div class="eu-featured-product-slider__track">
+                {%- for block in section.blocks -%}
+                  <div class="eu-featured-product-slider__slide" {{ block.shopify_attributes }}>
+                    <div class="eu-featured-product-slider__product">
+                      <div class="eu-featured-product-slider__product-image">
+                        {%- if block.settings.image != blank -%}
+                          {%- if block.settings.button_link != blank -%}
+                            <a href="{{ block.settings.button_link }}" class="eu-featured-product-slider__image-link" aria-label="{{ block.settings.title | escape }}">
+                              {{
+                                block.settings.image
+                                | image_url: width: 400
+                                | image_tag:
+                                  loading: 'lazy',
+                                  alt: block.settings.title,
+                                  class: 'eu-featured-product-slider__image'
+                              }}
+                            </a>
+                          {%- else -%}
+                            {{
+                              block.settings.image
+                              | image_url: width: 400
+                              | image_tag:
+                                loading: 'lazy',
+                                alt: block.settings.title,
+                                class: 'eu-featured-product-slider__image'
+                            }}
+                          {%- endif -%}
+                        {%- else -%}
+                          {%- if block.settings.button_link != blank -%}
+                            <a href="{{ block.settings.button_link }}" class="eu-featured-product-slider__image-link" aria-label="{{ block.settings.title | escape }}">
+                              {{ 'product-1' | placeholder_svg_tag: 'eu-featured-product-slider__image placeholder-svg' }}
+                            </a>
+                          {%- else -%}
+                            {{ 'product-1' | placeholder_svg_tag: 'eu-featured-product-slider__image placeholder-svg' }}
+                          {%- endif -%}
+                        {%- endif -%}
+                      </div>
+
+                      <div class="eu-featured-product-slider__product-info">
+                        {%- if block.settings.title != blank -%}
+                          <h3 class="eu-featured-product-slider__product-title">
+                            {{ block.settings.title }}
+                          </h3>
+                        {%- endif -%}
+
+                        {%- if block.settings.description != blank -%}
+                          <div class="eu-featured-product-slider__product-features">
+                            {{ block.settings.description }}
+                          </div>
+                        {%- endif -%}
+
+                        {%- if block.type == 'rating_stars' -%}
+                          {% render 'rating-star-block', block: block, block_attributes: true %}
+                        {%- endif -%}
+
+                        {%- if block.settings.button_label != blank -%}
+                          <div class="eu-featured-product-slider__product-action">
+                            <a
+                              {% if block.settings.button_link == blank %}
+                                role="link"
+                                aria-disabled="true"
+                              {% else %}
+                                href="{{ block.settings.button_link }}"
+                              {% endif %}
+                              class="eu-featured-product-slider__product-link"
+                            >
+                              {{ block.settings.button_label }}
+                            </a>
+                          </div>
+                        {%- endif -%}
+                      </div>
+                    </div>
+                  </div>
+                {%- endfor -%}
+              </div>
+
+              <!-- Navigation - luôn hiển thị nếu có nhiều hơn 1 block -->
+              {%- if section.blocks.size > 1 -%}
+                <button
+                  class="eu-featured-product-slider__nav eu-featured-product-slider__nav--prev"
+                  aria-label="Previous slide"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><title>left-arrow</title><g fill="#1a1a1a" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="10"><polyline points="22 30 8 16 22 2" fill="none" stroke="#1a1a1a" stroke-width="2"></polyline></g></svg>
+                </button>
+                <button
+                  class="eu-featured-product-slider__nav eu-featured-product-slider__nav--next"
+                  aria-label="Next slide"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 32 32"
+                  >
+                    <title>right-arrow</title>
+                    <g
+                      fill="#1a1a1a"
+                      stroke-linecap="square"
+                      stroke-linejoin="miter"
+                      stroke-miterlimit="10">
+                      <polyline
+                        points="10 2 24 16 10 30"
+                        fill="none"
+                        stroke="#1a1a1a"
+                        stroke-width="2"></polyline>
+                    </g>
+                  </svg>
+                </button>
+              {%- endif -%}
+
+              <!-- Dot Navigation (Mobile only) -->
+              {%- if section.blocks.size > 1 -%}
+                <div class="eu-featured-product-slider__dots" data-dots-for="{{ section.id }}">
+                  {%- for block in section.blocks -%}
+                    <button class="eu-featured-product-slider__dot{% if forloop.first %} active{% endif %}" data-dot-index="{{ forloop.index0 }}" aria-label="Go to slide {{ forloop.index }}"></button>
+                  {%- endfor -%}
+                </div>
+              {%- endif -%}
+            </div>
+          {%- else -%}
+            <div class="eu-featured-product-slider__placeholder">
+              <p>Please add product blocks to display products.</p>
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const sliders = document.querySelectorAll('.eu-featured-product-slider__slider');
+
+    sliders.forEach((slider) => {
+      const track = slider.querySelector('.eu-featured-product-slider__track');
+      const slides = slider.querySelectorAll('.eu-featured-product-slider__slide');
+      const prevBtn = slider.querySelector('.eu-featured-product-slider__nav--prev');
+      const nextBtn = slider.querySelector('.eu-featured-product-slider__nav--next');
+      const dotsContainer = slider.parentElement.querySelector('.eu-featured-product-slider__dots');
+      const dots = dotsContainer ? dotsContainer.querySelectorAll('.eu-featured-product-slider__dot') : [];
+
+      let currentIndex = 0;
+      const totalSlides = slides.length;
+      let isInfinite = totalSlides > 1; // Chỉ enable infinite nếu có nhiều hơn 1 slide
+      
+      // Create clones for infinite scroll
+      if (isInfinite && totalSlides > 1) {
+        // Clone toàn bộ slides để đảm bảo chuyển mượt mà
+        // Thêm nhiều clones hơn để đảm bảo không bị giật
+        const numClones = Math.max(3, Math.min(totalSlides, 3)); // Tối thiểu 3 clones mỗi bên
+        
+        // Clone slides cuối và thêm vào đầu
+        for (let i = 0; i < numClones; i++) {
+          const slideIndex = (totalSlides - 1 - (i % totalSlides) + totalSlides) % totalSlides;
+          const slideToClone = slides[slideIndex];
+          const clone = slideToClone.cloneNode(true);
+          clone.classList.add('slide-clone', 'clone-before');
+          track.insertBefore(clone, slides[0]);
+        }
+        
+        // Clone slides đầu và thêm vào cuối  
+        for (let i = 0; i < numClones; i++) {
+          const slideIndex = i % totalSlides;
+          const slideToClone = slides[slideIndex];
+          const clone = slideToClone.cloneNode(true);
+          clone.classList.add('slide-clone', 'clone-after');
+          track.appendChild(clone);
+        }
+        
+        // Update currentIndex để tính clones đầu
+        currentIndex = numClones;
+      }
+      
+      // Responsive slides to show
+      function getSlidesToShow() {
+        return window.innerWidth <= 749 ? 1.2 : 2;
+      }
+      
+      function getSlideWidth() {
+        if (window.innerWidth <= 749) {
+          // Sử dụng 70vw cho mobile
+          return 70; // 70% của viewport width
+        }
+        return 50; // desktop
+      }
+      
+      // Tính toán số slide thực sự cần thiết để hiển thị hết content
+      function getRequiredSlides() {
+        if (window.innerWidth <= 749) {
+          // Mobile: với layout 70vw, thực tế test:
+          // 1-2 items: 1 slide
+          // 3 items: 2 slides  
+          // 4-5 items: 3 slides
+          // 6-7 items: 4 slides
+          if (totalSlides <= 2) return 1;
+          if (totalSlides === 3) return 2;
+          if (totalSlides <= 5) return 3;
+          if (totalSlides <= 7) return 4;
+          return Math.ceil(totalSlides * 0.6); // Fallback formula
+        }
+        return Math.ceil(totalSlides / 2); // Desktop: 2 slides per view
+      }
+      
+      let slidesToShow = getSlidesToShow();
+      let requiredSlides = getRequiredSlides();
+      let maxIndex = Math.max(0, requiredSlides - 1);
+
+      // Allow navigation if there are slides to navigate or on mobile with partial view
+      if (totalSlides === 0 || !prevBtn || !nextBtn) return;
+      
+      // On mobile, always enable navigation if we have slides
+      const isMobile = window.innerWidth <= 749;
+      if (!isMobile && totalSlides <= slidesToShow) return;
+
+      function updateSlider() {
+        slidesToShow = getSlidesToShow();
+        requiredSlides = getRequiredSlides();
+        maxIndex = isInfinite ? requiredSlides : Math.max(0, requiredSlides - 1);
+        
+        let translateX;
+          if (window.innerWidth <= 749) {
+            // Trên mobile, mỗi slide chiếm 70vw + margin
+            const slideWidth = window.innerWidth * 0.7;
+            const margin = 16; // 16px margin-right
+            const moveDistance = slideWidth + margin;
+            translateX = -currentIndex * moveDistance;
+            track.style.transform = `translateX(${translateX}px)`;
+          } else {
+          // Desktop logic
+          const slideWidth = getSlideWidth();
+          translateX = -currentIndex * slideWidth;
+          track.style.transform = `translateX(${translateX}%)`;
+        }
+
+        // Update button states (infinite scroll không disable buttons)
+        if (!isInfinite) {
+          if (prevBtn) prevBtn.disabled = currentIndex === 0;
+          if (nextBtn) nextBtn.disabled = currentIndex >= maxIndex;
+        }
+        
+        // Update dots (chỉ hiển thị dots cho số slides cần thiết)
+        if (dots.length > 0) {
+          let realIndex;
+          if (isInfinite) {
+            const numClones = Math.min(2, totalSlides);
+            const adjustedIndex = currentIndex - numClones;
+            realIndex = ((adjustedIndex % requiredSlides) + requiredSlides) % requiredSlides;
+          } else {
+            realIndex = currentIndex;
+          }
+          
+          dots.forEach((dot, index) => {
+            if (index < requiredSlides) {
+              dot.style.display = 'block';
+              dot.classList.toggle('active', index === realIndex);
+            } else {
+              dot.style.display = 'none'; // Ẩn dots không cần thiết
+            }
+          });
+        }
+        
+        // Check infinite loop reset
+        if (isInfinite) {
+          setTimeout(() => {
+            const numClones = Math.max(3, Math.min(totalSlides, 3));
+            
+            // Kiểm tra nếu đã scroll quá xa về đầu hoặc cuối
+            if (currentIndex < numClones/2) {
+              // Đã về quá gần clone đầu, reset về slides thật cuối
+              track.style.transition = 'none';
+              currentIndex = numClones + requiredSlides - (numClones - currentIndex);
+              
+              if (window.innerWidth <= 749) {
+                const slideWidth = window.innerWidth * 0.7;
+                const margin = 16;
+                const moveDistance = slideWidth + margin;
+                const translateX = -currentIndex * moveDistance;
+                track.style.transform = `translateX(${translateX}px)`;
+              } else {
+                const slideWidth = getSlideWidth();
+                const translateX = -currentIndex * slideWidth;
+                track.style.transform = `translateX(${translateX}%)`;
+              }
+              
+              // Force reflow để đảm bảo transition được tắt hoàn toàn
+              track.offsetHeight;
+              
+            } else if (currentIndex >= numClones + requiredSlides - numClones/2) {
+              // Đã đến quá gần clone cuối, reset về slides thật đầu
+              track.style.transition = 'none';
+              
+              // Tính toán vị trí reset chính xác
+              const overStep = currentIndex - (numClones + requiredSlides - 1);
+              currentIndex = numClones + overStep;
+              
+              if (window.innerWidth <= 749) {
+                const slideWidth = window.innerWidth * 0.7;
+                const margin = 16;
+                const moveDistance = slideWidth + margin;
+                const translateX = -currentIndex * moveDistance;
+                track.style.transform = `translateX(${translateX}px)`;
+              } else {
+                const slideWidth = getSlideWidth();
+                const translateX = -currentIndex * slideWidth;
+                track.style.transform = `translateX(${translateX}%)`;
+              }
+              
+              // Force reflow để đảm bảo transition được tắt hoàn toàn
+              track.offsetHeight;
+            }
+            
+            // Bật lại transition sau khi reset
+            setTimeout(() => {
+              track.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+            }, 10);
+          }, 400); // Sau khi animation hoàn thành
+        }
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          if (isInfinite) {
+            currentIndex -= 1;
+            updateSlider();
+          } else {
+            if (currentIndex > 0) {
+              currentIndex -= 1;
+              if (currentIndex < 0) currentIndex = 0;
+              updateSlider();
+            }
+          }
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          if (isInfinite) {
+            currentIndex += 1;
+            updateSlider();
+          } else {
+            if (currentIndex < maxIndex) {
+              currentIndex += 1;
+              if (currentIndex > maxIndex) currentIndex = maxIndex;
+              updateSlider();
+            }
+          }
+        });
+      }
+
+      // Dot navigation
+      if (dots.length > 0) {
+        dots.forEach((dot, index) => {
+          dot.addEventListener('click', () => {
+            // Chỉ cho phép click vào dots được hiển thị
+            if (index < requiredSlides) {
+              if (isInfinite) {
+                const numClones = Math.min(2, totalSlides);
+                currentIndex = numClones + index; // Tính toán với clones
+              } else {
+                currentIndex = index;
+                if (currentIndex > maxIndex) currentIndex = maxIndex;
+              }
+              updateSlider();
+            }
+          });
+        });
+      }
+
+      // Touch/Swipe support
+      let startX = 0;
+      let startY = 0;
+      let isDragging = false;
+      let startTranslateX = 0;
+
+      slider.addEventListener('touchstart', (e) => {
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        
+        if (window.innerWidth <= 749) {
+          // Mobile: sử dụng pixel calculation với margin
+          const slideWidth = window.innerWidth * 0.7;
+          const margin = 16; // 16px margin-right
+          const moveDistance = slideWidth + margin;
+          startTranslateX = -currentIndex * moveDistance;
+        } else {
+          // Desktop: sử dụng percentage
+          const slideWidth = getSlideWidth();
+          startTranslateX = -currentIndex * slideWidth;
+        }
+        
+        isDragging = true;
+        track.style.transition = 'none';
+      }, { passive: true });
+
+      slider.addEventListener('touchmove', (e) => {
+        if (!isDragging) return;
+        
+        const currentX = e.touches[0].clientX;
+        const currentY = e.touches[0].clientY;
+        const diffX = startX - currentX;
+        const diffY = startY - currentY;
+        
+        // Only handle horizontal swipes with sufficient horizontal movement
+        if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 10) {
+          e.preventDefault();
+          
+          if (window.innerWidth <= 749) {
+            // Mobile: pixel-based calculation, chính xác với 70vw width
+            const newTranslateX = startTranslateX - diffX;
+            track.style.transform = `translateX(${newTranslateX}px)`;
+          } else {
+            // Desktop: percentage-based calculation
+            const slideWidth = getSlideWidth();
+            const dragPercentage = (diffX / slider.offsetWidth) * slideWidth;
+            const newTranslateX = startTranslateX - dragPercentage;
+            track.style.transform = `translateX(${newTranslateX}%)`;
+          }
+        } else if (Math.abs(diffY) > 20) {
+          // If vertical movement is significant, stop dragging to allow page scroll
+          isDragging = false;
+          track.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+          updateSlider();
+        }
+      }, { passive: false });
+
+      slider.addEventListener('touchend', (e) => {
+        if (!isDragging) return;
+        
+        isDragging = false;
+        track.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+        
+        const currentX = e.changedTouches[0].clientX;
+        const diffX = startX - currentX;
+        const threshold = 50; // Minimum swipe distance
+        
+        if (Math.abs(diffX) > threshold) {
+          if (isInfinite) {
+            if (diffX > 0) {
+              // Swipe left - next
+              currentIndex += 1;
+            } else if (diffX < 0) {
+              // Swipe right - previous
+              currentIndex -= 1;
+            }
+          } else {
+            if (diffX > 0 && currentIndex < maxIndex) {
+              // Swipe left - next (move by 1 slide)
+              currentIndex += 1;
+              if (currentIndex > maxIndex) currentIndex = maxIndex;
+            } else if (diffX < 0 && currentIndex > 0) {
+              // Swipe right - previous (move by 1 slide)
+              currentIndex -= 1;
+              if (currentIndex < 0) currentIndex = 0;
+            }
+          }
+        }
+        
+        updateSlider();
+      }, { passive: true });
+
+      // Mouse drag support for desktop
+      slider.addEventListener('mousedown', (e) => {
+        startX = e.clientX;
+        const slideWidth = getSlideWidth();
+        startTranslateX = -currentIndex * slideWidth;
+        isDragging = true;
+        track.style.transition = 'none';
+        e.preventDefault();
+      });
+
+      document.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        e.preventDefault();
+        const diffX = startX - e.clientX;
+        const slideWidth = getSlideWidth();
+        const dragPercentage = (diffX / slider.offsetWidth) * slideWidth;
+        const newTranslateX = startTranslateX - dragPercentage;
+        track.style.transform = `translateX(${newTranslateX}%)`;
+      });
+
+      document.addEventListener('mouseup', (e) => {
+        if (isDragging) {
+          isDragging = false;
+          track.style.transition = 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+          
+          const diffX = startX - e.clientX;
+          const threshold = 50;
+          
+          if (Math.abs(diffX) > threshold) {
+            if (diffX > 0 && currentIndex < maxIndex) {
+              currentIndex += 1;
+              if (currentIndex > maxIndex) currentIndex = maxIndex;
+            } else if (diffX < 0 && currentIndex > 0) {
+              currentIndex -= 1;
+              if (currentIndex < 0) currentIndex = 0;
+            }
+          }
+          
+          updateSlider();
+        }
+      });
+
+      // Handle window resize
+      window.addEventListener('resize', () => {
+        updateSlider();
+      });
+
+      // Initialize
+      updateSlider();
+      
+      // Không sử dụng nút navigation riêng cho mobile nữa
+    });
+  });
+</script>
+
+<!-- Script đảm bảo overflow visible trên mobile -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Đảm bảo overflow visible trên mobile
+    function fixMobileOverflow() {
+      if (window.innerWidth <= 749) {
+        // Đảm bảo slider wrapper có overflow visible
+        var sliderWrappers = document.querySelectorAll('.eu-featured-product-slider__slider-wrapper');
+        sliderWrappers.forEach(function(wrapper) {
+          wrapper.style.position = 'relative';
+          wrapper.style.overflow = 'visible';
+        });
+        
+        // Đảm bảo slider có overflow-x visible
+        var sliders = document.querySelectorAll('.eu-featured-product-slider__slider');
+        sliders.forEach(function(slider) {
+          slider.style.overflowX = 'visible';
+        });
+      }
+    }
+    
+    // Gọi hàm ngay khi trang tải xong
+    fixMobileOverflow();
+    
+    // Gọi hàm khi resize
+    window.addEventListener('resize', fixMobileOverflow);
+    
+    // Gọi hàm sau khi trang đã tải hoàn toàn
+    window.addEventListener('load', function() {
+      fixMobileOverflow();
+      setTimeout(fixMobileOverflow, 500);
+      setTimeout(fixMobileOverflow, 1000);
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "EU Product Slider",
+  "tag": "section",
+  "class": "section eu-featured-product-slider",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "default": "Pick Your Path to Peak Mental Performance",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "info": "Leave the label blank to hide the button."
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "button_style_secondary",
+      "default": false,
+      "label": "Use outline button style"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "container_type",
+      "options": [
+        {
+          "value": "container",
+          "label": "Container"
+        },
+        {
+          "value": "full_width",
+          "label": "Full width"
+        }
+      ],
+      "default": "container",
+      "label": "Container type"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_horizontal",
+      "min": 0,
+      "max": 250,
+      "step": 5,
+      "unit": "px",
+      "label": "Horizontal padding",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "info": "Used as fallback when no background image is selected",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#092622"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#677279"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Product",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Product image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Product title",
+          "default": "Product Name"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Product description",
+          "default": "<p>Product features and benefits</p>"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button label",
+          "default": "Try Product →"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button link"
+        }
+      ]
+    },
+    {
+      "type": "rating_stars",
+      "name": "Rating Stars",
+      "settings": [
+        {
+          "type": "range",
+          "id": "rating",
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Rating",
+          "default": 4.5
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Rating label",
+          "default": "(4.5/5)"
+        },
+        {
+          "type": "color",
+          "id": "star_color",
+          "label": "Star color",
+          "default": "#ffd700"
+        },
+        {
+          "type": "color",
+          "id": "bg_star_color",
+          "label": "Background star color",
+          "default": "#e5e5e5"
+        },
+        {
+          "type": "select",
+          "id": "bg_stars_style",
+          "options": [
+            {
+              "value": "filled",
+              "label": "Filled"
+            },
+            {
+              "value": "outlined",
+              "label": "Outlined"
+            }
+          ],
+          "default": "filled",
+          "label": "Background stars style"
+        },
+        {
+          "type": "range",
+          "id": "size",
+          "min": 10,
+          "max": 50,
+          "step": 1,
+          "unit": "px",
+          "label": "Size",
+          "default": 16
+        },
+        {
+          "type": "select",
+          "id": "alignment",
+          "options": [
+            {
+              "value": "flex-start",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "flex-end",
+              "label": "Right"
+            }
+          ],
+          "default": "flex-start",
+          "label": "Alignment"
+        },
+        {
+          "type": "url",
+          "id": "scroll_id",
+          "label": "Link URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Product Slider",
+      "blocks": [
+        {
+          "type": "product",
+          "settings": {
+            "title": "Original",
+            "description": "<p>NOOTROPICS | ADAPTOGENS | ANTIOXIDANTS | VITAMINS | 55 MG TIME-RELEASE CAFFEINE | 3 G SUGAR</p>",
+            "button_label": "Try Original →"
+          }
+        },
+        {
+          "type": "product",
+          "settings": {
+            "title": "MAXX",
+            "description": "<p>BOOSTED NOOTROPICS | ADAPTOGENS | ANTIOXIDANTS | VITAMINS | 165 MG TIME-RELEASE CAFFEINE | 4 G SUGAR</p>",
+            "button_label": "Try MAXX →"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

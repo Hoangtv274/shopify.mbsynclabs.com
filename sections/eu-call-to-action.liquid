@@ -1,0 +1,326 @@
+{{ 'section-eu-call-to-action.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign container_class = 'container'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+-%}
+
+{%- style -%}
+  .section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  
+  .eu-call-to-action-{{ section.id }} {
+    background-color: {{ section.settings.background_color | default: 'transparent' }};
+    color: {{ section.settings.text_color | default: 'inherit' }};
+    {% if section.settings.background_image != blank %}
+    background-image: url({{ section.settings.background_image | image_url }});
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    {% endif %}
+  }
+{%- endstyle -%}
+
+<div class="eu-call-to-action eu-call-to-action-{{ section.id }} color-{{ section.settings.color_scheme }} gradient section-template--padding">
+  <div class="{{ container_class }}">
+    <div class="eu-call-to-action__inner {{ container_class }}">
+      <div class="eu-call-to-action__layout eu-call-to-action__layout--{{ section.settings.layout | default: 'text-left' }}">
+        <div class="eu-call-to-action__content">
+          {% if section.settings.title != blank %}
+            <h2 class="eu-call-to-action__title {{ section.settings.heading_size }}">
+              {{ section.settings.title }}
+            </h2>
+          {% endif %}
+          
+          {% if section.settings.description != blank %}
+            <div class="eu-call-to-action__description">
+              {{ section.settings.description }}
+            </div>
+          {% endif %}
+          
+          {% if section.settings.features != blank %}
+            <div class="eu-call-to-action__features">
+              {% assign features = section.settings.features | split: '|' %}
+              {% for feature in features %}
+                {% if feature != blank %}
+                  <div class="eu-call-to-action__feature">
+                    <svg class="eu-call-to-action__check" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>{{ feature | strip }}</span>
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
+          
+          {% if section.settings.content_image != blank %}
+            <div class="eu-call-to-action__content-image">
+              <img
+                src="{{ section.settings.content_image | image_url: width: 400 }}"
+                alt="{{ section.settings.content_image.alt | escape }}"
+                width="400"
+                height="auto"
+                loading="lazy"
+              >
+            </div>
+          {% endif %}
+          
+          {% if section.settings.button_text != blank %}
+            <div class="eu-call-to-action__button-wrapper">
+              <a 
+                href="{{ section.settings.button_url | default: '#' }}" 
+                class="eu-call-to-action__button button button--primary"
+                {% if section.settings.button_url == blank %}aria-disabled="true"{% endif %}
+              >
+                {{ section.settings.button_text }}
+                <svg class="eu-call-to-action__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          {% endif %}
+        </div>
+        
+        {% if section.settings.media_type == 'image' and section.settings.image != blank %}
+          <div class="eu-call-to-action__media eu-call-to-action__image">
+            <img
+              src="{{ section.settings.image | image_url: width: 800 }}"
+              alt="{{ section.settings.image.alt | escape }}"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+          </div>
+        {% elsif section.settings.media_type == 'video' and section.settings.video != blank %}
+          <div class="eu-call-to-action__media eu-call-to-action__video">
+            {{ section.settings.video | video_tag: image_size: '800x600', autoplay: section.settings.autoplay, loop: section.settings.loop, controls: true, muted: section.settings.muted }}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "EU Call to Action",
+  "tag": "section",
+  "class": "section eu-call-to-action",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "100-Day Risk Free Trial",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "default": "<p>Try Magic Mind for 100 days. If your mental performance doesn't noticeably improve, we'll refund your purchase completely—no return necessary.</p>",
+      "label": "Description"
+    },
+    {
+      "type": "textarea",
+      "id": "features",
+      "label": "Features list",
+      "info": "Separate each feature with | (pipe symbol)",
+      "default": "Free U.S. shipping|Money back guarantee|No return required|Nothing to lose (other than brain fog and burnout)"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "default": "Try it 100% Risk Free Now",
+      "label": "Button text"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Media Settings"
+    },
+    {
+      "type": "select",
+      "id": "media_type",
+      "label": "Media Type",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "image",
+          "label": "Image"
+        },
+        {
+          "value": "video",
+          "label": "Video"
+        }
+      ],
+      "default": "image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image",
+      "info": "Only used when Media Type is set to Image"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Video",
+      "info": "Only used when Media Type is set to Video"
+    },
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Autoplay video",
+      "default": false,
+      "info": "Video will autoplay (muted by default for autoplay)"
+    },
+    {
+      "type": "checkbox",
+      "id": "loop",
+      "label": "Loop video",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "muted",
+      "label": "Mute video",
+      "default": true,
+      "info": "Required for autoplay to work"
+    },
+    {
+      "type": "image_picker",
+      "id": "content_image",
+      "label": "Content Image",
+      "info": "Image displayed in content area, below text and above button"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Text Left - Media Right"
+        },
+        {
+          "value": "media-left",
+          "label": "Media Left - Text Right"
+        }
+      ],
+      "default": "text-left"
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "options": [
+        {
+          "value": "scheme-1",
+          "label": "Scheme 1"
+        },
+        {
+          "value": "scheme-2", 
+          "label": "Scheme 2"
+        },
+        {
+          "value": "scheme-3",
+          "label": "Scheme 3"
+        }
+      ],
+      "default": "scheme-2",
+      "label": "Color scheme"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "container_type",
+      "options": [
+        {
+          "value": "container",
+          "label": "Container"
+        },
+        {
+          "value": "full_width",
+          "label": "Full width"
+        }
+      ],
+      "default": "container",
+      "label": "Container type"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Background"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Call to Action"
+    }
+  ]
+}
+{% endschema %}

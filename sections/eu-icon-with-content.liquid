@@ -1,0 +1,478 @@
+{%- liquid
+  assign container_class = 'section section--page-width'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+-%}
+
+{{ 'section-eu-icon-with-content.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .eu-icon-with-content-{{ section.id }}.section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+    --padding-inline-start: {{ section.settings.padding_left }}px;
+    --padding-inline-end: {{ section.settings.padding_right }}px;
+  }
+  .eu-icon-with-content-{{ section.id }} {
+    --background-color: {{ section.settings.background_color }};
+    --text-color: {{ section.settings.text_color }};
+    --icon-color: {{ section.settings.icon_color }};
+  }
+  .eu-icon-with-content-{{ section.id }} .eu-icon-with-content__grid { --cols: {{ section.settings.icons_per_row }}; }
+  .eu-icon-with-content-{{ section.id }} .eu-icon-with-content__header { text-align: {{ section.settings.header_align }}; }
+  .eu-icon-with-content-{{ section.id }} .eu-icon-with-content__description { text-align: {{ section.settings.description_align }}; }
+  .eu-icon-with-content-{{ section.id }} .eu-icon-with-content__content { text-align: {{ section.settings.content_align }}; }
+{%- endstyle -%}
+
+<div class="eu-icon-with-content eu-icon-with-content-{{ section.id }} section-template--padding {{ container_class }}">
+  <div class="page-width">
+    {%- if section.settings.heading != blank or section.settings.description != blank -%}
+      <div class="eu-icon-with-content__header">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="eu-icon-with-content__heading {{ section.settings.heading_size }}">
+            {{ section.settings.heading }}
+          </h2>
+        {%- endif -%}
+        {%- if section.settings.description != blank -%}
+          <div class="eu-icon-with-content__description rte">
+            {{ section.settings.description }}
+          </div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <div class="eu-icon-with-content__wrapper">
+      <div class="eu-icon-with-content__icons">
+        <div class="eu-icon-with-content__grid">
+          {%- for block in section.blocks -%}
+            {% case block.type %}
+              {%- when 'icon' -%}
+                <div class="eu-icon-with-content__icon-item" {{ block.shopify_attributes }}>
+                  <div class="eu-icon-with-content__icon">
+                    {%- if block.settings.image != blank -%}
+                      <img
+                        src="{{ block.settings.image | image_url: width: 300 }}"
+                        {% if block.settings.image != blank and block.settings.image.alt != blank %}
+                          alt="{{ block.settings.image.alt | escape }}"
+                        {% else %}
+                          role="presentation"
+                        {% endif %}
+                        height="auto"
+                        width="auto"
+                        loading="lazy"
+                      >
+                    {%- elsif block.settings.icon != 'none' -%}
+                      {% render 'eu-icon-with-content-icon', icon: block.settings.icon %}
+                    {%- endif -%}
+                  </div>
+                  <div class="eu-icon-with-content__text">
+                    {%- if block.settings.title != blank -%}
+                      <h3 class="eu-icon-with-content__title {{ section.settings.icon_heading_size }}">
+                        {{ block.settings.title }}
+                      </h3>
+                    {%- endif -%}
+                    {%- if block.settings.text != blank -%}
+                      <div class="eu-icon-with-content__description-text rte">
+                        {{ block.settings.text }}
+                      </div>
+                    {%- endif -%}
+                  </div>
+                </div>
+            {% endcase %}
+          {%- endfor -%}
+        </div>
+      </div>
+
+      <div class="eu-icon-with-content__content">
+        {%- for block in section.blocks -%}
+          {% case block.type %}
+            {%- when 'heading' -%}
+              <h2 class="eu-icon-with-content__content-heading" {{ block.shopify_attributes }}>
+                {{ block.settings.title }}
+              </h2>
+            {%- when 'text' -%}
+              <div class="eu-icon-with-content__content-text rte" {{ block.shopify_attributes }}>
+                {{ block.settings.text }}
+              </div>
+            {%- when 'button' -%}
+              {%- if block.settings.button_label != blank -%}
+                <a
+                  {% if block.settings.button_link == blank %}
+                    role="link" aria-disabled="true"
+                  {% else %}
+                    href="{{ block.settings.button_link }}"
+                  {% endif %}
+                  class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
+                  {{ block.shopify_attributes }}
+                >
+                  {{ block.settings.button_label | escape }}
+                </a>
+              {%- endif -%}
+            {%- when 'image' -%}
+              {%- if block.settings.image != blank -%}
+                <div class="eu-icon-with-content__image">
+                  {%- capture sizes -%}
+                    (min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px,
+                    (min-width: 750px) calc((100vw - 130px) / 2), calc((100vw - 30px) / 2)
+                  {%- endcapture -%}
+                  {{
+                    block.settings.image
+                    | image_url: width: 1500
+                    | image_tag: loading: 'lazy', sizes: sizes, widths: '165, 360, 535, 750, 1070, 1500'
+                  }}
+                </div>
+              {%- endif -%}
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+    </div>
+
+    {%- if section.settings.cta_label != blank -%}
+      <div class="eu-icon-with-content__cta">
+        <a
+          {% if section.settings.cta_link == blank %}
+            role="link" aria-disabled="true"
+          {% else %}
+            href="{{ section.settings.cta_link }}"
+          {% endif %}
+          class="button button--primary"
+        >
+          {{ section.settings.cta_label | escape }}
+        </a>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "EU Icon with content",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "Section settings"
+    },
+    {
+      "type": "select",
+      "id": "container_type",
+      "label": "Layout width",
+      "options": [
+        {"value": "container", "label": "Container"},
+        {"value": "full_width", "label": "Full width"}
+      ],
+      "default": "container"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#000000"
+    },
+    {
+      "type": "header",
+      "content": "Header"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Icon with content"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        {"value": "h2", "label": "Small"},
+        {"value": "h1", "label": "Medium"},
+        {"value": "h0", "label": "Large"}
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "select",
+      "id": "header_align",
+      "label": "Header alignment",
+      "options": [
+        {"value": "left", "label": "Left"},
+        {"value": "center", "label": "Center"},
+        {"value": "right", "label": "Right"}
+      ],
+      "default": "center"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Add a description for this section</p>"
+    },
+    {
+      "type": "select",
+      "id": "description_align",
+      "label": "Description alignment",
+      "options": [
+        {"value": "left", "label": "Left"},
+        {"value": "center", "label": "Center"},
+        {"value": "right", "label": "Right"}
+      ],
+      "default": "center"
+    },
+    {
+      "type": "header",
+      "content": "Icons"
+    },
+    {
+      "type": "range",
+      "id": "icons_per_row",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "label": "Icons per row",
+      "default": 3
+    },
+    {
+      "type": "color",
+      "id": "icon_color",
+      "label": "Icon color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "icon_heading_size",
+      "label": "Icon heading size",
+      "options": [
+        {"value": "h5", "label": "Extra small"},
+        {"value": "h4", "label": "Small"},
+        {"value": "h3", "label": "Medium"},
+        {"value": "h2", "label": "Large"}
+      ],
+      "default": "h3"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "select",
+      "id": "content_align",
+      "label": "Content alignment",
+      "options": [
+        {"value": "left", "label": "Left"},
+        {"value": "center", "label": "Center"},
+        {"value": "right", "label": "Right"}
+      ],
+      "default": "left"
+    },
+    {
+      "type": "header",
+      "content": "Call to action"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "CTA button label"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "CTA button link"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_left",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding left",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_right",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding right",
+      "default": 0
+    }
+  ],
+  "blocks": [
+    {
+      "type": "icon",
+      "name": "Icon with text",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {"value": "none", "label": "None"},
+            {"value": "check_circle", "label": "Check circle"},
+            {"value": "star", "label": "Star"},
+            {"value": "favorite", "label": "Favorite"},
+            {"value": "thumb_up", "label": "Thumb up"},
+            {"value": "security", "label": "Security"},
+            {"value": "support", "label": "Support"},
+            {"value": "shipping", "label": "Shipping"},
+            {"value": "payment", "label": "Payment"},
+            {"value": "warranty", "label": "Warranty"}
+          ],
+          "default": "check_circle"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Custom icon (overrides icon above)"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Feature title"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Add your feature description here</p>"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "name": "Content heading",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Content heading"
+        },
+        {
+          "type": "select",
+          "id": "heading_size",
+          "label": "Heading size",
+          "options": [
+            {"value": "h2", "label": "Small"},
+            {"value": "h1", "label": "Medium"},
+            {"value": "h0", "label": "Large"}
+          ],
+          "default": "h1"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Content text",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Add your content text here</p>"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "Content button",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button label",
+          "default": "Button label"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button link"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_style_secondary",
+          "label": "Secondary button style",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "name": "Content image",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Icon with content",
+      "blocks": [
+        {
+          "type": "icon"
+        },
+        {
+          "type": "icon"
+        },
+        {
+          "type": "icon"
+        },
+        {
+          "type": "heading"
+        },
+        {
+          "type": "text"
+        },
+        {
+          "type": "button"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

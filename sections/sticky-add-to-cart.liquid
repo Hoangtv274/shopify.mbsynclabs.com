@@ -1,0 +1,142 @@
+{% comment %}
+  Sticky Add to Cart Section
+  This section provides a sticky add to cart bar that appears when scrolling on product pages
+{% endcomment %}
+
+{%- liquid
+  assign show_sticky_cart = false
+  
+  # Check if sticky cart is enabled in settings
+  if section.settings.enabled
+    assign show_sticky_cart = true
+  endif
+  
+  # Hide on certain pages if needed
+  if template contains 'cart' or template contains 'checkout' or template contains 'account'
+    assign show_sticky_cart = false
+  endif
+  
+  # Only show on product pages
+  unless template contains 'product'
+    assign show_sticky_cart = false
+  endunless
+  
+  # Get current product
+  assign current_product = product
+  if current_product == blank
+    assign current_product = collections.all.products.first
+  endif
+-%}
+
+{% if show_sticky_cart and current_product %}
+  {{ 'sticky-add-to-cart.css' | asset_url | stylesheet_tag }}
+  
+  <div class="sticky-add-to-cart" id="sticky-add-to-cart-{{ section.id }}" data-section-id="{{ section.id }}">
+    <button class="sticky-add-to-cart__close" aria-label="Close sticky cart">×</button>
+    <div class="sticky-add-to-cart__container">
+      <div class="sticky-add-to-cart__product-info">
+        {% if current_product.featured_image %}
+          <img class="sticky-add-to-cart__image" 
+               src="{{ current_product.featured_image | image_url: width: 120 }}" 
+               alt="{{ current_product.title | escape }}" 
+               loading="lazy">
+        {% endif %}
+        <div class="sticky-add-to-cart__details">
+          <h3 class="sticky-add-to-cart__title">{{ current_product.title }}</h3>
+          <div class="sticky-add-to-cart__price">
+            {% if current_product.compare_at_price > current_product.price %}
+              <span class="price__sale">{{ current_product.price | money }}</span>
+              <span class="price__compare">{{ current_product.compare_at_price | money }}</span>
+            {% else %}
+              <span class="price__regular">{{ current_product.price | money }}</span>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      <div class="sticky-add-to-cart__actions">
+        <div class="sticky-add-to-cart__quantity">
+          <button type="button" class="quantity__button quantity__button--minus" aria-label="Decrease quantity">−</button>
+          <input type="number" class="quantity__input" value="1" min="1" max="99" aria-label="Quantity">
+          <button type="button" class="quantity__button quantity__button--plus" aria-label="Increase quantity">+</button>
+        </div>
+        <button type="button" class="sticky-add-to-cart__add-button" data-sticky-add-to-cart>
+          {{ 'products.product.add_to_cart' | t }}
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <script>
+    window.StickyAddToCartSettings = {
+      enabled: {{ section.settings.enabled | default: true }},
+      scrollThreshold: {{ section.settings.scroll_threshold | default: 300 }},
+      hideThreshold: {{ section.settings.hide_threshold | default: 100 }},
+      showOnMobile: {{ section.settings.show_on_mobile | default: true }},
+      autoHide: {{ section.settings.auto_hide | default: true }}
+    };
+  </script>
+  
+  <script src="{{ 'sticky-add-to-cart.js' | asset_url }}" defer></script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Sticky Add to Cart",
+  "tag": "section",
+  "class": "sticky-add-to-cart-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Sticky Add to Cart Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "enabled",
+      "label": "Enable Sticky Add to Cart",
+      "default": true,
+      "info": "Show a sticky add to cart bar on product pages when scrolling"
+    },
+    {
+      "type": "range",
+      "id": "scroll_threshold",
+      "min": 100,
+      "max": 800,
+      "step": 50,
+      "unit": "px",
+      "label": "Scroll Threshold",
+      "default": 300,
+      "info": "Show sticky cart after scrolling this many pixels"
+    },
+    {
+      "type": "range",
+      "id": "hide_threshold",
+      "min": 50,
+      "max": 300,
+      "step": 25,
+      "unit": "px",
+      "label": "Hide Threshold",
+      "default": 100,
+      "info": "Hide sticky cart when scrolling back up this many pixels"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_on_mobile",
+      "label": "Enable on Mobile",
+      "default": true,
+      "info": "Show sticky cart on mobile devices"
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_hide",
+      "label": "Auto Hide After Add to Cart",
+      "default": true,
+      "info": "Automatically hide sticky cart after successful add to cart"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sticky Add to Cart"
+    }
+  ]
+}
+{% endschema %}

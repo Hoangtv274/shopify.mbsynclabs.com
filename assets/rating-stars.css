@@ -1,0 +1,74 @@
+/* Rating Stars Component */
+.rating-stars {
+  display: flex;
+  align-items: center;
+  justify-content: var(--alignment, flex-start);
+  margin-top: var(--margin-top, 0);
+  margin-bottom: var(--margin-bottom, 0);
+  font-size: var(--font-size, 1.6rem);
+}
+
+.rating-stars-and-text {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rating-stars__container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.rating-stars__container--underlay {
+  color: var(--bg-star-color, #e5e5e5);
+}
+
+.rating-stars__container--overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: var(--star-color, #ffd700);
+  overflow: hidden;
+  width: calc(var(--rating, 0) / 5 * 100%);
+}
+
+.rating-stars__container svg {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+}
+
+.rating-stars__label {
+  font-size: 0.875em;
+  color: currentColor;
+  white-space: nowrap;
+}
+
+/* Flex utilities */
+.flex-center {
+  display: flex;
+  align-items: center;
+}
+
+.font-size--desktop-auto {
+  font-size: inherit;
+}
+
+/* Link styling for rating stars */
+.rating-stars a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+}
+
+.rating-stars a:hover {
+  opacity: 0.8;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 749px) {
+  .rating-stars {
+    font-size: calc(var(--font-size, 1.6rem) * 0.875);
+  }
+}

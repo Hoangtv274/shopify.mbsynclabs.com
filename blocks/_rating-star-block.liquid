@@ -1,0 +1,122 @@
+{%- assign block_settings = block.settings -%}
+
+<div class="rating-star-block-wrapper" {{ block.shopify_attributes }}>
+  {% render 'rating-star-block', 
+     block: block, 
+     block_attributes: true, 
+     margins: true 
+  %}
+</div>
+
+{% schema %}
+{
+  "name": "Rating Star Block",
+  "settings": [
+    {
+      "type": "range",
+      "id": "rating",
+      "min": 0,
+      "max": 5,
+      "step": 0.1,
+      "label": "Rating",
+      "default": 4.5,
+      "info": "Set the rating from 0 to 5 stars"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Rating label",
+      "default": "(4.5/5)",
+      "info": "Text to display next to the stars"
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "Star color",
+      "default": "#ffd700"
+    },
+    {
+      "type": "color",
+      "id": "bg_star_color",
+      "label": "Background star color",
+      "default": "#e5e5e5"
+    },
+    {
+      "type": "select",
+      "id": "bg_stars_style",
+      "options": [
+        {
+          "value": "filled",
+          "label": "Filled"
+        },
+        {
+          "value": "outlined",
+          "label": "Outlined"
+        }
+      ],
+      "default": "filled",
+      "label": "Background stars style"
+    },
+    {
+      "type": "range",
+      "id": "size",
+      "min": 10,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "label": "Size",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "alignment",
+      "options": [
+        {
+          "value": "flex-start",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "flex-end",
+          "label": "Right"
+        }
+      ],
+      "default": "flex-start",
+      "label": "Alignment"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Top margin",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom margin",
+      "default": 10
+    },
+    {
+      "type": "url",
+      "id": "scroll_id",
+      "label": "Link URL",
+      "info": "Optional link for the rating stars"
+    }
+  ]
+}
+{% endschema %}

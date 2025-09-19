@@ -1,0 +1,130 @@
+{{ 'section-eu-blogs-post.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign cols = 3
+  if section.settings.posts_per_row == '4'
+    assign cols = 4
+  endif
+   assign container_class = 'section section--page-width'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+-%}
+
+{%- style -%}
+  .eu-blogs-post-{{ section.id }}.section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+    --padding-inline-start: {{ section.settings.padding_left }}px;
+    --padding-inline-end: {{ section.settings.padding_right }}px;
+  }
+  .eu-blogs-post-{{ section.id }} .eu-blogs-post__grid { --cols: {{ cols }}; }
+  .eu-blogs-post-{{ section.id }} .eu-blogs-post__header { text-align: {{ section.settings.header_align }}; }
+  .eu-blogs-post-{{ section.id }} .eu-blogs-post__description { text-align: {{ section.settings.description_align }}; }
+{%- endstyle -%}
+
+<section class="eu-blogs-post eu-blogs-post-{{ section.id }} section-template--padding">
+  <div class="{{ container_class }}">
+    <div class="eu-blogs-post__header">
+      {% if section.settings.title != blank %}
+        <h2 class="eu-blogs-post__title {{ section.settings.heading_size }}">{{ section.settings.title }}</h2>
+      {% endif %}
+      {% if section.settings.description != blank %}
+        <div class="eu-blogs-post__description rte">{{ section.settings.description }}</div>
+      {% endif %}
+    </div>
+
+    {%- assign selected_blog = section.settings.blog -%}
+    {%- if selected_blog != blank -%}
+      {%- paginate blogs[selected_blog].articles by section.settings.max_posts -%}
+        <div class="eu-blogs-post__grid">
+          {%- for article in blogs[selected_blog].articles -%}
+            <article class="eu-blogs-post__card">
+              {% if section.settings.show_thumbnail %}
+                <a href="{{ article.url }}" aria-label="{{ article.title | escape }}">
+                  {% if article.image %}
+                    <img class="eu-blogs-post__image" src="{{ article.image | image_url: width: 800 }}" alt="{{ article.image.alt | default: article.title | escape }}" loading="lazy">
+                  {% endif %}
+                </a>
+              {% endif %}
+              <h3 class="eu-blogs-post__card-title h4">
+                <a href="{{ article.url }}">{{ article.title }}</a>
+              </h3>
+              {% if section.settings.show_excerpt %}
+                <div class="eu-blogs-post__excerpt">{{ article.excerpt | default: article.content | strip_html | truncate: 120 }}</div>
+              {% endif %}
+              {% if section.settings.show_meta %}
+                <div class="eu-blogs-post__meta">
+                  {{ article.published_at | date: "%b %d, %Y" }}
+                </div>
+              {% endif %}
+            </article>
+          {%- endfor -%}
+        </div>
+      {%- endpaginate -%}
+    {%- else -%}
+      <p>Chọn một blog trong phần cài đặt để hiển thị bài viết.</p>
+    {%- endif -%}
+
+    {% if section.settings.show_button and section.settings.button_label != blank and section.settings.button_link != blank %}
+      <div class="eu-blogs-post__cta">
+        <a class="button" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "EU Blogs Post",
+  "tag": "section",
+  "class": "eu-blogs-post",
+  "settings": [
+    { "type": "inline_richtext", "id": "title", "label": "Heading", "default": "Latest articles" },
+    { "type": "richtext", "id": "description", "label": "Description" },
+    { "type": "select", "id": "header_align", "label": "Heading alignment", "options": [
+      {"value": "left", "label": "Left"},
+      {"value": "center", "label": "Center"},
+      {"value": "right", "label": "Right"}
+    ], "default": "left" },
+    { "type": "select", "id": "description_align", "label": "Description alignment", "options": [
+      {"value": "left", "label": "Left"},
+      {"value": "center", "label": "Center"},
+      {"value": "right", "label": "Right"}
+    ], "default": "left" },
+    { "type": "select", "id": "heading_size", "label": "Heading size", "options": [
+      {"value": "h2", "label": "Small"},
+      {"value": "h1", "label": "Medium"},
+      {"value": "h0", "label": "Large"}
+    ], "default": "h1" },
+
+    { "type": "blog", "id": "blog", "label": "Select blog" },
+    { "type": "select", "id": "container_type", "label": "Layout width", "options": [
+      {"value": "container", "label": "Container"},
+      {"value": "full_width", "label": "Full width"}
+    ], "default": "container" },
+    { "type": "select", "id": "posts_per_row", "label": "Posts per row", "options": [
+      {"value": "3", "label": "3 per row"},
+      {"value": "4", "label": "4 per row"}
+    ], "default": "3" },
+    { "type": "range", "id": "max_posts", "label": "Max posts", "min": 3, "max": 12, "step": 1, "default": 6 },
+    { "type": "checkbox", "id": "show_excerpt", "label": "Show excerpt", "default": true },
+    { "type": "checkbox", "id": "show_thumbnail", "label": "Show thumbnail", "default": true },
+    { "type": "checkbox", "id": "show_meta", "label": "Show publish date", "default": true },
+
+    { "type": "header", "content": "CTA Button" },
+    { "type": "checkbox", "id": "show_button", "label": "Show button", "default": false },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "View all articles" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+
+    { "type": "header", "content": "Section padding" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Top padding", "default": 60 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Bottom padding", "default": 60 },
+    { "type": "range", "id": "padding_left", "min": 0, "max": 80, "step": 4, "unit": "px", "label": "Left padding", "default": 0 },
+    { "type": "range", "id": "padding_right", "min": 0, "max": 80, "step": 4, "unit": "px", "label": "Right padding", "default": 0 }
+  ],
+  "presets": [
+    { "name": "EU Blogs Post", "category": "EU" }
+  ]
+}
+{% endschema %}

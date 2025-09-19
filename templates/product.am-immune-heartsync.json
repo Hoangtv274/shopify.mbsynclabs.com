@@ -1,0 +1,557 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product-information",
+      "blocks": {
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
+          "settings": {
+            "media_presentation": "carousel",
+            "media_columns": "two",
+            "image_gap": 12,
+            "large_first_image": true,
+            "icons_style": "chevron_large",
+            "slideshow_controls_style": "dots",
+            "slideshow_mobile_controls_style": "dots",
+            "thumbnail_position": "bottom",
+            "thumbnail_width": 44,
+            "aspect_ratio": "1",
+            "constrain_to_viewport": true,
+            "media_fit": "cover",
+            "media_radius": 12,
+            "extend_media": false,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": false,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
+          "settings": {
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 24,
+            "sticky_details_desktop": true,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 32,
+            "padding-block-end": 16,
+            "padding-inline-start": 12,
+            "padding-inline-end": 12
+          },
+          "blocks": {
+            "product_title_GnyQiN": {
+              "type": "product-title",
+              "name": "t:names.title",
+              "settings": {
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "reviews": {
+              "type": "review",
+              "settings": {
+                "custom_rating_enabled": true,
+                "custom_rating": 4.8,
+                "custom_rating_count": 1064,
+                "stars_style": "shaded",
+                "show_number": true,
+                "rating_color": "foreground",
+                "type_preset": "paragraph",
+                "alignment": "left"
+              },
+              "blocks": {}
+            },
+            "price_a7krng": {
+              "type": "price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": true,
+                "show_tax_info": true,
+                "type_preset": "h3",
+                "width": "100%",
+                "alignment": "left",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "color": "var(--color-foreground)",
+                "padding-block-start": 0,
+                "padding-block-end": 17,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_LidXa7": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p>✅ Think sharper, work harder, and recover faster—the ultimate performance trifecta.</p><p>✅ Protect your health while building your empire: no sick days, no lost time, no excuses.</p><p>✅ Strengthen your heart and resilience so you lead with both intelligence and presence.</p><p>✅ Align brain, body, and emotional balance for sustained success as a true Modern Achiever.</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 20,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "variant_picker_R3rGDr": {
+              "type": "variant-picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": true,
+                "alignment": "left",
+                "padding-block-start": 12,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "appstle_subscription_appstle_subscription_product_page_widget_dpN8Nw": {
+              "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
+              "settings": {}
+            },
+            "buy_buttons_eYQEYi": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": false,
+                "show_pickup_availability": false,
+                "gift_card_form": true,
+                "padding-block-start": 12,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "disabled": true,
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            },
+            "accordion_g8EVVp": {
+              "type": "accordion",
+              "name": "Accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "type_preset": "h4",
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 16,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_VyFryh": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Key Ingredients",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_McjMWz": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>✅ <strong>NeuroFuel AM:</strong> Lion’s Mane, Rhodiola, Ginseng.</p><p>✅ <strong>ImmuneCore+</strong>: Elderberry, Astragalus, Zinc.</p><p>✅ <strong>HeartSync:</strong> Hawthorn Berry, CoQ10, L-Theanine.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_McjMWz"
+                  ]
+                },
+                "accordion_row_aaFerA": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Key Benefits: What You'll Experience",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_DNPAct": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>✅<strong> </strong>Morning: 1 mL<strong> NeuroFuel AM.</strong></p><p>✅<strong> </strong>Midday: 1 mL<strong> ImmuneCore+</strong> (boost up to 2 mL during immune stress).</p><p>✅ Evening: 1 mL <strong>HeartSync</strong> with dinner (or 2 mL for cardiovascular support).</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-primary--family)",
+                        "font_size": "",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_DNPAct"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_VyFryh",
+                "accordion_row_aaFerA"
+              ]
+            }
+          },
+          "block_order": [
+            "product_title_GnyQiN",
+            "reviews",
+            "price_a7krng",
+            "text_LidXa7",
+            "variant_picker_R3rGDr",
+            "appstle_subscription_appstle_subscription_product_page_widget_dpN8Nw",
+            "buy_buttons_eYQEYi",
+            "accordion_g8EVVp"
+          ]
+        }
+      },
+      "settings": {
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": true,
+        "limit_details_width": false,
+        "gap": 32,
+        "color_scheme": "scheme-2",
+        "padding-block-start": 32,
+        "padding-block-end": 32
+      }
+    },
+    "eu_call_to_action_TmTxnJ": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "How to use",
+        "heading_size": "h2",
+        "description": "<h3>Measure Your Dosage</h3><ul><li>1 mL per day (1 full dropper). Ideal for <strong>long-term</strong>, steady <strong>rhythm alignment</strong>.</li><li>2 mL per day (2 full droppers). Recommended for <strong>faster results</strong> or during periods of high stress, fatigue, or immune challenge.</li><li>You can take it directly (under-tongue) or mix with water for a lighter taste.<br/>Use <strong>daily for at least 21 days</strong> to feel and sustain maximum benefits.</li></ul><p>Avoid taking with hot beverages (heat may degrade bioactive compounds)Store in a cool, dry place, away from direct sunlight.</p>",
+        "features": "",
+        "button_text": "",
+        "button_url": "",
+        "media_type": "image",
+        "image": "shopify://shop_images/usage_guide_ed550b82-695c-4a8a-867f-c6f5b981a4b0.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "content_image": "shopify://shop_images/khascdaily_rhythm_56a804ec-8d7b-49e1-ae88-708807dcdf18.png",
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "eu_testimonial_slider_fqD9BN": {
+      "type": "eu-testimonial-slider",
+      "blocks": {
+        "testimonial_item_68998m": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"I’ve been struggling with brain fog and sluggish mornings for months. After a week of using NeuroFuel AM, I genuinely feel sharper within 30 minutes of taking it. No jitters, just clarity.\"",
+            "author_name": "Michael T., 36,",
+            "author_title": "Marketing Manager",
+            "avatar": "shopify://shop_images/testimonial_3_c068d53f-0957-4358-ab73-e8cef3e0d8a2.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_NwErhj": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"I used to rely on multiple coffees to stay alert. With NeuroFuel AM, I feel naturally energized until the afternoon. It’s like my brain has finally synced with my body.\"",
+            "author_name": "Jenna R., 29,",
+            "author_title": "UX Designer",
+            "avatar": "shopify://shop_images/testimonial_d5fe799f-6cac-48ef-b16e-0edd0f8ece4e.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_aQTjDG": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"As a lawyer, my mornings are intense. NeuroFuel AM helps me get into deep focus mode without that edgy stimulant feeling. It’s become part of my non-negotiable AM ritual.\"",
+            "author_name": "Sarah H., 35",
+            "author_title": "",
+            "avatar": "shopify://shop_images/testimonial_2_f05ac6b8-ce36-469e-a7e5-63a8b4a28e9d.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_iDCpdQ": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"I’ve been struggling with brain fog and sluggish mornings for months. After a week of using NeuroFuel AM, I genuinely feel sharper within 30 minutes of taking it. No jitters, just clarity.\"",
+            "author_name": "Sarah T., 34,",
+            "author_title": "Wellness Coach",
+            "avatar": "shopify://shop_images/testimonial_89e07692-8fb0-42ae-82e9-12ec001a20dd.webp",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_TBQJ9G": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"I used to get run down every few weeks. Since taking ImmuneCore+ daily, I haven’t had a single dip in energy or immune crash. The Reishi and Cordyceps combo just works. It’s now part of my morning ritual, no question.\"",
+            "author_name": "Jenna R., 29,",
+            "author_title": "UX Designer",
+            "avatar": "shopify://shop_images/testimonial_2_9c87759e-9667-48d5-8ccf-f58915b1ba7f.webp",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_tQWUbE": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"My recovery time is shorter, and my sleep is deeper since starting ImmuneCore+. I didn’t expect immune support to also help with adrenal function and stress, but this truly feels like an all-in-one adaptogenic shield.\"",
+            "author_name": "Daniel K., 42,",
+            "author_title": "Corporate Attorney",
+            "avatar": "shopify://shop_images/testimonial_3_42416368-85fe-41c8-80b4-20ef56b3989f.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_item_m6RnzD": {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "\"Between kids, clients, and long commutes, I needed something to keep my system balanced. ImmuneCore+ has been a game changer. I feel more grounded and rarely get sick—even when my whole house catches something.\"",
+            "author_name": "David N., 48,",
+            "author_title": "Consultant & Dad of Two",
+            "avatar": "shopify://shop_images/testimonial_4.png",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_item_68998m",
+        "testimonial_item_NwErhj",
+        "testimonial_item_aQTjDG",
+        "testimonial_item_iDCpdQ",
+        "testimonial_item_TBQJ9G",
+        "testimonial_item_tQWUbE",
+        "testimonial_item_m6RnzD"
+      ],
+      "name": "EU Testimonial Slider",
+      "settings": {
+        "title": "What People Talk About Us",
+        "subtitle": "",
+        "show_navigation": true,
+        "auto_scroll": false,
+        "auto_scroll_speed": 5000,
+        "background_color": "#f8f9fa",
+        "title_color": "#1f2937",
+        "subtitle_color": "#6b7280",
+        "card_background": "#ffffff",
+        "card_border_color": "#e5e7eb",
+        "content_color": "#374151",
+        "star_color": "#fbbf24",
+        "author_name_color": "#1f2937",
+        "author_title_color": "#6b7280",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "hero_WQzf3Y": {
+      "type": "hero",
+      "blocks": {
+        "text_DGeQbQ": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>See All Products</strong></h2>",
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "h2",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground-heading)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 32,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_T47Yyf": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "Go now",
+            "link": "shopify://collections/all",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_DGeQbQ",
+        "button_T47Yyf"
+      ],
+      "custom_css": [
+        "h2 {color: #fff;}"
+      ],
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "image",
+        "media_type_2": "image",
+        "image_2": "shopify://shop_images/5_94d105cb-eba0-4277-8e81-6a46ceffeb32.jpg",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "large",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "toggle_overlay": true,
+        "overlay_color": "#00000026",
+        "overlay_style": "gradient",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    }
+  },
+  "order": [
+    "main",
+    "eu_call_to_action_TmTxnJ",
+    "eu_testimonial_slider_fqD9BN",
+    "hero_WQzf3Y"
+  ]
+}

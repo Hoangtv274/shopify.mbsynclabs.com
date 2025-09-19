@@ -1,0 +1,40 @@
+{%- comment -%}
+----------------------------------------------------------------------------------------------------------------------
+PROGRESS BAR COMPONENT
+----------------------------------------------------------------------------------------------------------------------
+
+This component is used in various scrollable section to show a custom scroll bar progress
+
+********************************************
+Supported variables
+********************************************
+
+* observes: the ID of the element being observed (or controlled)
+* default_progress: the default progress advancement (between 0 and 1)
+* show_buttons: if set to true prev/next buttons are also being shown
+{%- endcomment -%}
+
+{{ 'scrollbar.js' | asset_url | script_tag }}
+
+{%- assign prev_label = 'general.accessibility.previous' | t -%}
+{%- if prev_label contains 'translation missing' -%}{%- assign prev_label = 'Previous' -%}{%- endif -%}
+{%- assign next_label = 'general.accessibility.next' | t -%}
+{%- if next_label contains 'translation missing' -%}{%- assign next_label = 'Next' -%}{%- endif -%}
+
+<div class="scrollbar peer-not-scrollable:hidden">
+  <scroll-progress observes="{{ observes }}" class="scrollbar__progress" style="--scroll-progress: {{ default_progress | default: 0 }}"></scroll-progress>
+
+  {%- if show_buttons -%}
+    <div aria-controls="{{ observes }}" class="scrollbar__buttons">
+      <button is="prev-button" class="circle-button ring group" aria-controls="{{ observes }}" aria-label="{{ prev_label }}" disabled>
+        <span style="position:absolute!important;overflow:hidden!important;width:1px!important;height:1px!important;clip:rect(1px,1px,1px,1px)!important;white-space:nowrap!important;">{{ prev_label }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <button is="next-button" class="circle-button ring group" aria-controls="{{ observes }}" aria-label="{{ next_label }}">
+        <span style="position:absolute!important;overflow:hidden!important;width:1px!important;height:1px!important;clip:rect(1px,1px,1px,1px)!important;white-space:nowrap!important;">{{ next_label }}</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  {%- endif -%}
+</div>

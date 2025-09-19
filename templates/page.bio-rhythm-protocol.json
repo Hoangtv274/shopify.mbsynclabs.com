@@ -1,0 +1,887 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "color_scheme": "",
+        "padding-block-start": 40,
+        "padding-block-end": 80
+      }
+    },
+    "section_TtBCtw": {
+      "type": "section",
+      "blocks": {
+        "group_Q7My87": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "#e6e7e9",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "blocks": {
+            "text_7twWKT": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h3>Energy Volatility</h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_FYtxyw": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>Irregular cortisol and adenosine cycles trigger the infamous <em>midday crash</em>, slicing your afternoon productivity in half.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_MncieM": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p><em><strong>68%</strong></em><strong> experience severe afternoon performance drops — Harvard Business Review Energy Study</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "paragraph",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": true,
+                "background_color": "#127b77",
+                "corner_radius": 16,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_7twWKT",
+            "text_FYtxyw",
+            "text_MncieM"
+          ]
+        },
+        "group_dnKrDW": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "#e6e7e9",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "blocks": {
+            "text_LMEAiJ": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h3>Cognitive Fatigue</h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_f4jUkn": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>The average professional makes 35,000 decisions per day. When your circadian system is disrupted, your brain’s prefrontal cortex loses up to 40% efficiency before noon.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_4GFWXB": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p><em><strong>73%</strong></em><strong> of high-performing professionals report daily brain fog — NIH Circadian Health Survey (2023)</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "paragraph",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": true,
+                "background_color": "#127b77",
+                "corner_radius": 16,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_LMEAiJ",
+            "text_f4jUkn",
+            "text_4GFWXB"
+          ]
+        },
+        "group_UqzckB": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 16,
+            "placeholder": "",
+            "toggle_overlay": true,
+            "overlay_color": "#e6e7e9",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 24,
+            "padding-inline-end": 24
+          },
+          "blocks": {
+            "text_zEN4hk": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h3>Stress Saturation</h3>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h3",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_ppaH4W": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>Prolonged sympathetic nervous system activation elevates baseline cortisol, erodes sleep quality, and accelerates cellular aging.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_zYRQLA": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p><em><strong>81%</strong></em><strong> show measurable circadian misalignment — Circadian Biology Institute</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "paragraph",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-primary)",
+                "background": true,
+                "background_color": "#127b77",
+                "corner_radius": 16,
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_zEN4hk",
+            "text_ppaH4W",
+            "text_zYRQLA"
+          ]
+        }
+      },
+      "block_order": [
+        "group_Q7My87",
+        "group_dnKrDW",
+        "group_UqzckB"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".text-block strong {color: #fff;}"
+      ],
+      "name": "t:names.multicolumn",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "flex-start",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "section_4UFXUD": {
+      "type": "section",
+      "blocks": {
+        "text_nrHdJB": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Live Aligned. Perform Unstoppable.</h2>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "video_wAfJHW": {
+          "type": "video",
+          "name": "t:names.video",
+          "settings": {
+            "source": "uploaded",
+            "video": "shopify://files/videos/Why Your Brain Shuts Down at 3PM (And How to Fix It) 90s.mp4",
+            "video_url": "",
+            "video_autoplay": true,
+            "video_loop": true,
+            "alt": "",
+            "custom_width": 100,
+            "custom_width_mobile": 100,
+            "aspect_ratio": "auto",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_N6dkCp": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Your Body Runs on Rhythm. We Give You the Conductor’s Baton.</h2>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_6qtGga": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>A clinically-designed, lifestyle-integrated protocol that restores your 24-hour hormone cycle, unlocks sustained energy, sharper focus, deeper sleep — and a life lived in sync.</p>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-primary)",
+            "font_size": "1.125rem",
+            "line_height": "normal",
+            "letter_spacing": "tight",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_nrHdJB",
+        "video_wAfJHW",
+        "text_N6dkCp",
+        "text_6qtGga"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 60,
+        "padding-block-end": 60
+      }
+    },
+    "eu_icon_with_content_ipL6X8": {
+      "type": "eu-icon-with-content",
+      "blocks": {
+        "icon_k4Ck6d": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/24-chart-bar-axis-x.svg",
+            "title": "73% report persistent fatigue",
+            "text": ""
+          }
+        },
+        "icon_VxGFCM": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/24-chart-bar-axis-x.svg",
+            "title": "68% suffer brain fog",
+            "text": ""
+          }
+        },
+        "icon_hkLtQ4": {
+          "type": "icon",
+          "settings": {
+            "icon": "none",
+            "image": "shopify://shop_images/24-chart-bar-axis-x.svg",
+            "title": "81% experience poor sleep quality",
+            "text": ""
+          }
+        },
+        "heading_wtb4bj": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Core Values",
+            "heading_size": "h1"
+          }
+        },
+        "text_btKrPD": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>In our always-on world</strong>, your body’s natural bio-rhythm is constantly under attack:</p><ul><li><strong>Morning</strong>: Cortisol rises too late → sluggish start.</li><li><strong>Afternoon</strong>: Stress hormones spike → focus crashes.</li><li><strong>Night:</strong> Melatonin release delayed → restless sleep.</li></ul><p>When your biochemical clock is broken, no amount of coffee, meditation, or willpower can fix it — <strong>you need a reset.</strong></p>"
+          }
+        },
+        "image_ddXLGD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/cycle2.png"
+          }
+        }
+      },
+      "block_order": [
+        "icon_k4Ck6d",
+        "icon_VxGFCM",
+        "icon_hkLtQ4",
+        "heading_wtb4bj",
+        "text_btKrPD",
+        "image_ddXLGD"
+      ],
+      "name": "EU Icon with content",
+      "settings": {
+        "container_type": "container",
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "heading": "",
+        "heading_size": "h2",
+        "header_align": "center",
+        "description": "",
+        "description_align": "center",
+        "icons_per_row": 3,
+        "icon_color": "#000000",
+        "icon_heading_size": "h3",
+        "content_align": "left",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "eu_call_to_action_4339ak": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "The Science Behind the Rhythm",
+        "heading_size": "h2",
+        "description": "<p>Your body’s hormones follow a <strong>24-hour biochemical symphony</strong>:</p><ul><li><strong>Cortisol </strong>wakes you up.</li><li><strong>Dopamine & serotonin</strong> power focus and mood.</li><li><strong>Oxytocin </strong>strengthens connection.</li><li><strong>Melatonin </strong>sends you into restorative sleep.</li></ul><p><br/><strong>The Bio-Rhythm Protocol</strong> syncs your supplements and daily micro-rituals with your body’s exact timing — restoring flow where there was chaos.</p>",
+        "features": "",
+        "button_text": "",
+        "button_url": "shopify://collections/all",
+        "media_type": "image",
+        "image": "shopify://shop_images/The_Optimized_Bio-Rhythm_Cycle.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_text_with_icons_eQ6643": {
+      "type": "eu-text-with-icons",
+      "blocks": {
+        "text_with_icon_meg9pE": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "truck",
+            "icon_size": 46,
+            "icon_color": "#127b77",
+            "text": "<p><strong>Layer 1 — Clinical Formulations</strong></p><p>Targeted adaptogens, nootropics, and micronutrients for each phase of your rhythm.</p>",
+            "type_preset": "paragraph",
+            "color": "#092622",
+            "font_size": 16,
+            "layout": "row",
+            "alignment": "center",
+            "gap": 12
+          }
+        },
+        "text_with_icon_HimBUc": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "check_box",
+            "icon_size": 46,
+            "icon_color": "#127b77",
+            "text": "<p><strong>Layer 2 — Precision Timing</strong></p><p>Every product is taken when your body can absorb and use it best.</p>",
+            "type_preset": "paragraph",
+            "color": "#000000",
+            "font_size": 16,
+            "layout": "row",
+            "alignment": "center",
+            "gap": 12
+          }
+        },
+        "text_with_icon_FgenYA": {
+          "type": "text-with-icon",
+          "settings": {
+            "icon": "heart",
+            "icon_size": 46,
+            "icon_color": "#127b77",
+            "text": "<p><strong>Layer 3 — Lifestyle Rituals</strong></p><p>Quick, 3-minute embodied practices to lock in biochemical benefits.</p>",
+            "type_preset": "paragraph",
+            "color": "#000000",
+            "font_size": 16,
+            "layout": "row",
+            "alignment": "center",
+            "gap": 12
+          }
+        }
+      },
+      "block_order": [
+        "text_with_icon_meg9pE",
+        "text_with_icon_HimBUc",
+        "text_with_icon_FgenYA"
+      ],
+      "name": "EU Text with Icons",
+      "settings": {
+        "title": "The 3-Layer Solution",
+        "heading_size": "h2",
+        "description": "",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "layout": "grid",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_left": 0,
+        "padding_right": 0
+      }
+    },
+    "eu_call_to_action_w68Jxw": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "Your Daily Rhythm Map",
+        "heading_size": "h2",
+        "description": "<p><strong>1. Activate cortisol peak:</strong> Sunrise stretch + 5 deep breaths</p><p><strong>2. Boost immune defense:</strong> Quick walk + hydration reset</p><p><strong>3. Calm stress spike:</strong> Neck stretch + posture reset</p><p><strong>4. Enhance connection:</strong> Gratitude talk or partner breathing</p><p><strong>5. Trigger deep sleep:</strong> Supine figure-four + gentle twists</p>",
+        "features": "",
+        "button_text": "Check The Complete Stack",
+        "button_url": "shopify://products/bio-rhythm-stack",
+        "media_type": "image",
+        "image": "shopify://shop_images/gempages_578852515487941505-968b7493-8717-4da4-b330-8a20d97984af.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_call_to_action_YLPiVR": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "Adaptogen Powerhouses",
+        "heading_size": "h2",
+        "description": "<ul><li><strong>Ashwagandha</strong> — lowers cortisol, improves sleep.</li><li><strong>Rhodiola</strong> — energy without jitters.</li><li><strong>Lion’s Mane</strong> — neuroplasticity & focus.</li><li><strong>Panax Ginseng</strong> — mental endurance.</li><li><strong>Reishi</strong> — immune resilience & calm.</li></ul><p>All <strong>clinically </strong>backed, dosed to match your natural rhythm.</p>",
+        "features": "",
+        "button_text": "",
+        "button_url": "shopify://collections/all",
+        "media_type": "video",
+        "image": "shopify://shop_images/gempages_578852515487941505-968b7493-8717-4da4-b330-8a20d97984af.png",
+        "video": "shopify://files/videos/the ingeadients.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "eu_results_4ntPCt": {
+      "type": "eu-results",
+      "blocks": {
+        "result_row_Gr3AwF": {
+          "type": "result_row",
+          "settings": {
+            "percentage": 32,
+            "result_text": "<p>Reduction in stress perception (4 weeks)</p>"
+          }
+        },
+        "result_row_CAaz9P": {
+          "type": "result_row",
+          "settings": {
+            "percentage": 21,
+            "result_text": "<p>Better deep sleep scores</p>"
+          }
+        },
+        "result_row_QcRkdM": {
+          "type": "result_row",
+          "settings": {
+            "percentage": 28,
+            "result_text": "<p>Increase in sustained energy markers</p>"
+          }
+        }
+      },
+      "block_order": [
+        "result_row_Gr3AwF",
+        "result_row_CAaz9P",
+        "result_row_QcRkdM"
+      ],
+      "name": "EU Results",
+      "settings": {
+        "layout": "content_first",
+        "alignment": "center",
+        "title": "",
+        "heading_size": "h2",
+        "text": "",
+        "image": "shopify://shop_images/effect.jpg",
+        "results_title": "Proven Results",
+        "results_title_size": "h3",
+        "results_description": "",
+        "results_title_alignment": "left",
+        "caption": "",
+        "button_label": "Try The Protocol Now! Risk-Free",
+        "button_link": "shopify://collections/all",
+        "background_color": "#ffffff",
+        "text_color": "#092622",
+        "title_color": "#092622",
+        "results_title_color": "#092622",
+        "percentage_color": "#127b77",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_call_to_action_w3c794": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "This Is More Than a Supplement",
+        "heading_size": "h2",
+        "description": "<p>This is your <strong>Modern Achiever’s Companion</strong>.<br/>A fusion of <em>science</em>, <em>ritual</em>, and <em>timing</em> that turns every day into a high-performance masterpiece.</p>",
+        "features": "",
+        "button_text": "Love Your Results or Your Money Back",
+        "button_url": "shopify://collections/all",
+        "media_type": "image",
+        "image": "shopify://shop_images/gempages_578852515487941505-cb83bd84-c600-4353-be71-bf6e17069076.png",
+        "video": "shopify://files/videos/the ingeadients.mp4",
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "layout": "media-left",
+        "color_scheme": "scheme-2",
+        "container_type": "container",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_TtBCtw",
+    "section_4UFXUD",
+    "eu_icon_with_content_ipL6X8",
+    "eu_call_to_action_4339ak",
+    "eu_text_with_icons_eQ6643",
+    "eu_call_to_action_w68Jxw",
+    "eu_call_to_action_YLPiVR",
+    "eu_results_4ntPCt",
+    "eu_call_to_action_w3c794"
+  ]
+}

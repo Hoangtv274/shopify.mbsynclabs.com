@@ -1,0 +1,49 @@
+/* EU Blogs Post - Styles */
+.eu-blogs-post {
+  position: relative;
+  width: 100%;
+}
+
+.section-template--padding {
+  padding-top: var(--padding-top, 60px);
+  padding-bottom: var(--padding-bottom, 60px);
+  padding-left: var(--padding-inline-start, 0);
+  padding-right: var(--padding-inline-end, 0);
+}
+
+.eu-blogs-post__header { margin-bottom: 24px; }
+.eu-blogs-post__title { margin: 0 0 8px 0; font-weight: 700; }
+.eu-blogs-post__description { color: var(--color-foreground, #444); }
+
+.eu-blogs-post__grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  gap: 24px;
+}
+
+.eu-blogs-post__card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 12px;
+}
+
+.eu-blogs-post__image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.eu-blogs-post__card-title { font-weight: 700; line-height: 1.4; }
+.eu-blogs-post__excerpt { color: #666; }
+.eu-blogs-post__meta { color: #888; font-size: 0.9rem; }
+
+.eu-blogs-post__cta {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .eu-blogs-post__grid { --cols: 1; }
+}

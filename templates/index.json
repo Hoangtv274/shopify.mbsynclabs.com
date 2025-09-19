@@ -1,0 +1,1550 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "content_direction": "column",
+        "gap": 12,
+        "color_scheme": "scheme-2",
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "hero_aHQLgm": {
+      "type": "hero",
+      "blocks": {
+        "group_BcBeat": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_4DXwi4": {
+              "type": "text",
+              "settings": {
+                "text": "<h1><strong>Harmonize Your Day Unlock Your Potential</strong></h1>",
+                "width": "100%",
+                "max_width": "narrow",
+                "alignment": "center",
+                "type_preset": "h1",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground-heading)",
+                "background": true,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_YYCkUB": {
+              "type": "text",
+              "settings": {
+                "text": "<p>The complete protocol of bio-harmonizing drops to master your focus, calm, sleep, and recovery.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": true,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_4DXwi4",
+            "text_YYCkUB"
+          ]
+        },
+        "group_VtzqqK": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 24,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 22,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "button_RnYa6X": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Shop Now",
+                "link": "shopify://collections/all",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
+            "button_ecCw3Y": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "How It Works",
+                "link": "shopify://products/bio-rhythm-stack",
+                "open_in_new_tab": false,
+                "style_class": "button-secondary",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "button_RnYa6X",
+            "button_ecCw3Y"
+          ]
+        }
+      },
+      "block_order": [
+        "group_BcBeat",
+        "group_VtzqqK"
+      ],
+      "custom_css": [
+        "h1 {color: #fff;}",
+        "p {color: #fff;}"
+      ],
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "video",
+        "image_1": "shopify://shop_images/banner_full.png",
+        "video_1": "shopify://files/videos/video main.mp4",
+        "media_type_2": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "full-screen",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-2",
+        "toggle_overlay": true,
+        "overlay_color": "#00000026",
+        "overlay_style": "gradient",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "marquee_LxQaLL": {
+      "type": "marquee",
+      "blocks": {
+        "text_xbpzhD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>3,000+ Active Members</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "paragraph",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "tight",
+            "letter_spacing": "tight",
+            "case": "none",
+            "wrap": "nowrap",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_VNJGQL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Third-Party Tested</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "tight",
+            "letter_spacing": "tight",
+            "case": "none",
+            "wrap": "nowrap",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_CTBnww": {
+          "type": "text",
+          "settings": {
+            "text": "<p>99.8% Purity Rating</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "tight",
+            "letter_spacing": "tight",
+            "case": "none",
+            "wrap": "nowrap",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_RDww4m": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Clinically-Proven</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "tight",
+            "letter_spacing": "tight",
+            "case": "none",
+            "wrap": "nowrap",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_UP9F4W": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<p>cGMP Manufacturing</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_xbpzhD",
+        "text_VNJGQL",
+        "text_CTBnww",
+        "text_RDww4m",
+        "text_UP9F4W"
+      ],
+      "name": "t:names.marquee_section",
+      "settings": {
+        "movement_direction": "normal",
+        "color_scheme": "scheme-3",
+        "padding-block-start": 14,
+        "padding-block-end": 14,
+        "gap_between_elements": 100
+      }
+    },
+    "eu_call_to_action_rgRd6w": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "The Modern Achiever's Dilemma",
+        "heading_size": "h1",
+        "description": "<p>In <strong>today’s world</strong>, high performers are expected to operate at full capacity — 24/7. But your biology still runs on ancient rhythms designed for a slower, more balanced life.<br/><br/>Instead of harnessing these natural rhythms, most people unknowingly fight against them, creating a vicious cycle of <strong>biochemical chaos</strong>.</p>",
+        "features": "",
+        "button_text": "Shop The Solution",
+        "button_url": "shopify://products/bio-rhythm-stack",
+        "media_type": "image",
+        "image": "shopify://shop_images/cycle2.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "text-left",
+        "color_scheme": "scheme-1",
+        "container_type": "container",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "eu_featured_product_slider_dtzajn": {
+      "type": "eu-featured-product-slider",
+      "blocks": {
+        "product_GFajJz": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/1_893b00c5-370c-4683-8778-805552e8580a.png",
+            "title": "NeuroFuel AM",
+            "description": "<p>Enhanced focus and concentration | Improved memory and cognitive function | Sustained energy without crashes | Stress-resistant mental performance</p>",
+            "button_label": "Try Neuro AM →",
+            "button_link": "shopify://products/neurofuel-am"
+          }
+        },
+        "product_FyQ6A3": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/3_0606787d-7533-4b97-b349-00d4e8eddbe2.png",
+            "title": "ImmuneCore+",
+            "description": "<p>Strengthened immune response | Antioxidant protection | Faster recovery from stress |Enhanced cellular defense</p>",
+            "button_label": "Try ImmuneCore →",
+            "button_link": "shopify://products/immunecore"
+          }
+        },
+        "product_UqGNzK": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/2_77250bb7-74b6-4840-bf6c-65bcdcb22676.png",
+            "title": "DeepReset Pm",
+            "description": "<p>Faster sleep onset | Deeper more restorative sleep, Enhanced recovery and repair | Refreshed morning awakening</p>",
+            "button_label": "Try Better Sleep →",
+            "button_link": ""
+          }
+        },
+        "product_iCxRKM": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/4_1ae67dcc-b9ae-447f-89dc-afd227ae7456.png",
+            "title": "ZenMode",
+            "description": "<p>Instant stress relief | Calm focus without drowsiness | Reduced anxiety and tension | Enhanced emotional balance</p>",
+            "button_label": "Try To Zen →",
+            "button_link": ""
+          }
+        },
+        "product_VtbAcj": {
+          "type": "product",
+          "settings": {
+            "image": "shopify://shop_images/5_c7960311-70dc-4a20-bd18-ee97d5ad4a3d.png",
+            "title": "HeartSync",
+            "description": "<p>Enhanced vitality and energy<br/>| Improved circulation and stamina<br/>| Deeper emotional connection | Balanced hormone support</p>",
+            "button_label": "Try Better Vitality →",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_GFajJz",
+        "product_FyQ6A3",
+        "product_UqGNzK",
+        "product_iCxRKM",
+        "product_VtbAcj"
+      ],
+      "name": "EU Product Slider",
+      "settings": {
+        "heading": "The Science-Backed Solution",
+        "heading_size": "h1",
+        "description": "<p>Five precision-formulated drops designed to work synergistically with your body's natural rhythms. As a Modern Achiever!</p>",
+        "button_label": "Subscribes & Save",
+        "button_link": "shopify://products/bio-rhythm-stack",
+        "button_style_secondary": true,
+        "container_type": "container",
+        "padding_top": 28,
+        "padding_bottom": 28,
+        "padding_horizontal": 20,
+        "background_color": "rgba(0,0,0,0)",
+        "heading_color": "#092622",
+        "text_color": "#677279"
+      }
+    },
+    "eu_features_dixmzK": {
+      "type": "eu-features",
+      "blocks": {
+        "feature_6g8HmE": {
+          "type": "feature",
+          "settings": {
+            "title": "Sharper Mind",
+            "description": "<p><em>Cut through brain fog with advanced focus, better recall, and quicker thinking. Supporting energy without the jitters or eventual crash</em></p>"
+          }
+        },
+        "feature_y4qa3t": {
+          "type": "feature",
+          "settings": {
+            "title": "Immediate & Sustained Clarity",
+            "description": "<p><em>The transformation isn't just in performance—it's in how you show up as a leader, partner, and human being.</em></p>"
+          }
+        },
+        "feature_74PPD6": {
+          "type": "feature",
+          "settings": {
+            "title": "Stress Resilience",
+            "description": "<p><em>Build up to stress and say goodbye to overwhelm and burnout.</em></p>"
+          }
+        }
+      },
+      "block_order": [
+        "feature_6g8HmE",
+        "feature_y4qa3t",
+        "feature_74PPD6"
+      ],
+      "custom_css": [
+        ".eu-features {margin: 50px 0;}"
+      ],
+      "name": "EU Features",
+      "settings": {
+        "heading": "Bio-harmonizing fuel",
+        "heading_size": "h1",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 40,
+        "grid_background_image": "shopify://shop_images/Gradient_background.png",
+        "background_color": "#f5f5f5",
+        "heading_color": "#092622",
+        "item_title_color": "#092622",
+        "text_color": "#677279"
+      }
+    },
+    "eu_testimonial_home_48B7Ui": {
+      "type": "eu-testimonial-home",
+      "blocks": {
+        "testimonial_aVez9H": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Thi_t_k_ch_a_co_ten_7.png",
+            "testimonial_text": "Afternoon slumps are gone—my work feels smoother now.",
+            "author_name": "Alex Chen",
+            "author_title": "Founder & Tech Innovator at NextWave Labs/ known for revolutionizing AI-driven startups"
+          }
+        },
+        "testimonial_WabJBU": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Thi_t_k_ch_a_co_ten_6.png",
+            "testimonial_text": "It was crazy, but it was fun—dedicating my life to helping those in need taught me how much good people can do when they stay connected to their purpose, even through exhaustion.",
+            "author_name": "Nathan Jean",
+            "author_title": "Mbsync Founder"
+          }
+        },
+        "testimonial_iRcbTr": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/10.png",
+            "testimonial_text": "Sleep in 20 minutes, and I’m calmer under pressure.",
+            "author_name": "Jennifer Walsh",
+            "author_title": "VP of Strategy at Global Insights, a leading voice in corporate leadership and stress management."
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_aVez9H",
+        "testimonial_WabJBU",
+        "testimonial_iRcbTr"
+      ],
+      "name": "EU Testimonial Home",
+      "settings": {
+        "title": "<em>More Than 3000+ Users Are Resetting Their Rhythm</em>",
+        "heading_size": "h2",
+        "color_scheme": "scheme-1",
+        "columns_per_row": "3",
+        "container_type": "container",
+        "padding_top": 52,
+        "padding_bottom": 52
+      }
+    },
+    "eu_faqs_cexmRW": {
+      "type": "eu-faqs",
+      "blocks": {
+        "faq_78MhzF": {
+          "type": "faq",
+          "settings": {
+            "question": "How is MBSyncLabs different from other supplements?",
+            "answer": "<p>We're the only company that formulates supplements based on circadian biology. Our products are timed to work with your body's natural rhythms, not against them.</p>"
+          }
+        },
+        "faq_EpDwy3": {
+          "type": "faq",
+          "settings": {
+            "question": "When will I see results?",
+            "answer": "<p>Most customers notice improved energy and focus within 3-7 days. Full benefits typically develop over 2-4 weeks as your body adapts to the optimized timing.</p>"
+          }
+        },
+        "faq_AFtWhW": {
+          "type": "faq",
+          "settings": {
+            "question": "Are your products third-party tested?",
+            "answer": "<p>Yes, every batch is tested by independent laboratories for purity, potency, and safety. We provide certificates of analysis upon request.</p>"
+          }
+        },
+        "faq_tcC8qn": {
+          "type": "faq",
+          "settings": {
+            "question": "What's your return policy?",
+            "answer": "<p>We offer a 60-day money-back guarantee. If you're not satisfied with your results, return the bottles for a full refund.</p>"
+          }
+        },
+        "faq_tHHN39": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I take these with other medications?",
+            "answer": "<p>While our ingredients are generally safe, we recommend consulting with your healthcare provider before starting any new supplement regimen, especially if you take medications.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_78MhzF",
+        "faq_EpDwy3",
+        "faq_AFtWhW",
+        "faq_tcC8qn",
+        "faq_tHHN39"
+      ],
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "A Smarter Path to a Better Brain",
+        "heading_size": "h2",
+        "description": "",
+        "image": "shopify://shop_images/anhmatnuoc_e39756b9-8726-4290-bf80-42f0e6f15012.png",
+        "background_color": "#ffffff",
+        "text_color": "#127b77",
+        "container_type": "container",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "eu_step_card_W4kBLG": {
+      "type": "eu-step-card",
+      "blocks": {
+        "step_item_WBGDpX": {
+          "type": "step_item",
+          "settings": {
+            "title": "Morning Clarity (NeuroFuel AM)",
+            "description": "Prime focus and energy systems with cortisol-supporting adaptogens and cognitive enhancers",
+            "time": "6:00 - 8:00 AM"
+          }
+        },
+        "step_item_aN8NDH": {
+          "type": "step_item",
+          "settings": {
+            "title": "Immune Active (ImmuneCore+)",
+            "description": "Strengthen daily defense and resilience with immune-supportive compounds.",
+            "time": "10:00 PM"
+          }
+        },
+        "step_item_k3d7GM": {
+          "type": "step_item",
+          "settings": {
+            "title": "Afternoon Sustain (Zen)",
+            "description": "Stay calm, centered, and clear through the afternoon dip with adaptogens.",
+            "time": "12:00 - 4:00 PM"
+          }
+        },
+        "step_item_tREbUK": {
+          "type": "step_item",
+          "settings": {
+            "title": "Connection & Heart Health (HeartSync)",
+            "description": "Support cardiovascular balance and emotional steadiness in the evening hours.",
+            "time": "6:00 – 8:00 PM"
+          }
+        },
+        "step_item_ii3t9F": {
+          "type": "step_item",
+          "settings": {
+            "title": "Night Recovery",
+            "description": "Optimize recovery and restoration with sleep-promoting and muscle recovery nutrients",
+            "time": "9:00 - 10:00 PM"
+          }
+        }
+      },
+      "block_order": [
+        "step_item_WBGDpX",
+        "step_item_aN8NDH",
+        "step_item_k3d7GM",
+        "step_item_tREbUK",
+        "step_item_ii3t9F"
+      ],
+      "name": "EU Step Card",
+      "settings": {
+        "title": "Your Complete Daily Rhythm",
+        "button_text": "See Full Protocol",
+        "button_link": "shopify://products/bio-rhythm-stack",
+        "background_color": "rgba(0,0,0,0)",
+        "title_color": "#092622",
+        "card_background_color": "#127b77",
+        "number_background_color": "#e6e6e6",
+        "number_color": "#ffffff",
+        "item_title_color": "#1a2b2b",
+        "description_color": "#4a4a4a",
+        "button_background_color": "#1a6b5b",
+        "button_text_color": "#ffffff"
+      }
+    },
+    "eu_features_3_columns_bgRDWC": {
+      "type": "eu-features-3-columns",
+      "blocks": {
+        "feature_left_C6yzAM": {
+          "type": "feature_left",
+          "settings": {
+            "title": "Lab-to-Door",
+            "description": "Formulated fresh, shipped fast"
+          }
+        },
+        "feature_left_ip8kUX": {
+          "type": "feature_left",
+          "settings": {
+            "title": "Third-Party Tested",
+            "description": "Every batch rigorously tested for purity, potency, and safety by independent laboratories."
+          }
+        },
+        "feature_right_dgfixR": {
+          "type": "feature_right",
+          "settings": {
+            "title": "Premium Ingredients",
+            "description": "Clinically-studied compounds sourced globally at therapeutic dosages for maximum efficacy."
+          }
+        },
+        "feature_right_hjFwNd": {
+          "type": "feature_right",
+          "settings": {
+            "title": "Direct-to-Consumer",
+            "description": "Fresh formulations delivered straight from our lab to your door within 48 hours."
+          }
+        }
+      },
+      "block_order": [
+        "feature_left_C6yzAM",
+        "feature_left_ip8kUX",
+        "feature_right_dgfixR",
+        "feature_right_hjFwNd"
+      ],
+      "disabled": true,
+      "name": "EU Features 3 Columns",
+      "settings": {
+        "main_title": "Formulated In-House. Delivered Direct to You.",
+        "main_subtitle": "Every formula is developed by our team of biochemists and nutritionists in our state-of-the-art facility. No middlemen, no compromises—just pure, potent bio-harmonizing fuel.",
+        "center_image": "shopify://shop_images/MORNING_COGNITIVE_ENHANCEMENT.png",
+        "background_color": "#f5f5f5",
+        "main_title_color": "#092622",
+        "subtitle_color": "#127b77",
+        "title_color": "#b8862b",
+        "text_color": "#4a5568",
+        "icon_background_color": "#fdc656",
+        "icon_color": "#4a5568",
+        "padding_top": 72,
+        "padding_bottom": 60
+      }
+    },
+    "eu_product_compare_jKM6KL": {
+      "type": "eu-product-compare",
+      "blocks": {
+        "comparison_feature_gXTcYp": {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Circadian-timed"
+          }
+        },
+        "comparison_feature_zRRgfx": {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Perfect synergy"
+          }
+        },
+        "comparison_feature_3ydYYq": {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Absorption"
+          }
+        },
+        "comparison_feature_CL3zyn": {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Clinical Dosing"
+          }
+        },
+        "comparison_feature_6qUMaE": {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Sustained Results"
+          }
+        },
+        "comparison_feature_jPwECB": {
+          "type": "comparison_feature",
+          "settings": {
+            "feature_name": "Cost/Day"
+          }
+        },
+        "product_3qqXJq": {
+          "type": "product",
+          "settings": {
+            "product_name": "The Rhythm Protocol",
+            "product": "",
+            "product_url": "",
+            "image": "shopify://shop_images/NEUROFUEL_AM_2dc1bbc7-1a28-4b49-a7ce-023f3407ece7.png",
+            "feature_1": "Circadian Timing",
+            "feature_2": "harmoniously together",
+            "feature_3": "Maximum bio",
+            "feature_4": "Research-backed",
+            "feature_5": "All-day optimization",
+            "feature_6": "from $2.50"
+          }
+        },
+        "product_JzemCr": {
+          "type": "product",
+          "settings": {
+            "product_name": "Generic Multivitamin",
+            "product": "",
+            "product_url": "",
+            "feature_1": "One-size-fits-all",
+            "feature_2": "no",
+            "feature_3": "Hard-to-digest",
+            "feature_4": "Under-dosed",
+            "feature_5": "Minimal impact",
+            "feature_6": "$1.20 minimal benefit"
+          }
+        },
+        "product_jXVFb6": {
+          "type": "product",
+          "settings": {
+            "product_name": "Individual Supplements",
+            "product": "",
+            "product_url": "",
+            "feature_1": "Random timing",
+            "feature_2": "no",
+            "feature_3": "Same as vitamin",
+            "feature_4": "~ Varies",
+            "feature_5": "~ Inconsistent",
+            "feature_6": "$8.5 Multiple types"
+          }
+        }
+      },
+      "block_order": [
+        "comparison_feature_gXTcYp",
+        "comparison_feature_zRRgfx",
+        "comparison_feature_3ydYYq",
+        "comparison_feature_CL3zyn",
+        "comparison_feature_6qUMaE",
+        "comparison_feature_jPwECB",
+        "product_3qqXJq",
+        "product_JzemCr",
+        "product_jXVFb6"
+      ],
+      "custom_css": [
+        ".eu-product-compare {margin-bottom: 60px;}"
+      ],
+      "name": "EU Product Compare",
+      "settings": {
+        "title": "Why Choose MBSyncLabs?",
+        "heading_size": "h0",
+        "description": "",
+        "sidebar_title": "Feature",
+        "background_color": "#efefef",
+        "text_color": "#092622",
+        "heading_color": "#092622",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "eu_how_to_choose_DiNKb6": {
+      "type": "eu-how-to-choose",
+      "blocks": {
+        "step_q3iARV": {
+          "type": "step",
+          "settings": {
+            "step_title": "Neurofuel am",
+            "description": "<p>Choose NeuroFuel AM if you want a clean morning lift, sharper focus, and sustained clarity without relying on heavy caffeine.</p>"
+          }
+        },
+        "step_EpF6gy": {
+          "type": "step",
+          "settings": {
+            "step_title": "Immunecore+",
+            "description": "<p>Choose ImmuneCore if you want daily resilience — the foundation that supports energy, immunity, and balance all day long.</p>"
+          }
+        },
+        "step_n3tizf": {
+          "type": "step",
+          "settings": {
+            "step_title": "DEEPRESET PM",
+            "description": "<p>Choose DeepReset PM if you need evening calm, faster sleep onset, and deep overnight recovery for tomorrow’s performance.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "step_q3iARV",
+        "step_EpF6gy",
+        "step_n3tizf"
+      ],
+      "name": "EU How to Choose",
+      "settings": {
+        "title": "How to Choose",
+        "heading_size": "h0",
+        "color_scheme": "scheme-3",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "divider_ftN4nC": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    },
+    "eu_call_to_action_JnB7wx": {
+      "type": "eu-call-to-action",
+      "name": "EU Call to Action",
+      "settings": {
+        "title": "60-Day Risk Free Trial",
+        "heading_size": "h1",
+        "description": "<p>Try Our Protocol for 60 days. If your mental performance doesn't noticeably improve, we'll refund your purchase completely—no return necessary.</p>",
+        "features": "FREE ALL SUBSCRIPTION SHIPPING|Money back guarantee|No return required|Nothing to lose (other than brain fog and burnout)",
+        "button_text": "Try it 100% Risk Free Now",
+        "button_url": "shopify://products/neurofuel-am",
+        "media_type": "image",
+        "image": "shopify://shop_images/image_Pippit_202509171153_1.png",
+        "autoplay": false,
+        "loop": false,
+        "muted": true,
+        "layout": "text-left",
+        "color_scheme": "scheme-1",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_kfABUc": {
+      "type": "section",
+      "blocks": {
+        "text_dnL4tw": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Find Your Rhythm Type — In Just 2 Minutes</h2>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_DyqdEa": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p>Get your personalized plan + free Bio-Rhythm Guide</p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h3",
+            "font": "var(--font-primary)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "button_F4MGjr": {
+          "type": "button",
+          "name": "t:names.button",
+          "settings": {
+            "label": "Take The Quiz",
+            "link": "shopify://pages/hormone-quiz",
+            "open_in_new_tab": false,
+            "style_class": "button",
+            "width": "fit-content",
+            "custom_width": 100,
+            "width_mobile": "fit-content",
+            "custom_width_mobile": 100
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_dnL4tw",
+        "text_DyqdEa",
+        "button_F4MGjr"
+      ],
+      "name": "t:names.rich_text_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 25,
+        "section_width": "page-width",
+        "section_height": "small",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "section_gCcA8q": {
+      "type": "section",
+      "blocks": {
+        "group_emfUDD": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "shopify://blogs/news",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_ywi8fm": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<h2>Cognitive Fog</h2>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 42,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_bqFNz4": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>Your prefrontal cortex—the CEO of your brain—operates at 60% capacity when circadian rhythms are disrupted. Decision fatigue sets in by 10 AM.</p><p><strong>73% of executives report daily brain fog</strong></p><p>Source: NIH Circadian Health Study 2023</p><p></p><p><strong>Impact: $2,000+ lost productivity per employee monthly</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "custom",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "balance",
+                "color": "var(--color-foreground)",
+                "background": true,
+                "background_color": "#c3cca6e6",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_L8taWY": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Learn More About Rhythm Restoration",
+                "link": "shopify://blogs/news/the-real-reason-you-wake-up-tired-and-how-to-fix-it",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_ywi8fm",
+            "text_bqFNz4",
+            "button_L8taWY"
+          ]
+        },
+        "group_bXD4KV": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_q4PeVw": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<p>Energy Volatility</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 42,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_LxY3zF": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>Adenosine buildup without proper clearance creates the 3 PM crash. Your mitochondria are working overtime without the right fuel timing.</p><p><strong>68% experience severe afternoon crashes</strong></p><p>Source: Harvard Business Review Energy Study</p><p></p><p><strong>Result: 40% drop in cognitive performance post-lunch</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "custom",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": true,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 25,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_pdEEaX": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Learn More About Energy Optimization",
+                "link": "shopify://blogs/news",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_q4PeVw",
+            "text_LxY3zF",
+            "button_pdEEaX"
+          ]
+        },
+        "group_FEKbP7": {
+          "type": "group",
+          "name": "Column",
+          "settings": {
+            "link": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 8,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "placeholder": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_gCzwjJ": {
+              "type": "text",
+              "name": "Heading",
+              "settings": {
+                "text": "<p>Rhythm Disconnection</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "h2",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 42,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_dwqmwE": {
+              "type": "text",
+              "name": "Description",
+              "settings": {
+                "text": "<p>HRV (Heart Rate Variability) drops 35% when out of sync. Your autonomic nervous system fights itself instead of flowing with natural cycles.</p><p></p><p><strong>81% feel disconnected from natural rhythms</strong></p><p>Source: Circadian Biology Institute</p><p></p><p><strong>Consequence: Chronic stress response activation</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "center",
+                "type_preset": "custom",
+                "font": "var(--font-primary)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": true,
+                "background_color": "#c3cca6e6",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 32,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "button_T9LACF": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Learn More About Rhythm Restoration",
+                "link": "shopify://blogs/news/the-real-reason-you-wake-up-tired-and-how-to-fix-it",
+                "open_in_new_tab": false,
+                "style_class": "button",
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_gCzwjJ",
+            "text_dwqmwE",
+            "button_T9LACF"
+          ]
+        }
+      },
+      "block_order": [
+        "group_emfUDD",
+        "group_bXD4KV",
+        "group_FEKbP7"
+      ],
+      "custom_css": [
+        ".button {margin-top: 20px;}"
+      ],
+      "name": "t:names.multicolumn",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "center",
+        "vertical_alignment": "flex-start",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "scheme-8",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "eu_faqs_6HbTwX": {
+      "type": "eu-faqs",
+      "blocks": {
+        "faq_RJQKhC": {
+          "type": "faq",
+          "settings": {
+            "question": "How quickly will I see the results?",
+            "answer": "<p>Most users notice improved focus and energy within the first week. Sleep quality typically improves within 3-5 days of consistent use. For optimal results, we recommend following the complete protocol for 30 days to allow your bio-rhythms to fully synchronize.</p>"
+          }
+        },
+        "faq_Kw6cHL": {
+          "type": "faq",
+          "settings": {
+            "question": "Are there any side effects?",
+            "answer": "<p>Advanced delivery systemOur formulas use clinically-studied ingredients at safe, effective dosages. Side effects are rare, but some users may experience mild digestive sensitivity when first starting. We recommend taking with food if you have a sensitive stomach. Always consult your healthcare provider before starting any new supplement regimen. maximizes bioavailability, ensuring you get the full benefit of every ingredient.</p>"
+          }
+        },
+        "faq_xMzLRa": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I take these with other supplements?",
+            "answer": "<p>The Bio-Rhythm Stack is designed to be a complete system, reducing the need for additional supplements. However, it's generally safe to combine with basic vitamins like Vitamin C or D. Avoid taking with other sleep aids or stimulants. Consult your healthcare provider if you're taking prescription medications.</p>"
+          }
+        },
+        "faq_Dd3PRc": {
+          "type": "faq",
+          "settings": {
+            "question": "How does the subscription work?",
+            "answer": "<p>Subscribe and save up to 50% on your monthly delivery. You can pause, skip, or cancel anytime through your account dashboard. We'll send you a reminder email before each shipment, and you have full control over your delivery schedule. No hidden fees or cancellation charges.</p>"
+          }
+        },
+        "faq_pLJ67m": {
+          "type": "faq",
+          "settings": {
+            "question": "What's your return policy?",
+            "answer": "<p>We offer a 30-day money-back guarantee. If you're not completely satisfied with your results, contact our support team for a full refund. We stand behind the quality and effectiveness of our Bio-Rhythm Stack and want you to feel confident in your investment.</p>"
+          }
+        },
+        "faq_Tt6fRp": {
+          "type": "faq",
+          "settings": {
+            "question": "Do I need to take all five products?",
+            "answer": "<p>While each product works independently, the Bio-Rhythm Stack is designed to work synergistically for optimal results. You can start with individual products or smaller bundles, but the complete system provides the most comprehensive benefits for mastering your daily performance.</p>"
+          }
+        },
+        "faq_FyNGjx": {
+          "type": "faq",
+          "settings": {
+            "question": "What makes liquid drops better than pills?",
+            "answer": "<p>Liquid drops offer superior bioavailability and faster absorption compared to pills. They bypass the digestive breakdown process, allowing nutrients to enter your bloodstream more quickly and efficiently. Plus, they're easier to customize dosing and integrate seamlessly into your daily routine.</p>"
+          }
+        },
+        "faq_hqnryY": {
+          "type": "faq",
+          "settings": {
+            "question": "How should I time each product?",
+            "answer": "<p>Follow our Bio-Rhythm Protocol: NeuroFuel AM upon waking (6-8 AM), ImmuneCore+ mid-morning (10 AM), ZenMode as needed for stress (2-4 PM ideal), HeartSync early evening (6-8 PM), and DeepReset PM 30 minutes before bed (9-10 PM). Each bottle includes detailed timing instructions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_RJQKhC",
+        "faq_Kw6cHL",
+        "faq_xMzLRa",
+        "faq_Dd3PRc",
+        "faq_pLJ67m",
+        "faq_Tt6fRp",
+        "faq_FyNGjx",
+        "faq_hqnryY"
+      ],
+      "name": "EU FAQ's",
+      "settings": {
+        "title": "Evething you need to know",
+        "heading_size": "h2",
+        "description": "<p>Get answers to the most common questions about the Bio-Rhythm Stack.</p>",
+        "background_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "container_type": "container",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "divider_NgKGqT": {
+      "type": "divider",
+      "name": "t:names.divider_section",
+      "settings": {
+        "color_scheme": "",
+        "section_width": "full-width",
+        "thickness": 1,
+        "corner_radius": "square",
+        "width_percent": 100,
+        "alignment_horizontal": "center",
+        "padding-block-start": 16,
+        "padding-block-end": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero_aHQLgm",
+    "marquee_LxQaLL",
+    "eu_call_to_action_rgRd6w",
+    "eu_featured_product_slider_dtzajn",
+    "eu_features_dixmzK",
+    "eu_testimonial_home_48B7Ui",
+    "eu_faqs_cexmRW",
+    "eu_step_card_W4kBLG",
+    "eu_features_3_columns_bgRDWC",
+    "eu_product_compare_jKM6KL",
+    "eu_how_to_choose_DiNKb6",
+    "divider_ftN4nC",
+    "eu_call_to_action_JnB7wx",
+    "section_kfABUc",
+    "section_gCcA8q",
+    "eu_faqs_6HbTwX",
+    "divider_NgKGqT"
+  ]
+}

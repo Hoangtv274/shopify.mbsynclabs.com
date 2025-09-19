@@ -1,0 +1,73 @@
+{% comment %}
+  Sticky Add to Cart Snippet
+  Usage: {% render 'sticky-add-to-cart' %}
+  
+  This snippet loads the CSS and JavaScript for the sticky add to cart functionality.
+  It should be included on product pages only.
+{% endcomment %}
+
+{%- liquid
+  assign show_sticky_cart = false
+  
+  # Check if sticky cart is enabled in settings
+  if settings.sticky_add_to_cart_enabled
+    assign show_sticky_cart = true
+  endif
+  
+  # Hide on certain pages if needed
+  if template contains 'cart' or template contains 'checkout' or template contains 'account'
+    assign show_sticky_cart = false
+  endif
+  
+  # Only show on product pages
+  unless template contains 'product'
+    assign show_sticky_cart = false
+  endunless
+-%}
+
+{% if show_sticky_cart %}
+  {{ 'sticky-add-to-cart.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'sticky-add-to-cart.js' | asset_url }}" defer></script>
+  
+  <script>
+    window.StickyAddToCartSettings = {
+      enabled: {{ settings.sticky_add_to_cart_enabled | default: true }},
+      scrollThreshold: {{ settings.sticky_cart_scroll_threshold | default: 300 }},
+      hideThreshold: {{ settings.sticky_cart_hide_threshold | default: 100 }},
+      showOnMobile: {{ settings.sticky_cart_mobile | default: true }},
+      autoHide: {{ settings.sticky_cart_auto_hide | default: true }},
+      product: {
+        id: {{ product.id | json }},
+        title: {{ product.title | json }},
+        handle: {{ product.handle | json }},
+        url: {{ product.url | json }},
+        featured_image: {{ product.featured_image | img_url: '200x200' | json }},
+        images: [
+          {% for image in product.images limit: 5 %}
+            {{ image | img_url: '200x200' | json }}{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
+        variants: [
+          {% for variant in product.variants %}
+            {
+              id: {{ variant.id | json }},
+              title: {{ variant.title | json }},
+              price: {{ variant.price | json }},
+              compare_at_price: {{ variant.compare_at_price | json }},
+              available: {{ variant.available | json }},
+              featured_image: {% if variant.featured_image %}{{ variant.featured_image | img_url: '200x200' | json }}{% else %}null{% endif %}
+            }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
+        selected_or_first_available_variant: {
+          id: {{ product.selected_or_first_available_variant.id | json }},
+          title: {{ product.selected_or_first_available_variant.title | json }},
+          price: {{ product.selected_or_first_available_variant.price | json }},
+          compare_at_price: {{ product.selected_or_first_available_variant.compare_at_price | json }},
+          available: {{ product.selected_or_first_available_variant.available | json }},
+          featured_image: {% if product.selected_or_first_available_variant.featured_image %}{{ product.selected_or_first_available_variant.featured_image | img_url: '200x200' | json }}{% else %}null{% endif %}
+        }
+      }
+    };
+  </script>
+{% endif %}

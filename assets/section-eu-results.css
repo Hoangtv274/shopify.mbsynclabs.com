@@ -1,0 +1,390 @@
+/* EU Results Section */
+.eu-results {
+  width: 100%;
+}
+
+.eu-results__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.eu-results__content-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.eu-results__title {
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.eu-results__title.h1 {
+  font-size: 3.2rem;
+}
+
+.eu-results__title.h2 {
+  font-size: 2.4rem;
+}
+
+.eu-results__title.h3 {
+  font-size: 2rem;
+}
+
+.eu-results__description {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.eu-results__description p {
+  margin: 0 0 1rem 0;
+}
+
+.eu-results__description p:last-child {
+  margin-bottom: 0;
+}
+
+.eu-results__image {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.eu-results__image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Results Section */
+.eu-results__results {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.eu-results__results-title {
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.eu-results__results-title.h2 {
+  font-size: 2.4rem;
+}
+
+.eu-results__results-title.h3 {
+  font-size: 2rem;
+}
+
+.eu-results__results-title.h4 {
+  font-size: 1.8rem;
+}
+
+.eu-results__results-title--center {
+  text-align: center;
+}
+
+.eu-results__results-title--right {
+  text-align: right;
+}
+
+.eu-results__results-description {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin: 0 0 2rem 0;
+}
+
+.eu-results__results-description--center {
+  text-align: center;
+}
+
+.eu-results__results-description--right {
+  text-align: right;
+}
+
+.eu-results__results-description p {
+  margin: 0 0 1rem 0;
+}
+
+.eu-results__results-description p:last-child {
+  margin-bottom: 0;
+}
+
+/* Results Rows */
+.eu-results__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.eu-results__row {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.eu-results__row:last-child {
+  border-bottom: none;
+}
+
+.eu-results__row-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.eu-results__percentage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 5rem;
+  height: 5rem;
+  flex-shrink: 0;
+}
+
+.eu-results__percentage svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.eu-results__percentage-circle-bg {
+  fill: none;
+  stroke: #E5E5E5;
+  stroke-width: 8;
+}
+
+.eu-results__percentage-circle-progress {
+  fill: none;
+  stroke: var(--percentage-color, var(--color-primary));
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: calc(251.2 * var(--percentage) / 100) 251.2;
+  transition: stroke-dasharray 0.8s ease-in-out;
+}
+
+.eu-results__percentage-number {
+  position: relative;
+  z-index: 2;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.eu-results__row-text {
+  flex: 1;
+  line-height: 1.5;
+}
+
+.eu-results__row-text p {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* Progress Bar - Removed as per new design */
+
+/* Caption */
+.eu-results__caption {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.7);
+  margin: 1rem 0 0 0;
+}
+
+.eu-results__caption p {
+  margin: 0;
+}
+
+/* Button */
+.eu-results__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.eu-results__button.button--primary {
+  background-color: var(--color-button, #000);
+  color: var(--color-button-text, #fff);
+}
+
+.eu-results__button.button--primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Layout Variations */
+.eu-results__content-container--results-first {
+  order: 2;
+}
+
+.eu-results__results--first {
+  order: 1;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 990px) {
+  .eu-results__inner {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .eu-results__content-container--results-first,
+  .eu-results__results--first {
+    order: unset;
+  }
+  
+  .eu-results__title.h1 {
+    font-size: 2.8rem;
+  }
+  
+  .eu-results__title.h2 {
+    font-size: 2.2rem;
+  }
+  
+  .eu-results__results-title.h2 {
+    font-size: 2.2rem;
+  }
+  
+  .eu-results__results-title.h3 {
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .eu-results__inner {
+    gap: 2.5rem;
+  }
+  
+  .eu-results__content-container {
+    gap: 1.5rem;
+  }
+  
+  .eu-results__results {
+    gap: 1.5rem;
+  }
+  
+  .eu-results__row {
+    padding: 1.5rem 0;
+  }
+  
+  .eu-results__title.h1 {
+    font-size: 2.4rem;
+  }
+  
+  .eu-results__title.h2 {
+    font-size: 2rem;
+  }
+  
+  .eu-results__title.h3 {
+    font-size: 1.8rem;
+  }
+  
+  .eu-results__results-title.h2 {
+    font-size: 2rem;
+  }
+  
+  .eu-results-title.h3 {
+    font-size: 1.6rem;
+  }
+  
+  .eu-results__results-title.h4 {
+    font-size: 1.4rem;
+  }
+  
+  .eu-results__description,
+  .eu-results__results-description,
+  .eu-results__row-text {
+    font-size: 1.4rem;
+  }
+  
+  .eu-results__percentage {
+    min-width: 5rem;
+    height: 5rem;
+  }
+  
+  .eu-results__percentage svg {
+    width: 5rem;
+    height: 5rem;
+  }
+  
+  .eu-results__percentage-number {
+    font-size: 1.4rem;
+  }
+  
+  .eu-results__row-content {
+    gap: 1rem;
+  }
+  
+  .eu-results__button {
+    padding: 1rem 2rem;
+    font-size: 1.4rem;
+    min-height: 4.4rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .eu-results__inner {
+    gap: 2rem;
+  }
+  
+  .eu-results__title.h1 {
+    font-size: 2.2rem;
+  }
+  
+  .eu-results__title.h2 {
+    font-size: 1.8rem;
+  }
+  
+  .eu-results__title.h3 {
+    font-size: 1.6rem;
+  }
+  
+  .eu-results__results-title.h2 {
+    font-size: 1.8rem;
+  }
+  
+  .eu-results__results-title.h3 {
+    font-size: 1.4rem;
+  }
+  
+  .eu-results__results-title.h4 {
+    font-size: 1.2rem;
+  }
+  
+  .eu-results__percentage {
+    min-width: 4.5rem;
+    height: 4.5rem;
+  }
+  
+  .eu-results__percentage svg {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+  
+  .eu-results__percentage-number {
+    font-size: 1.2rem;
+  }
+  
+  .eu-results__row {
+    padding: 1.2rem 0;
+  }
+  
+  .eu-results__row-content {
+    gap: 1rem;
+  }
+}

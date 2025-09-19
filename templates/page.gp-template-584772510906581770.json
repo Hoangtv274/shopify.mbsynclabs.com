@@ -1,0 +1,59 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_584772511057576714": {
+      "settings": {
+        "checksum": "6237d32c382669640218a13d7046749eb8b76eaad33d3a1121a00d1cae94e5f4_1_1_1_0_"
+      },
+      "type": "gp-section-584772511057576714"
+    },
+    "gp_section_584772511057642250": {
+      "settings": {
+        "checksum": "709411183ee4901f8cca06185ab2b3e1c312b82f8ac2f12ae160d458f1e81f53_1_1_1_0_"
+      },
+      "type": "gp-section-584772511057642250"
+    },
+    "gp_section_584772511057707786": {
+      "settings": {
+        "checksum": "e4f033f39c83e6be883811a20b505cee92a2194dea25711927072d3256513507_1_1_1_0_"
+      },
+      "type": "gp-section-584772511057707786"
+    },
+    "gp_section_584772511057773322": {
+      "settings": {
+        "checksum": "9a3489e7143aa120c9d7c6fcf67f16293f197bb05dc2466e087d937771bec1d2_1_1_1_0_",
+        "section_preload": "true"
+      },
+      "type": "gp-section-584772511057773322"
+    },
+    "gp_section_584772511057838858": {
+      "settings": {
+        "checksum": "0390bd43b080a4751f8f0f43f9229cc5d902a195ca389bd0e308e4de9bac3735_1_1_1_0_"
+      },
+      "type": "gp-section-584772511057838858"
+    },
+    "gp_section_584772511057904394": {
+      "settings": {
+        "checksum": "4bd37c71fbdb0d4ec918ac8a4a41f76701c9db3d9eef2abafe9ce582fb607423_1_1_1_0_"
+      },
+      "type": "gp-section-584772511057904394"
+    }
+  },
+  "order": [
+    "gp_section_584772511057773322",
+    "gp_section_584772511057576714",
+    "gp_section_584772511057642250",
+    "gp_section_584772511057838858",
+    "gp_section_584772511057904394",
+    "gp_section_584772511057707786"
+  ],
+  "layout": "theme.gempages.blank"
+}

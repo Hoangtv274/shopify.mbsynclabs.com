@@ -1,0 +1,292 @@
+{{ 'section-eu-features.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign container_class = 'container'
+  if section.settings.container_type == 'full_width'
+    assign container_class = 'page-width--full'
+  endif
+-%}
+
+{%- style -%}
+  .section-template--padding {
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+  
+  .eu-core-features-{{ section.id }} {
+    background-color: {{ section.settings.background_color }};
+    color: {{ section.settings.text_color }};
+  }
+  
+  .eu-core-features-{{ section.id }} .eu-core-features__content {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+  }
+  
+  @media screen and (min-width: 768px) {
+    .eu-core-features-{{ section.id }} .eu-core-features__content {
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+    
+    .eu-core-features-{{ section.id }} .eu-core-features__content--image-right .eu-core-features__image {
+      order: 2;
+    }
+    
+    .eu-core-features-{{ section.id }} .eu-core-features__content--image-right .eu-core-features__text {
+      order: 1;
+    }
+  }
+  
+  .eu-core-features-{{ section.id }} .eu-core-features__image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .eu-core-features-{{ section.id }} .eu-core-features__heading {
+    color: {{ section.settings.heading_color }};
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  
+  .eu-core-features-{{ section.id }} .eu-core-features__description {
+    color: {{ section.settings.text_color }};
+    font-size: 1.125rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+  
+  .eu-core-features-{{ section.id }} .eu-core-features__button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: {{ section.settings.button_background }};
+    color: {{ section.settings.button_text_color }};
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .eu-core-features-{{ section.id }} .eu-core-features__button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+  }
+  
+  @media screen and (max-width: 767px) {
+    .eu-core-features-{{ section.id }} .eu-core-features__heading {
+      font-size: 2rem;
+    }
+    
+    .eu-core-features-{{ section.id }} .eu-core-features__description {
+      font-size: 1rem;
+    }
+  }
+{%- endstyle -%}
+
+<div class="eu-core-features eu-core-features-{{ section.id }} section-template--padding">
+  <div class="{{ container_class }}">
+    <div class="eu-core-features__inner" style="padding: {{ section.settings.padding_horizontal }}px 0px;">
+      
+      <div class="eu-core-features__content {% if section.settings.layout == 'image_right' %}eu-core-features__content--image-right{% endif %}">
+        
+        {%- if section.settings.image != blank -%}
+          <div class="eu-core-features__image">
+            {%- assign image_width = section.settings.image.width -%}
+            {%- capture sizes -%}(max-width: 767px) 100vw, 50vw{%- endcapture -%}
+            
+            {{ section.settings.image | image_url: width: image_width | image_tag: loading: 'lazy', sizes: sizes, widths: '300,400,500,600,700,800,1000,1200,1400,1600' }}
+          </div>
+        {%- else -%}
+          <div class="eu-core-features__image">
+            {{ 'image' | placeholder_svg_tag: 'placeholder' }}
+          </div>
+        {%- endif -%}
+        
+        <div class="eu-core-features__text">
+          {%- if section.settings.heading != blank -%}
+            <h2 class="eu-core-features__heading">
+              {{ section.settings.heading }}
+            </h2>
+          {%- endif -%}
+          
+          {%- if section.settings.description != blank -%}
+            <div class="eu-core-features__description">
+              {{ section.settings.description }}
+            </div>
+          {%- endif -%}
+          
+          {%- if section.settings.button_text != blank and section.settings.button_url != blank -%}
+            <a href="{{ section.settings.button_url }}" class="eu-core-features__button">
+              {{ section.settings.button_text }}
+            </a>
+          {%- endif -%}
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "EU Core Features",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "container_type",
+      "label": "Container type",
+      "options": [
+        {
+          "value": "container",
+          "label": "Container"
+        },
+        {
+          "value": "full_width",
+          "label": "Full width"
+        }
+      ],
+      "default": "container"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "image_left",
+          "label": "Image Left / Text Right"
+        },
+        {
+          "value": "image_right",
+          "label": "Image Right / Text Left"
+        }
+      ],
+      "default": "image_left"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "default": "Core Features",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "default": "<p>Describe your core features and benefits here. This section allows you to highlight the most important aspects of your product or service.</p>",
+      "label": "Description"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Learn More"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button URL"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_inner",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "label": "Padding Inner",
+      "default": 50
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#092622"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#677279"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "#092622"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text color",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Core Features",
+      "settings": {
+        "heading": "Core Features",
+        "description": "<p>Describe your core features and benefits here. This section allows you to highlight the most important aspects of your product or service.</p>",
+        "button_text": "Learn More"
+      }
+    }
+  ]
+}
+{% endschema %}

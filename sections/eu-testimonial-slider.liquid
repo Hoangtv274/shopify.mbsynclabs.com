@@ -1,0 +1,576 @@
+<style>
+  .eu-testimonial-slider {
+    background-color: {{ section.settings.background_color | default: '#f8f9fa' }};
+    padding: {{ section.settings.padding_top | default: 80 }}px 0 {{ section.settings.padding_bottom | default: 80 }}px;
+  }
+
+  .eu-testimonial-slider-container {
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .eu-testimonial-slider-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .eu-testimonial-slider-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: {{ section.settings.title_color | default: '#1f2937' }};
+    line-height: 1.2;
+    margin: 0;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .eu-testimonial-slider-subtitle {
+    font-size: 18px;
+    color: {{ section.settings.subtitle_color | default: '#6b7280' }};
+    line-height: 1.5;
+    margin: 16px auto 0;
+    max-width: 600px;
+  }
+
+  .eu-testimonial-slider-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .eu-testimonial-grid {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    flex: 1;
+  }
+
+  .eu-testimonial-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .eu-testimonial-card {
+    background: {{ section.settings.card_background | default: '#ffffff' }};
+    border: 2px solid {{ section.settings.card_border_color | default: '#e5e7eb' }};
+    padding: 30px;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    flex: 0 0 calc(33.333% - 16px);
+    min-width: 300px;
+  }
+
+  .eu-testimonial-stars {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4px;
+    margin-bottom: 20px;
+  }
+
+  .eu-testimonial-star {
+    width: 20px;
+    height: 20px;
+    fill: {{ section.settings.star_color | default: '#fbbf24' }};
+  }
+
+  .eu-testimonial-content {
+    font-size: 18px;
+    color: {{ section.settings.content_color | default: '#374151' }};
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-weight: 500;
+  }
+
+  .eu-testimonial-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .eu-testimonial-author-info {
+    flex: 1;
+  }
+  .eu-testimonial-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  .eu-testimonial-author-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: {{ section.settings.author_name_color | default: '#1f2937' }};
+    margin: 0 0 4px 0;
+    line-height: 1.3;
+  }
+
+  .eu-testimonial-author-title {
+    font-size: 14px;
+    color: {{ section.settings.author_title_color | default: '#6b7280' }};
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .eu-testimonial-navigation {
+    display: flex;
+    gap: 15px;
+  }
+
+  .eu-testimonial-nav-btn.prev {
+    order: -1;
+  }
+
+  .eu-testimonial-nav-btn.next {
+    order: 1;
+  }
+
+  .eu-testimonial-nav-btn {
+    background: {{ section.settings.nav_button_bg | default: '#ffffff' }};
+    border: 2px solid {{ section.settings.nav_button_border | default: '#e5e7eb' }};
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .eu-testimonial-nav-btn:hover {
+    background: {{ section.settings.nav_button_hover_bg | default: '#f3f4f6' }};
+    border-color: {{ section.settings.nav_button_hover_border | default: '#d1d5db' }};
+  }
+
+  .eu-testimonial-nav-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: {{ section.settings.nav_button_icon_color | default: '#6b7280' }};
+  }
+
+  @media (max-width: 1024px) {
+    .eu-testimonial-card {
+      flex: 0 0 calc(50% - 12px);
+      min-width: 280px;
+    }
+    
+    .eu-testimonial-grid {
+      gap: 24px;
+    }
+
+    .eu-testimonial-slider-wrapper {
+      gap: 15px;
+    }
+
+    .eu-testimonial-nav-btn {
+      width: 45px;
+      height: 45px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .eu-testimonial-slider {
+      padding: 60px 0;
+    }
+
+    .eu-testimonial-slider-title {
+      font-size: 28px;
+    }
+
+    .eu-testimonial-slider-subtitle {
+      font-size: 16px;
+    }
+
+    .eu-testimonial-card {
+      flex: 0 0 calc(100% - 0px);
+      min-width: 250px;
+      padding: 25px;
+    }
+    
+    .eu-testimonial-grid {
+      gap: 24px;
+    }
+
+    .eu-testimonial-content {
+      font-size: 15px;
+    }
+
+    .eu-testimonial-author-name {
+      font-size: 15px;
+    }
+
+    .eu-testimonial-author-title {
+      font-size: 13px;
+    }
+
+    .eu-testimonial-slider-wrapper {
+      gap: 10px;
+    }
+
+    .eu-testimonial-nav-btn {
+      width: 40px;
+      height: 40px;
+    }
+
+    .eu-testimonial-nav-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .eu-testimonial-slider-container {
+      padding: 0 15px;
+    }
+
+    .eu-testimonial-card {
+      padding: 20px;
+    }
+
+    .eu-testimonial-slider-title {
+      font-size: 24px;
+    }
+  }
+</style>
+
+<section class="eu-testimonial-slider">
+  <div class="eu-testimonial-slider-container">
+    {%- if section.settings.title != blank or section.settings.subtitle != blank -%}
+      <div class="eu-testimonial-slider-header">
+        {%- if section.settings.title != blank -%}
+          <h2 class="eu-testimonial-slider-title">{{ section.settings.title }}</h2>
+        {%- endif -%}
+        {%- if section.settings.subtitle != blank -%}
+          <p class="eu-testimonial-slider-subtitle">{{ section.settings.subtitle }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <div class="eu-testimonial-slider-wrapper">
+      {%- if section.settings.show_navigation -%}
+        <button class="eu-testimonial-nav-btn prev" onclick="scrollTestimonials('left')">
+          <svg viewBox="0 0 24 24">
+            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+          </svg>
+        </button>
+      {%- endif -%}
+
+      <div class="eu-testimonial-grid">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'testimonial_item' -%}
+            <div class="eu-testimonial-card" {{ block.shopify_attributes }}>
+              {%- if block.settings.show_stars -%}
+                <div class="eu-testimonial-stars">
+                  {%- assign star_count = block.settings.star_rating | default: 5 -%}
+                  {%- for i in (1..5) -%}
+                    <svg class="eu-testimonial-star" viewBox="0 0 24 24">
+                      {%- if i <= star_count -%}
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                      {%- else -%}
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="none" stroke="currentColor" stroke-width="2"/>
+                      {%- endif -%}
+                    </svg>
+                  {%- endfor -%}
+                </div>
+              {%- endif -%}
+
+              {%- if block.settings.content != blank -%}
+                <div class="eu-testimonial-content">
+                  {{ block.settings.content }}
+                </div>
+              {%- endif -%}
+
+              <div class="eu-testimonial-author">
+                {%- if block.settings.avatar != blank -%}
+                  <img class="eu-testimonial-avatar" 
+                       src="{{ block.settings.avatar | image_url: width: 100 }}" 
+                       alt="{{ block.settings.author_name }}" 
+                       loading="lazy">
+                {%- else -%}
+                  <div class="eu-testimonial-avatar" style="background: #e5e7eb; display: flex; align-items: center; justify-content: center; color: #6b7280; font-weight: 600; font-size: 14px;">
+                    {{ block.settings.author_name | slice: 0, 2 | upcase }}
+                  </div>
+                {%- endif -%}
+                
+                <div class="eu-testimonial-author-info">
+                  {%- if block.settings.author_name != blank -%}
+                    <div class="eu-testimonial-author-name">{{ block.settings.author_name }}</div>
+                  {%- endif -%}
+                  {%- if block.settings.author_title != blank -%}
+                    <div class="eu-testimonial-author-title">{{ block.settings.author_title }}</div>
+                  {%- endif -%}
+                </div>
+              </div>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+
+      {%- if section.settings.show_navigation -%}
+        <button class="eu-testimonial-nav-btn next" onclick="scrollTestimonials('right')">
+          <svg viewBox="0 0 24 24">
+            <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+          </svg>
+        </button>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  function scrollTestimonials(direction) {
+    const grid = document.querySelector('.eu-testimonial-grid');
+    if (!grid) return;
+    
+    const card = grid.querySelector('.eu-testimonial-card');
+    if (!card) return;
+    
+    const cardWidth = card.offsetWidth;
+    const gap = 24;
+    const scrollAmount = cardWidth + gap;
+    
+    if (direction === 'left') {
+      grid.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    } else {
+      grid.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    }
+  }
+
+  // Auto-scroll functionality (optional)
+  {%- if section.settings.auto_scroll -%}
+    setInterval(() => {
+      const grid = document.querySelector('.eu-testimonial-grid');
+      if (!grid) return;
+      
+      const maxScroll = grid.scrollWidth - grid.clientWidth;
+      
+      if (grid.scrollLeft >= maxScroll - 10) { // small buffer for precision
+        grid.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        scrollTestimonials('right');
+      }
+    }, {{ section.settings.auto_scroll_speed | default: 5000 }});
+  {%- endif -%}
+</script>
+
+{% schema %}
+{
+  "name": "EU Testimonial Slider",
+  "tag": "section",
+  "class": "shopify-section--eu-testimonial-slider",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Section Title",
+      "default": "Why Over 32,000 Monthly Subscribers Love Magic Mind"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Section Subtitle",
+      "info": "Optional subtitle text"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_navigation",
+      "label": "Show Navigation Buttons",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_scroll",
+      "label": "Auto Scroll",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "auto_scroll_speed",
+      "min": 3000,
+      "max": 8000,
+      "step": 1000,
+      "unit": "ms",
+      "label": "Auto Scroll Speed",
+      "default": 5000
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#f8f9fa"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title Color",
+      "default": "#1f2937"
+    },
+    {
+      "type": "color",
+      "id": "subtitle_color",
+      "label": "Subtitle Color",
+      "default": "#6b7280"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Card Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "card_border_color",
+      "label": "Card Border Color",
+      "default": "#e5e7eb"
+    },
+    {
+      "type": "color",
+      "id": "content_color",
+      "label": "Content Text Color",
+      "default": "#374151"
+    },
+    {
+      "type": "color",
+      "id": "star_color",
+      "label": "Star Color",
+      "default": "#fbbf24"
+    },
+    {
+      "type": "color",
+      "id": "author_name_color",
+      "label": "Author Name Color",
+      "default": "#1f2937"
+    },
+    {
+      "type": "color",
+      "id": "author_title_color",
+      "label": "Author Title Color",
+      "default": "#6b7280"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Top Padding",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom Padding",
+      "default": 80
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial_item",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "content",
+          "label": "Testimonial Content",
+          "default": "The first energy drink I've discovered that gives all-day energy and actually decreases stress at the same time."
+        },
+        {
+          "type": "text",
+          "id": "author_name",
+          "label": "Author Name",
+          "default": "Pete Holmes"
+        },
+        {
+          "type": "text",
+          "id": "author_title",
+          "label": "Author Title",
+          "default": "Writer, Actor & Comedian"
+        },
+        {
+          "type": "image_picker",
+          "id": "avatar",
+          "label": "Author Avatar",
+          "info": "Recommended size: 100x100px"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_stars",
+          "label": "Show Star Rating",
+          "default": true
+        },
+        {
+          "type": "range",
+          "id": "star_rating",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Star Rating",
+          "default": 5
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EU Testimonial Slider",
+      "settings": {
+        "title": "Why Over 32,000 Monthly Subscribers Love Magic Mind"
+      },
+      "blocks": [
+        {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "The first energy drink I've discovered that gives all-day energy and actually decreases stress at the same time.",
+            "author_name": "Pete Holmes",
+            "author_title": "Writer, Actor & Comedian",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "My favorite product discovery. Energy, motivation, and flow all in one shot.",
+            "author_name": "Justin Kan",
+            "author_title": "Founder of Twitch",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        },
+        {
+          "type": "testimonial_item",
+          "settings": {
+            "content": "The highest quality ingredients impressed me most. The science is clear with these compounds.",
+            "author_name": "Dr. Dan Engle, MD",
+            "author_title": "Psychiatrist in Regenerative Neurology",
+            "show_stars": true,
+            "star_rating": 5
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
